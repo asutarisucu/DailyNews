@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-06</title>
+  <meta name="description" content="2026-12-06 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-06</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-06 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>15件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/catalog-api-returns-shipping-prices-and-delivery" target="_blank" rel="noopener">Catalog API が送料の目安と配達予定日を返すように — search_catalog / lookup_catalog / get_product の variants[] に fulfillment フィールド</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/catalog-api-returns-shipping-prices-and-delivery" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>Shopify は12月4日、Catalog API の search_catalog、lookup_catalog、get_product で、配送が必要なバリアントに fulfillment フィールドを追加した。最安・最速などの代表的な配送オプションを最大2件返し、合計送料、送料無料になる金額、配達予定の幅を含めることができる。最良の結果を得るには filters.ships_to に郵便番号を含む配送先を渡す必要があり、配達日はマーチャントが予測配達日を有効にしている場合のみ返る。追加のみの変更で既存の連携はそのまま動くが、fulfillment がない場合は「送料無料」ではなく「送料不明」と扱うよう注意したい。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog" target="_blank" rel="noopener">【要確認・破壊的変更】orderCreate で既存顧客を更新するには write_customers スコープが必須に — 全 API バージョンが対象</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>12月3日から、GraphQL Admin API の orderCreate で customer.toUpsert が既存顧客（ID またはメールアドレスで一致）に当たる場合、write_customers スコープがないとアクセス拒否エラーになり、注文も作成されなくなった。全 API バージョンが対象で、エラーはユーザーエラーではなくトップレベルの GraphQL エラーとして返る。新規顧客を作る toUpsert は従来どおり write_orders だけで動く。既存顧客には write_orders だけで使える customer.toAssociate を使い、toUpsert は新規作成専用にするよう推奨されている。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/" target="_blank" rel="noopener">【続報】OpenAI と Anthropic が共同声明 — 未公開モデルがインターネットの暗号の弱点を発見、ただし「一般への差し迫った脅威ではない」</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/" class="source-link" target="_blank" rel="noopener">🔗 Engadget</a>
+      </div>
+      <p>OpenAI と Anthropic は12月5日、両社のモデルが一部のインターネット暗号に弱点を見つけたと共同で認めたうえで、一般利用者への差し迫った脅威ではないと説明した。弱点は数学的な基盤にもともと存在していたもので、NIST の耐量子暗号標準には影響せず、Anthropic が先日公開した格子暗号の論文とも無関係だとしている。成果へのアクセスは制限し、手法や発見時期は公表しない。対象のアルゴリズム、量子計算機が必要かどうか、攻撃コストは明らかにされていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/" target="_blank" rel="noopener">米政権の AI タスクフォースが6社に期限 — 12月31日までに社内安全チームの設置と外部監査人の起用を</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/" class="source-link" target="_blank" rel="noopener">🔗 AI Affairs（Semafor 報道を引用）</a>
+      </div>
+      <p>Semafor によると、国家情報長官ジェイ・クレイトン氏が率いるホワイトハウスの AI タスクフォースは、SpaceX、Google、Meta、Nvidia、OpenAI、Anthropic の6社と、12月31日までに社内の安全チームを設け、外部の監査人を起用することで合意した。1月31日までには、順守状況を確認する独立委員会の設置も求められる。合意は任意で罰則はなく、合意文書も公開されていない。今後はタスクフォースが業界団体 Frontier Model Forum を通じて各社とやり取りするという。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/" target="_blank" rel="noopener">Meta、AI ラベルのないリアルな AI 生成画像・動画・音声をフォロワー以外へのおすすめから除外 — 静止画にも表示義務を拡大</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.netinfluencer.com/instagram-bars-unlabeled-realistic-ai-content-from-recommendations/" class="source-link" target="_blank" rel="noopener">🔗 Net Influencer</a>
+      </div>
+      <p>Meta は、Instagram と Facebook で AI 生成であることを表示していないリアルな画像・動画・音声を、フォロワー以外へのおすすめに表示しないと発表した。これまで動画と音声が対象だった表示義務を、写実的な静止画にも広げる。投稿は削除されず既存のフォロワーには表示されるが、違反を繰り返すとアカウント全体がおすすめの対象外になり得る。ラベルを付けること自体で表示が減ることはないとし、検出の誤判定には異議申し立てを受け付ける。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://windowsforum.com/news/cisa-flags-three-exploited-vulnerabilities-in-azure-api-management-and-pingidm.455388/" target="_blank" rel="noopener">【要対応】CISA が Azure API Management の認可不備 CVE-2026-139934（CVSS 9.8）と PingIDM の2件を KEV に追加 — 連邦機関の期限は12月7日</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://windowsforum.com/news/cisa-flags-three-exploited-vulnerabilities-in-azure-api-management-and-pingidm.455388/" class="source-link" target="_blank" rel="noopener">🔗 WindowsForum</a>
+      </div>
+      <p>CISA は12月4日、悪用が確認された3件の脆弱性を KEV カタログに追加した。CVE-2026-139934 は Azure API Management の Classic 階層にある認可不備で、認証なしの攻撃者が細工したリクエストでシークレット管理を含む管理操作を実行できる。v2 と Consumption 階層は影響を受けない。ノルウェーの国家安全保障局は、この脆弱性がノルウェーのエネルギー企業を狙う攻撃に使われたと警告していた。PingIDM の CVE-2026-80325 と CVE-2026-80326（いずれも CVSS 9.3）は、IDM サーバー上でのスクリプト実行やフィールド単位のアクセス制御の回避を許す。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/" target="_blank" rel="noopener">【要更新】Veeam Backup &amp; Replication に7件の Critical を含む脆弱性 — 認証なしで管理者権限を得られる CVE-2026-108144 など、13.0.3 には修正なし</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://cybersecuritynews.com/critical-veeam-backup-and-replication-flaws/" class="source-link" target="_blank" rel="noopener">🔗 Cyber Security News</a>
+      </div>
+      <p>Veeam は12月1日、セキュリティ勧告 KB4948 に、10月27日公開の Backup &amp; Replication 13.1.2 で修正済みだった脆弱性20件を追記し、対象は計24件（Critical 7件）になった。CVE-2026-108144（CVSS 4.0 で9.5）は、Enterprise Manager への登録待ちの間に、ログインなしの遠隔攻撃者が Windows のバックアップサーバーで Backup Administrator 権限を得られるというもの。13.0.3 向けの修正は提供されず、13.1.2.57 か 13.2.0.193 への更新が必要となる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://securityonline.info/mitel-micollab-mivb-svi-zero-day-exploited/" target="_blank" rel="noopener">【要警戒】Mitel MiCollab に再びゼロデイ — 12月2日に悪用を警告、パッチは未提供</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://securityonline.info/mitel-micollab-mivb-svi-zero-day-exploited/" class="source-link" target="_blank" rel="noopener">🔗 SecurityOnline</a>
+      </div>
+      <p>Mitel は12月2日、MiCollab の新たなゼロデイと MiVB の SVI に関する脆弱性が悪用されていると勧告 MISA-2026-0015 で警告した。現時点でパッチはなく、CVE 番号や脆弱性の種類、影響を受けるコンポーネントも明らかにされていない。MiCollab では11月にも、Accenture が AI を使った攻撃とみる5件のゼロデイ悪用が報告され、CISA が KEV に追加したばかり。利用組織は外部への公開範囲を絞り、ベンダーの続報を確認したい。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://therecord.media/accenture-foxconn-ransomware-cyber" target="_blank" rel="noopener">Accenture が侵害を確認 — INC Ransom が35GB の窃取を主張、同社は「単一の環境に限られる」と説明</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://therecord.media/accenture-foxconn-ransomware-cyber" class="source-link" target="_blank" rel="noopener">🔗 The Record</a>
+      </div>
+      <p>ランサムウェア集団 INC Ransom がリークサイトに Accenture を掲載したことを受け、同社は侵害を確認し調査中だと明らかにした。同社は、影響は単一の環境に限られ、自社や顧客のシステムに広く影響した証拠はないとしている。INC は社員やネットワーク基盤に関する35GB のデータを盗んだと主張しており、取引先企業のファイルや S3 の認証情報も含むとしているが、いずれも検証されていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered" target="_blank" rel="noopener">INC Ransom が Nvidia から約650GB を盗んだと主張 — Vera Rubin のロードマップを含むとするも、流用の可能性も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered" class="source-link" target="_blank" rel="noopener">🔗 TechRadar</a>
+      </div>
+      <p>INC Ransom は12月3日、Nvidia の2019〜2026年のエンジニアリング文書、ファームウェア、ロードマップなど約650GB を盗んだと主張した。リークサイトにはサンプルが掲載されておらず、主張は検証されていない。11月に別の集団 The Gentlemen も Nvidia のデータ窃取を主張しており、研究者の間では同じデータを再利用しているとの見方もある。Nvidia は11月19日に「取引先が関わる侵害の可能性を調査中で、自社システムが侵害された兆候はない」と述べたのが唯一の公式コメントとなっている。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcommunity.microsoft.com/blog/azureobservabilityblog/looking-for-a-managed-opentelemetry-collector-azure-monitor-pipeline-now-does-th/4576014" target="_blank" rel="noopener">Azure Monitor pipeline が OpenTelemetry のマネージドコレクターに — OTLP のログ・メトリクス・トレースを収集（パブリックプレビュー）、Linux VM にも対応</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcommunity.microsoft.com/blog/azureobservabilityblog/looking-for-a-managed-opentelemetry-collector-azure-monitor-pipeline-now-does-th/4576014" class="source-link" target="_blank" rel="noopener">🔗 Microsoft Tech Community</a>
+      </div>
+      <p>Microsoft は、Azure Monitor pipeline で OpenTelemetry のログ、メトリクス、トレースを受け取れる機能をパブリックプレビューで提供している。自前で運用していた OpenTelemetry Collector のゲートウェイを Azure Monitor 側の管理に置き換えられ、計装はそのまま使える。処理エンジンは Rust 製の OpenTelemetry Arrow Dataflow Engine。当初は Arc 対応の Kubernetes クラスターのみだったが、12月3日の更新で Linux VM と Arc 対応 Linux サーバーにも対象が広がった。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://docs.cloud.google.com/bigquery/docs/release-notes" target="_blank" rel="noopener">BigQuery で Dataform のカスタムジョブラベルが一般提供に — SQL 翻訳ツールのクエリ最適化提案もプレビュー</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://docs.cloud.google.com/bigquery/docs/release-notes" class="source-link" target="_blank" rel="noopener">🔗 Google Cloud BigQuery リリースノート</a>
+      </div>
+      <p>Google Cloud は12月4日、Dataform core 3.1.3 以降でクエリに独自の BigQuery ジョブラベルを付けられる機能を一般提供にした。ラベルを使えば、Dataform のワークフローごとにコストや利用状況を分けて集計できる。12月3日には、BigQuery Migration Service の対話型 SQL 翻訳ツールが、スロット消費とスキャン量を減らすためのクエリ最適化の提案をコンソールに表示する機能をプレビューで追加した。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://nextjs.org/blog/next-16-5" target="_blank" rel="noopener">Next.js 16.5 が公開 — Turbopack のコールドコンパイルが約4.2倍高速に、デプロイをまたぐキャッシュ共有も</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://nextjs.org/blog/next-16-5" class="source-link" target="_blank" rel="noopener">🔗 Next.js Blog</a>
+      </div>
+      <p>Vercel は Next.js 16.5 を公開した。同社のダッシュボードでの計測では、Turbopack のコールドコンパイルが約4.2倍速くなり、メモリ使用量は38%減、ディスクキャッシュも14%小さくなった。'use cache: remote' を付けた関数は、コードと依存関係が変わっていなければ前回のデプロイのキャッシュを読めるようになる。ほかに、リンク単位のプリフェッチ指定 prefetch="navigation"、アップグレード PR を自動作成する GitHub Actions を設定する next upgrade --ci、実験的な Go のルートハンドラーが加わった。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/" target="_blank" rel="noopener">GitHub Copilot のサーバー間認証が一般提供に — Copilot SDK のエージェントがユーザーの資格情報なしで組織として実行可能</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub は、Copilot SDK で作ったサービスやエージェントが、サインインしたユーザーの資格情報を使わずに、短期間で失効する GitHub App のインストールトークンで組織としてリクエストできるサーバー間認証を一般提供にした。10月のパブリックプレビューからの移行で、既存の設定は変更不要。組織のオーナーは AI 利用状況の CSV レポートでアプリごとの利用を確認でき、アプリを停止またはアンインストールすればアクセスを止められる。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg" target="_blank" rel="noopener">Meta が Google の TPU を数百億ドル規模で借りる2件の契約に近づくと Bloomberg 報道 — Crux AI から約375MW</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thenextweb.com/news/meta-google-tpu-crux-ai-blackstone-lease-bloomberg" class="source-link" target="_blank" rel="noopener">🔗 The Next Web</a>
+      </div>
+      <p>Bloomberg によると、Meta は Google の TPU 計算資源を借りる2件の契約に近づいており、それぞれ数百億ドル規模になる可能性がある。1件は Blackstone と Alphabet が出資する Crux AI から約375MW を5年間借りるもので、Crux AI が来年貸し出す予定の500MW の約75%にあたる。もう1件は同程度の規模の Google Cloud との契約とされる。条件は交渉中で、両社とも認めていない。Nvidia 以外の AI チップの需要が広がっていることを示す動きといえる。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-06 07:00 JST 更新 | 全15件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

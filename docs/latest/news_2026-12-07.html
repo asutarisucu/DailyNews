@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-07</title>
+  <meta name="description" content="2026-12-07 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-07</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-07 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>13件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group" target="_blank" rel="noopener">【要確認】Storefront API のカート配送グループに店舗受け取りが含まれるように — 12月7日から全 API バージョンで複数グループを返す可能性</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/cart-delivery-groups-can-include-a-pickup-group" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>Shopify は12月7日から、全バージョンの Storefront API で cart.deliveryGroups が配送グループだけでなく店舗受け取り（ピックアップ）のグループも返し、1つのカートが複数の配送グループを持ち得るようになると告知した。これまでは配送グループのみが返っていた。ガイドでは、返されたグループをすべて処理し、並び順や件数、deliveryAddress から配送方法を推測しないよう求めている。展開はストアごとに順次行われ、2027-01 以降では Cart.delivery.methods で配送方法を確認できる。ローカルピックアップを使うチェックアウトで動作を確認しておきたい。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/timestamp-whole-seconds" target="_blank" rel="noopener">GraphQL Admin API 2027-01 からタイムスタンプ検索が「秒単位」で一致 — 小数秒のない値は1秒全体を表すものとして扱う</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/timestamp-whole-seconds" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>API バージョン 2027-01 以降、検索クエリのタイムスタンプ指定で小数秒を含まない値（例: 12:00:02Z）は、その1秒全体を表すものとして解釈され、保存されているミリ秒単位の値とそのまま比較されなくなる。.toISOString() が出力する .000Z のように小数秒を含む値は、従来どおり書いた通りに比較される。2026-10 で先行した「> による下限指定はその1秒を除外する」変更に続くもので、2027-01 以降を使うアプリだけが対象。アップグレード前に、範囲の境界（含む・含まない）のロジックを見直すよう案内されている。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs" target="_blank" rel="noopener">Shopify CLI に過去のアプリログを検索できる shopify app logs コマンド — Webhook 配信や Admin API リクエスト、Functions の実行を一覧</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>Shopify CLI 5.2 で、Dev Dashboard と同じアプリのログをターミナルで一覧できる shopify app logs コマンドが追加された（changelog の一部表記は 5.1）。Webhook の配信、GraphQL Admin API のリクエスト、Shopify Functions の実行結果が対象で、既定では過去1時間の最大20件を返す。--type webhook --status failure --since 24h --limit 5 のように種類や結果、期間で絞り込める。ユーザーアカウントでのログインが必要で、CI/CD 用の自動化トークンではまだ使えない。なお CLI 5.0 では Functions のログをストリーミングする旧 app logs コマンドが削除されていた。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027" target="_blank" rel="noopener">【続報】Anthropic と OpenAI、自社システムの耐量子暗号への移行を2027年6月までに完了へ — 暗号研究の詳細は公開を制限</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027" class="source-link" target="_blank" rel="noopener">🔗 Bloomberg</a>
+      </div>
+      <p>Anthropic と OpenAI は12月5日、未公開モデルで暗号の弱点を見つけたことを受け、自社システムの耐量子暗号（PQC）への移行を前倒しし、2027年上半期中に終える方針を明らかにした。両社は、見つかった弱点は量子コンピューターに耐えるよう設計された新しい暗号標準には影響せず、差し迫った脅威ではないとしている。研究結果へのアクセスは制限しており、手法や発見の時期は公表していない。開示の内容と時期については米政府と緊密に協議してきたとしている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/" target="_blank" rel="noopener">Google 検索の AI モードで「Gemini 4 Neon」を選択可能に — AI Pro / Ultra 加入者向け、既定は引き続き Gemini 4 Hydrogen</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/" class="source-link" target="_blank" rel="noopener">🔗 9to5Google</a>
+      </div>
+      <p>Google は、検索の AI モードのモデル選択に Gemini 4 Neon を追加し、有料プランの Google AI Pro と AI Ultra の加入者に世界で提供を始めた。既定のモデルはコスト効率の高い Gemini 4 Hydrogen のままで、Neon はドロップダウンから選ぶ。Google は Neon を、日常の簡単な作業向けの Hydrogen と、最も難しく長時間の作業向けの Carbon の中間に位置づけ、複数の手順を要する難しい質問に素早く答える用途を想定している。Neon は11月に Gemini アプリと開発者向けに公開されていた。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://runtimewire.com/article/g-skill-s-official-downloads-pointed-users-to-a-windows-backdoor" target="_blank" rel="noopener">【要警戒】メモリーメーカー G.SKILL の公式サイトでダウンロードリンクが改ざん — Trident Z 用ソフトなどが Windows バックドアに</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://runtimewire.com/article/g-skill-s-official-downloads-pointed-users-to-a-windows-backdoor" class="source-link" target="_blank" rel="noopener">🔗 RuntimeWire（BleepingComputer 報道）</a>
+      </div>
+      <p>BleepingComputer などによると、G.SKILL の公式サイトでソフトウェアのダウンロードリンクが外部ドメインに書き換えられ、Windows 用のバックドアが配布されていた。12月4日、Reddit で Trident Z Lighting Control v1.00.38 の ZIP が公称7.5MB に対し約105MB あると報告されて発覚し、Ripjaws KM570 RGB キーボード用ソフトのリンクも同じドメインを指していた。このドメインは12月1日に登録され、HijackLoader の配布元として登録されている。改ざんの手口や被害の規模は不明で、同社の公式声明も出ていない。最近 G.SKILL のユーティリティを入手した場合は、ファイルサイズの確認とマルウェアスキャンをしたい。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://digitaltrends.com/computing/you-havent-even-submitted-your-bank-application-but-reddit-and-x-could-already-have-your-personal-data" target="_blank" rel="noopener">米国の銀行・信用組合8社、口座開設フォームの入力内容をハッシュ化して X や Reddit に送信 — 送信前の入力中に社会保障番号も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://digitaltrends.com/computing/you-havent-even-submitted-your-bank-application-but-reddit-and-x-could-already-have-your-personal-data" class="source-link" target="_blank" rel="noopener">🔗 Digital Trends</a>
+      </div>
+      <p>セキュリティ企業 Melurna の研究者が2か月にわたって通信を調べたところ、米国の銀行・信用組合8社のオンライン口座開設フォームで、申込みを送信する前の入力中に、氏名やメールアドレス、社会保障番号などのハッシュ値が広告計測用に X（analytics.twitter.com）や Reddit に送られていた。機関によっては運転免許証やパスポートの番号も含まれていた。研究者は、社会保障番号は取り得る値の範囲が狭いため、ハッシュ化しても保護として弱いと指摘している。対応を取ったのは Northwest Bank のみで、Reddit は広告主が機微な情報を送ることは規約で禁じていると説明した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/" target="_blank" rel="noopener">米保険大手 Liberty Mutual が委託先経由の侵害を調査 — 新たな恐喝グループ「Redwire」が顧客に直接メール</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/" class="source-link" target="_blank" rel="noopener">🔗 BleepingComputer</a>
+      </div>
+      <p>Liberty Mutual は、写真提出を扱う外部委託先で起きたインシデントについて調査を進めている。Redwire と名乗る新しいデータ恐喝グループが、顧客の記録を盗んだと主張するメールを顧客に直接送り始めたことで明らかになった。リークサイトの追跡サイトでも、12月3日に Liberty Mutual が Redwire の被害者として掲載されている。盗まれたデータの範囲や委託先の名前は公表されていない。同社の顧客は、保険請求や支払いを装った連絡に注意したい。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.cloudflare.com/project-quantum-leap/" target="_blank" rel="noopener">Cloudflare が完全な耐量子化の目標を2029年から2027年に前倒し — 「Project Quantum Leap」、2027年初めに耐量子の Merkle Tree 証明書を発行</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.cloudflare.com/project-quantum-leap/" class="source-link" target="_blank" rel="noopener">🔗 Cloudflare Blog</a>
+      </div>
+      <p>Cloudflare は12月3日、自社の製品と社内インフラを完全に耐量子暗号へ移行する目標を2029年から2027年に2年前倒しすると発表した。社内の認証局を含む重要な内部システムは2026年末までに対応させ、重要な取引先にも同社のデータ保護に耐量子暗号を使うよう求める。今後は証明書とトークンに重点を移し、2027年初めに耐量子の Merkle Tree 証明書の発行、第2四半期に耐量子 JWT の対応を予定する。理由として自社のリスク分析、AI による暗号研究の加速、NSA・CISA・ONCD の12月2日の共同声明を挙げた。人間による同社ネットワークへの接続の73%はすでに耐量子暗号を使っているという。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://docs.github.com/en/code-security/how-tos/maintain-quality-code/view-repository-coverage" target="_blank" rel="noopener">GitHub Code Quality にリポジトリ全体のコードカバレッジ概要画面 — 現在の行カバレッジと推移を表示（パブリックプレビュー）</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://docs.github.com/en/code-security/how-tos/maintain-quality-code/view-repository-coverage" class="source-link" target="_blank" rel="noopener">🔗 GitHub Docs</a>
+      </div>
+      <p>GitHub は、GitHub Code Quality でリポジトリ全体のコードカバレッジを一覧できる概要画面をパブリックプレビューとして提供した。現在の行カバレッジと時系列の推移をまとめて確認できる。対象は GitHub Team と GitHub Enterprise Cloud でリポジトリへの書き込み権限を持つユーザーで、「Security and quality」タブの Code quality から Code coverage のスコアカードにある「View insights」を開く。カバレッジは CI から upload-code-coverage アクションで Cobertura 形式のレポートをアップロードして集計する。GitHub Enterprise Server ではまだ使えない。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses" target="_blank" rel="noopener">Nvidia が第3四半期の 10-Q の提出遅延を正式に表明 — 財務報告の内部統制に「重大な不備」、フアン CEO への社内調査が理由</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses" class="source-link" target="_blank" rel="noopener">🔗 Stock Analysis</a>
+      </div>
+      <p>Nvidia は12月4日、第3四半期の四半期報告書（10-Q）を期限内に提出できないとする通知を SEC に提出し、財務報告に関する内部統制に重大な不備が見つかったと明らかにした。理由は、11月8日に始まった取締役会によるジェンスン・フアン CEO への調査で、シンガポールの Megaspeed International の元幹部との関係が利益相反ポリシーに沿って報告されていなかったという。猶予期間内の12月9日までに提出する予定で、四半期報告の遅延は2006年9月以来。株価は通知前の4日に7.8%下落した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.itv.com/news/2026-12-04/bitcoin-plunges-to-two-year-low-as-investors-rattled-by-ai-warnings" target="_blank" rel="noopener">ビットコインが約2年ぶりの安値に — AI による暗号の弱点発見を受け、5万ドルを割り込む</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.itv.com/news/2026-12-04/bitcoin-plunges-to-two-year-low-as-investors-rattled-by-ai-warnings" class="source-link" target="_blank" rel="noopener">🔗 ITV News</a>
+      </div>
+      <p>AI モデルが暗号の理論的な弱点を見つけたとの発表や、主要テック企業と米政府機関による耐量子暗号への移行の呼びかけを受け、ビットコインが急落した。12月3日には一時約14〜15%下落して5万1,000ドルを割り込み、4日には2024年8月以来初めて5万ドルを下回った。一方でアナリストや米情報機関は、今回の発見がビットコインに差し迫った現実の脅威をもたらすものではなく、実用的な量子攻撃は何年も先だとしている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings" target="_blank" rel="noopener">欧州委員会、Meta が詐欺広告対策でデジタルサービス法（DSA）に違反したとの暫定判断 — 確定すれば世界売上高の最大6%の制裁金</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thenextweb.com/news/eu-meta-scam-ads-dsa-findings" class="source-link" target="_blank" rel="noopener">🔗 The Next Web</a>
+      </div>
+      <p>欧州委員会は12月3日、Facebook と Instagram の利用者を詐欺広告から守る義務を怠ったとして、Meta が DSA に違反しているとの暫定的な判断を示した。調査では数百万件の詐欺広告が EU 域内で数十億回表示されていたとし、リスク評価、大量に広告を出す偽アカウントの検出、利用者の通報手段に問題があると指摘した。Meta の広報責任者は「全面的に否定する」と反論し、昨年1億5,900万件超の詐欺広告を削除したと主張している。制裁金は Meta の反論と協議を経た最終決定の後に科される。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-07 07:00 JST 更新 | 全13件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

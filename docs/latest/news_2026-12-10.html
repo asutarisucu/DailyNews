@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-10</title>
+  <meta name="description" content="2026-12-10 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-10</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-10 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>13件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/service-account-tokens-no-longer-receive-app-client-secrets" target="_blank" rel="noopener">【要確認・破壊的変更】制限付きアプリアクセスのサービスアカウントトークンがアプリのクライアントシークレットを取得できなくなる — shopify app execute などの CLI コマンドに影響</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/service-account-tokens-no-longer-receive-app-client-secrets" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>12月8日から、アプリへのアクセスが制限されたサービスアカウントトークンには、アプリのクライアントシークレットと認証情報のリフレッシュトークンが返されなくなり、認証情報や公開鍵の変更もできなくなった。これにより、シークレットを必要とする shopify app execute、bulk 系コマンド、shopify app graphiql、--client-secret なしの shopify app webhook trigger はこのトークンでは動かない。deploy・release・versions list は引き続き利用できる。Shopify CLI 5.2 以降は環境変数 SHOPIFY_CLI_APP_CLIENT_SECRET からシークレットを読めるため、CI やエージェントでこれらのコマンドを使っている場合は設定の見直しが必要。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://9to5google.com/2026/12/08/nano-banana-3-launch/" target="_blank" rel="noopener">Google が画像生成・編集モデル「Nano Banana 3」を公開 — オブジェクト単位の編集、レイヤー分割、透過 PNG、8K アップスケールに対応</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://9to5google.com/2026/12/08/nano-banana-3-launch/" class="source-link" target="_blank" rel="noopener">🔗 9to5Google</a>
+      </div>
+      <p>Google は12月8日、画像モデル Nano Banana 3 の提供を開始した。タップや落書き、テキストで指定したオブジェクトだけを、周囲を変えずに編集できるほか、1枚の画像を背景・オブジェクト・テキストのレイヤーに分解し、隠れていた背景も補完する。透過 PNG や文字を編集できるレイヤー付き SVG の出力、8K へのアップスケール、保存して再利用できるカスタムスタイルにも対応。Gemini アプリや Google 検索、Flow のほか Gemini API と Google AI Studio でも使え、API の標準価格は Nano Banana 2.1 から据え置き。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit" target="_blank" rel="noopener">New York Times が SpaceX の AI 部門を提訴 — Grok が記事を無断で学習し、検索連動の回答でも有料記事を複製したと主張</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit" class="source-link" target="_blank" rel="noopener">🔗 Axios</a>
+      </div>
+      <p>New York Times は、イーロン・マスク氏の SpaceX の AI 部門が Grok の学習に同紙の記事を無断で使ったとして、北カリフォルニア連邦地裁に著作権侵害で提訴した。学習データへの複製に加え、Grok がユーザーの質問のたびに最新記事を取得して複製し、ペイウォールも回避していたと主張している。損害賠償に加え、同紙の記事を含むモデルと学習データの破棄、恒久的な差し止めを求める。同紙は OpenAI に対しても同様の訴訟を続けている。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/" target="_blank" rel="noopener">Microsoft の12月の月例パッチは過去最多規模 — 悪用済みの Azure API Management の脆弱性を修正、Exchange のゼロデイは緩和策のみ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/" class="source-link" target="_blank" rel="noopener">🔗 BleepingComputer</a>
+      </div>
+      <p>Microsoft は12月8日の月例更新で、集計方法により約1,329〜1,541件の脆弱性を修正し、過去最多の規模となった。既に悪用されている Azure API Management の権限昇格（CVE-2026-139934、CVSS 9.8）は修正済みで、公開されていたインスタンスではシークレットのローテーションが推奨される。一方、オンプレミス Exchange の OWA のゼロデイ（CVE-2026-145693）は恒久的な修正がなく、CISA は連邦機関に12月10日までの緩和策の適用を命じた。Windows ナレーターと Entra Connect の脆弱性2件も事前に公開されていた。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/" target="_blank" rel="noopener">【要更新】IIS 上の ASP.NET に1回のリクエストでコードを実行される脆弱性「NemesIIS」（CVE-2026-142748、CVSS 9.8）— 公開直後から悪用の報告</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/" class="source-link" target="_blank" rel="noopener">🔗 Help Net Security</a>
+      </div>
+      <p>12月の月例更新で修正された CVE-2026-142748（通称 NemesIIS）は、.NET Framework 上のクラシック ASP.NET のコードインジェクションで、認証なしの1回のリクエストで IIS ワーカープロセスの権限でコードを実行される。.NET Framework 3.5 および 4.6.2〜4.8.1 で ASP.NET を動かす IIS が対象で、SharePoint や Exchange にも影響する。ASP.NET Core（.NET 5 以降）は対象外。回避策はなく、公開された PoC があり、Huntress などが悪用を報告している（CISA の KEV 登録状況は情報が分かれている）。インターネットに公開された IIS は早急に更新を。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities" target="_blank" rel="noopener">【要更新】Adobe・Ivanti・Fortra・Nvidia などが12月のセキュリティ更新 — Ivanti ITSM に認証不要の RCE、ColdFusion にも最大深刻度の修正</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek</a>
+      </div>
+      <p>Adobe は Acrobat や Experience Manager、ColdFusion、Commerce など10製品で計116件の脆弱性を修正し、ColdFusion では XXE から RCE につながる最大深刻度の問題に対処した。Ivanti は IT Service Management の認証不要で RCE が可能なデシリアライズの脆弱性と、Virtual Traffic Manager で管理者権限を奪える認証欠如の脆弱性を修正。Nvidia は CUDA-Quantum の OS コマンドインジェクション、Fortra は DCS for Windows の14件を修正し、WatchGuard や Arista も更新を公開した。公表時点での悪用は確認されていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://securityweek.com/australia-post-data-breach-impacts-5-3-million-people" target="_blank" rel="noopener">【要警戒】豪 Australia Post で情報流出 — 顧客約500万人と従業員約33万5,000人のデータが盗まれる</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://securityweek.com/australia-post-data-breach-impacts-5-3-million-people" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek</a>
+      </div>
+      <p>Australia Post は、攻撃者に顧客約500万人と現職・元職の従業員約33万5,000人のデータを盗まれたと公表した。顧客の流出情報は氏名・住所・メールアドレスで、従業員は電話番号や生年月日、雇用情報も含まれる。銀行・クレジットカード情報や運転免許証などの身分証情報は含まれないとしている。同国では Woolworths の約1,400万件規模の侵害に続く大型の事案で、配送通知を装ったフィッシングへの注意が必要になる。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic" target="_blank" rel="noopener">Google の企業向け Gemini エージェントが全世界で提供開始 — 管理者は Claude Opus 5.5 / Sonnet 5.5 を選択可能、OpenAI のモデルも来週プレビューへ</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic" class="source-link" target="_blank" rel="noopener">🔗 Axios</a>
+      </div>
+      <p>Google Cloud は、10月に発表した企業向けの Gemini エージェントを12月9日から規模を問わず全世界の組織に展開し始めた。エージェントはタスクに応じて使うモデルを自動選択し、管理者はオプトインで Anthropic の Claude Opus 5.5 と Sonnet 5.5 を使えるようにできる。OpenAI のモデルも翌週にプレビューとして追加される予定。同社のアパルナ・ラマニ氏は「タスクを処理するのは Google のモデルかもしれないし、そうでないかもしれない」と述べた。特定の業務を担うエージェント「minis」も合わせて発表された。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://patchstack.com/articles/nodejs-december-2026-security-release/" target="_blank" rel="noopener">【要更新】Node.js が12月のセキュリティリリースで17件の脆弱性を修正 — TLS 再ネゴシエーションの問題や HTTP/2 のリモートクラッシュなど</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://patchstack.com/articles/nodejs-december-2026-security-release/" class="source-link" target="_blank" rel="noopener">🔗 Patchstack</a>
+      </div>
+      <p>Node.js は12月9日、サポート中の全系列に 26.15.0、24.24.0、22.24.0 を公開し、17件（High 4件、Medium 12件、Low 1件）の脆弱性を修正した。最も深刻なのは TLS 1.2 の再ネゴシエーションに関する CVE-2026-143942（CVSS 8.1）で、respondWithFD() でファイルを配信する HTTP/2 サーバーを匿名のクライアントがクラッシュさせられる use-after-free（CVE-2026-143941）も含まれる。17件中9件は以前の修正の漏れを補うもので、11月に更新済みでも再度の更新が必要。現時点で悪用は確認されていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/" target="_blank" rel="noopener">GitHub Actions のワークフローログを対象にしたシークレットスキャンが一般提供に — GitHub Enterprise Cloud で既定は無効</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub は、ワークフローの実行完了後にログを走査し、対応するプロバイダーのシークレットが含まれていればアラートを出す機能を一般提供とした。アラートは location:actions-logs で絞り込める。対象は Secret Protection または Advanced Security を契約する GitHub Enterprise Cloud で、パブリックリポジトリの無償スキャンには含まれない。Enterprise の設定で有効化が必要で、過去のログは遡ってスキャンされない。検出された認証情報はログから消えないため、自身でのローテーションが必要。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/" target="_blank" rel="noopener">【要確認】1年間活動のないリポジトリで Dependabot アラートの一時停止が開始 — 既存アラートはアーカイブされ、再有効化で復元</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub は12月8日から、過去1年間に push などの活動がないリポジトリで Dependabot アラートを無効化し、既存のアラートをアーカイブする運用を開始した。アラートは削除されず、再度有効化すれば復元できる。Dependabot アラートを強制するセキュリティ構成があるリポジトリや、Enterprise のポリシーで管理者による切り替えを禁じている場合は対象外。GitHub.com とデータレジデンシー付きの Enterprise Cloud が対象で、Enterprise Server は含まれない。更新の少ない社内ライブラリなどは監視が途切れないよう確認を。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/" target="_blank" rel="noopener">米司法省、Nvidia の GPU を搭載したサーバー約25億ドル分を中国へ横流しした疑いで中国企業の経営者を追起訴 — シンガポールの Megaspeed 経由</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/" class="source-link" target="_blank" rel="noopener">🔗 CBS News</a>
+      </div>
+      <p>米司法省は12月8日、Nvidia の GPU を搭載した Super Micro 製サーバーを、シンガポールの Megaspeed を通じて中国へ流したとする事件の追起訴状を公開し、中国の電子機器メーカーの経営者 Shuwei &quot;Sam&quot; Shao 氏を3人目の被告に加えた。輸出管理改革法違反、密輸、米国への詐欺の共謀の罪に問われ、同氏は逃亡中。検査をごまかすため倉庫に動かないダミーのサーバーを置いていたとされる。Megaspeed は起訴されておらず、Nvidia は捜査に協力している。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.businesstoday.in/technology/news/story/nvidia-gets-a-national-security-team-to-tackle-chip-smuggling-concerns-ceo-jensen-huang-to-lead-new-team-572064-2026-12-09" target="_blank" rel="noopener">Nvidia が AI チップの横流し対策で「GINS」チームを新設 — 元情報機関の人材を集め、フアン CEO の直轄に</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.businesstoday.in/technology/news/story/nvidia-gets-a-national-security-team-to-tackle-chip-smuggling-concerns-ceo-jensen-huang-to-lead-new-team-572064-2026-12-09" class="source-link" target="_blank" rel="noopener">🔗 Business Today</a>
+      </div>
+      <p>Nvidia は、製品と顧客に関わる国家安全保障上のリスクを評価し、情報機関と連携する Global Intelligence/National Security（GINS）チームを設けた。責任者はジェンスン・フアン CEO に直接報告し、サプライチェーンの監視や疑わしい購入者の審査、規制対象国への横流しの追跡を担う。米議会の聴取で、同社の法務責任者が Blackwell の横流しを最初に把握したのは報道だったと認めたことを受けた対応で、チームの規模や採用元は明らかにしていない。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-10 07:00 JST 更新 | 全13件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-11</title>
+  <meta name="description" content="2026-12-11 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-11</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-11 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>19件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data" target="_blank" rel="noopener">【要対応】12月10日以降に作成するカスタムアプリは「保護された顧客データ」へのアクセスを明示的に有効化する必要 — 未設定だと全 API バージョンでアクセス拒否</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/new-custom-apps-must-enable-access-to-protected-customer-data" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>これまで Partner のカスタム配布アプリや Dev Dashboard で組織のストア向けに作ったアプリには、保護された顧客データへのアクセスが自動で付与されていたが、12月10日以降に作成したカスタムアプリでは明示的な有効化が必要になった。顧客や注文を扱う Level 1 と、氏名・メール・電話番号・住所の各フィールドを扱う Level 2 があり、Level 2 には Level 1 が前提。未設定のリクエストは全 API バージョンでアクセス拒否エラーになる。Dev Dashboard の「設定 → アクセスリクエスト」から申請でき審査なしで即時付与されるが、トークン漏えい時の影響を抑えるため必要な範囲だけ有効にするよう推奨されている。既存のカスタムアプリと公開アプリは対象外。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/multiple-payment-accounts-for-third-party-payment-providers" target="_blank" rel="noopener">Payments Apps API 2027-01 で決済アプリが事業体ごとに複数の決済アカウントをサポート可能に — マーチャントは1つのプロバイダーを複数の事業体で利用</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/multiple-payment-accounts-for-third-party-payment-providers" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>サードパーティ決済プロバイダーのアプリが、マーチャントのストア内の事業体（ビジネスエンティティ）ごとに別の決済アカウントを持てるようになり、Shopify が各決済を対応するアカウントに振り分ける。オプトイン方式で、Payments Apps API 2027-01 のリリース候補で利用でき、発効日は12月30日。対応するにはアプリ設定で supports_multiple_gateways を有効にし、オンボーディング時の gateway_reference を paymentsAppConfigure に gatewayReference として渡し、決済・検証セッションのリクエストでは external_handle でアカウントを識別する。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/lineitem-now-includes-returnpromises" target="_blank" rel="noopener">GraphQL Admin API 2027-01 の LineItem に returnPromises — 注文時に顧客へ提示された返品条件を取得可能に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/lineitem-now-includes-returnpromises" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>GraphQL Admin API 2027-01 で LineItem オブジェクトに returnPromises フィールドが追加され、明細が注文に追加された時点で適用されていた返品条件を取得できるようになった。返品期限（日数・起算点・週末や祝日の延長有無）の ReturnWindowPromise、返品可否の ReturnablePromise、固定額の返送料 ReturnShippingFeeFixedAmountPromise、再入庫手数料の RestockingFeePercentagePromise が返る。条件が記録されていなければ空リストになる。read_orders などのスコープが必要で、返品処理アプリで「顧客に約束した条件」をそのまま表示・適用する用途に使える。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" target="_blank" rel="noopener">Google が Workspace 向けのサブエージェント「Gemini minis」を発表 — 専用のメールアドレスと Drive を持ち、個人用とチーム用を用意</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Google は12月9日、企業向け Gemini の刷新の一環として、Workspace 内でユーザーと並行して作業する小型のサブエージェント「minis」を発表した。個人用はユーザー自身の認証情報で動き本人とのみやり取りし、チーム用は複数ユーザーのタスクやシステム間の引き継ぎを担う。それぞれ専用のメールアドレスと Google Drive を持ち、人間の同僚のように共同作業できる一方、アクセスできるのはユーザーが許可したシステムとデータに限られる。Gemini エージェントは Slack などの外部アプリとも連携し、タスクごとにモデルを選ぶか自動選択にもできる。料金や提供範囲は明らかにしていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" target="_blank" rel="noopener">Gemini in Chrome が保存した「スキル」を自動で適用するように — 会話でのスキル作成や参照ファイルの添付にも対応</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Chrome デスクトップ版の Gemini が、保存済みのスキルを閲覧中のページや作業内容に合うと判断した場合に自動で使うようになった。自動適用はスキルごとにオン・オフでき、従来どおり手動で呼び出すことも可能。作りたいスキルを Gemini に説明すると確認の質問を重ねながら作成してくれるほか、スタイルガイドやテンプレートなどの参照ファイルを添付して長いプロンプトなしで文脈を渡せる。Gemini in Chrome が使えるすべての地域・言語で順次展開される。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" target="_blank" rel="noopener">Anthropic 向け容量を予定していた Nscale の 8GW 級データセンター計画が一時停止 — 資金調達の遅れで2027年にずれ込む可能性</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>英 Nscale は、米ウェストバージニア州の Monarch Compute Campus（計画容量8GW）の工事を、資金調達の対応のため段階的に縮小すると明らかにした。初期容量1.38GW の約3分の1を Anthropic に供給する予定で、Anthropic は同拠点の Nvidia チップの利用に最大450億ドルを投じるとしていた。停止は年末年始の予定だったが2027年に延びる可能性があり、新たな資金調達は2027年第1四半期の完了を目指す。11月に予定していた IPO も延期している。データセンター事業者の資金を下支えしてきた Nvidia 自身も、提携するネオクラウドの資金調達や電力確保の遅れを警告している。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/" target="_blank" rel="noopener">【要更新】FortiManager に悪用済みの認証不備 CVE-2026-147577（CVSS 9.6）— 認証なしでリモートコード実行、FortiWeb などにも CVSS 9.8 の修正</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek</a>
+      </div>
+      <p>Fortinet は、FortiManager・FortiAnalyzer とそのクラウド版の不適切な認証の脆弱性 CVE-2026-147577 が実際に悪用されていると警告した。細工した HTTP/HTTPS リクエストで認証なしにコードを実行でき、8.0.3 / 7.6.9 で修正されている（一部は11月30日から提供）。管理者の IP アドレスへの接続制限や HTTP/HTTPS インターフェースの無効化が緩和策で、IoC も公開された。同時に FortiManager / FortiAnalyzer のパストラバーサル CVE-2026-149137 と FortiWeb の認証回避 CVE-2026-142383（いずれも CVSS 9.8）、FortiAuthenticator の CVE-2026-149138（CVSS 9.1）も修正している。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/" target="_blank" rel="noopener">【要対応】Cisco Secure Email Gateway で9月以降3件目の悪用済み脆弱性 CVE-2026-131530 — 細工したメールヘッダーで root 権限のコマンド実行</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek</a>
+      </div>
+      <p>Cisco は、Secure Email Gateway のアンチスパムエンジンがメールヘッダーを適切に処理しない問題 CVE-2026-131530 が悪用されていると公表した。単体の CVSS は 6.5 だが、複数の弱点の連鎖で認証なしに root 権限を得られるため Cisco は Critical と評価している。設定にかかわらず、アンチスパムエンジン 3.13.3-118 より前のハードウェア・仮想アプライアンスが対象で、再起動不要の更新で修正され、回避策はない。侵害の可能性がある場合はアプライアンスの再構築と認証情報・鍵の交換が推奨される。CISA は12月9日に KEV に追加し、連邦機関に12月12日までの対応を命じた。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/" target="_blank" rel="noopener">【要更新】F5 が悪用済みの BIG-IP APM の RCE（CVE-2026-145717、CVSS 9.3）と AI Guardrails の SSRF を修正 — NGINX の11件も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek</a>
+      </div>
+      <p>F5 は15件の脆弱性を修正し、うち2件は悪用が確認されている。BIG-IP APM の CVE-2026-145717 は、APM を有効にして VDI プロファイルを設定している場合に、認証なしで TMM 上でコードを実行される。Mandiant が報告し、F5 は侵害された機器の IoC を公開した。もう1件は CalypsoAI 由来の AI Guardrails / AI Red Team の SSRF（CVE-2026-144435、CVSS 8.5）で、管理者権限と既定で無効の設定が前提となる。CISA は両方を KEV に追加した。NGINX Plus や NGINX Open Source、Ingress Controller などでも High / Medium の11件が修正されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/" target="_blank" rel="noopener">【要更新】CISA が Linux カーネルの BPF の競合状態 CVE-2026-52910 を KEV に追加 — LLM を使った攻撃キャンペーンで悪用の試み</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek</a>
+      </div>
+      <p>CISA は、Linux カーネルの BPF reuseport で cBPF プログラムの切り離し時に RCU の猶予期間を待たないことで use-after-free が起きる CVE-2026-52910（CVSS 7.8）を KEV に追加した。ローカルの攻撃者が権限昇格や root でのコード実行に悪用できる可能性がある。CrowdStrike は12月7日の報告で、Apereo CAS を狙った LLM 支援型のキャンペーンの中で、10月に Ubuntu 24.04 に対する悪用の試み（おそらく失敗）を確認したとしている。修正は Linux の stable ツリーに取り込まれており、連邦機関は追加から3日以内の対応が求められる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/" target="_blank" rel="noopener">【要警戒】AI ツールを使ったとみられる攻撃が米国の少なくとも17州の失業保険システムを標的に — 7州がポータルを停止</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek（AP）</a>
+      </div>
+      <p>AP 通信によると、6日間にわたり少なくとも17州の失業保険システムが AI ツールを使ったとみられる攻撃を受け、少なくとも7州がポータルをオフラインにした。死亡者名義での申請の急増や、受給者のメールアドレス・銀行口座情報の不自然な変更が確認されている。ウィスコンシン州は受給者の情報保護のためポータルを停止し、申請処理は続けていると説明した。米労働省は各州との会合で説明を受けたとされ、専門家は州の歳入部門なども狙われる恐れがあるとして、当面は AI エージェントによるアクセスを遮断するよう呼びかけている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/" target="_blank" rel="noopener">Nestlé が不正アクセスを確認 — 従業員と一部の消費者・取引先のデータが対象、2つのグループが約98万件の窃取を主張</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/" class="source-link" target="_blank" rel="noopener">🔗 SecurityWeek</a>
+      </div>
+      <p>スイスの Nestlé は、攻撃者に従業員と一部の消費者・取引先に関するデータへアクセスされたことを認めた。事態は封じ込め済みで事業への影響はないとし、当局への届け出と対象者への通知を始めている。恐喝グループ Emperador は 51GB・約98万8,000件のユーザー記録を盗んだとして8,000万ドルを要求し、The Cabal も Azure AD / Entra のディレクトリから98万7,000件超を得たと主張している。両グループのサンプルは同一の記録を含んでおり、共通の出所が疑われるが、件数や内容は Nestlé は確認していない。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/" target="_blank" rel="noopener">Amazon Neptune が AI エージェント向けの長期記憶「NeptuneMemory」を Apache 2.0 で公開 — MCP サーバーとして Claude Code や Codex、Kiro などから共有</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>NeptuneMemory は、チームの知識を Neptune Analytics 上の共有グラフに保存し、エージェントがセッションをまたいで記憶を引き継げるようにするオープンソースのメモリーシステム。MCP サーバーとして動き、Kiro CLI、Claude Code、Codex、Cursor などから使える。各ターンを自動で記録してプロジェクトのルールをプロンプトに追加するほか、意思決定を根拠とともに保持し、使った手順の評価に応じて有用なものを優先表示する。社内テストでは Markdown で同じ知識を読み込む場合と比べ、コンテキストのトークンを最大80分の1に抑えられたという。自分の AWS アカウントで動かし、軽い用途ではアイドル時にゼロまで縮退する Graph Sessions も使える。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/" target="_blank" rel="noopener">Amazon SES に「Autonomous Replies」— 注文確認などのメールへの返信を AI エージェントが処理し、受信箱で双方向のやり取りが可能に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>Amazon SES の新機能 Autonomous Replies により、注文確認や予約リマインダー、ニュースレターを受け取った顧客がそのまま返信して質問や手続きを行い、企業側の AI エージェントが応答できるようになった。support や booking などの専用アドレス宛ての問い合わせにも対応する。エージェントは Amazon Bedrock AgentCore 上のものか、AWS Lambda 経由の独自ロジックを接続でき、受信・スレッド管理・会話履歴・返信の配信は SES が担う。SES が使える全リージョンで利用でき、コンソールのガイド付き設定は SES の Essentials / Pro / Enterprise プランに含まれる。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" target="_blank" rel="noopener">GitHub Copilot に「プログラムによるツール呼び出し」がパブリックプレビュー — モデルが JavaScript を書いて複数のツール呼び出しをまとめて実行</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>Copilot がツールを1回ずつ呼び出してその都度モデルに戻るのではなく、短い JavaScript プログラムを書き、run_program ツールで依存する呼び出しの連鎖やループ、大きな出力の絞り込みを行って最終結果だけを返せるようになった。多段のタスクが速くなり、コンテキストの消費とトークン数も減らせる。プログラムは Copilot ランタイム内の制限された環境で動き、ファイルシステムやネットワークに直接はアクセスできず、各ツール呼び出しには通常の許可プロンプトやフック、サンドボックス設定が適用される。全プランで利用でき、既定は無効。Copilot CLI 1.0.123、Copilot アプリ 1.7.0、Copilot SDK 2.0.11 以降で有効化できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/" target="_blank" rel="noopener">【要確認】npm のパッケージ設定に「Organizations」セクション — パッケージにアクセスできる組織を一覧・削除可能に</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>npmjs.com のパッケージ設定に、自分がメンテナンスするパッケージへアクセス権を持つ組織を表示し、削除できるセクションが追加された。パッケージは複数の組織と共有でき、各組織がメンテナンス権限を持てるうえ、組織のチームにメンバーがいなくなってもアクセス権は残るため、把握していない権限が放置されがちだった。サプライチェーン攻撃への対策として、不要になった組織のアクセス権を定期的に見直すことが推奨されている。セクションは、アカウントに直接アクセス権が付与されたパッケージのメンテナーにのみ表示される。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" target="_blank" rel="noopener">GitHub Desktop 4.0 が公開 — アカウントごとのコミット作者情報と、変更を分割して複数コミットを作る Copilot 支援コミット</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub Desktop 4.0 では、アカウントごとにコミット用の名前とメールアドレスを設定でき、割り当てたリポジトリで自動的に使われる。ターミナルやエディターなど他の Git アプリにもこの設定を共有できるが、既定では無効。また、含めたい変更を選ぶと Copilot がコミットを計画・分割し、それぞれにメッセージを付けて作成する機能が全 Copilot プランで使えるようになった。Desktop 自体は無料で、Copilot の機能には Copilot へのアクセスが必要。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" target="_blank" rel="noopener">Nvidia が遅れていた四半期報告書（10-Q）を提出 — リスク要因は3項目から11項目に、輸出規制違反の罰金は「重大になり得る」</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Nvidia は12月9日、提出が遅れていた 10-Q を SEC に提出し、リスク要因を前四半期の3項目から11項目に増やした。財務報告の内部統制は「もはや信頼すべきでない」とし、過去の決算を修正する可能性にも言及。台湾向け販売が審査中で、罰金は「合理的に起こり得て重大になり得る」とした。ネオクラウドが確約した容量を売れない場合に Nvidia が買い取る保証は11月時点で1,180億ドル。スタートアップ投資で約18億ドルの評価損を計上し、129億3,000万ドルの Hugging Face 買収がオープンモデルへの反対ロビー活動で影響を受ける恐れも初めて記載した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" target="_blank" rel="noopener">米共和党のホーリー上院議員がデータセンター建設を1年間停止する法案を提出 — 電気料金の全額負担など5条件を満たせば対象外</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>ジョシュ・ホーリー上院議員（共和党、ミズーリ州）は12月9日、既存施設の増強を含むデータセンター建設を1年間停止する「Moratorium on AI Data Centers Act」を提出した。共和党の上院議員がモラトリアムを求めるのは初めてという。電力などの公共料金を全額負担すること、受けている優遇措置の開示、地域住民の意見を聞く機会の確保、秘密保持契約を求めないこと、収用する土地に市場価格の150%を支払うことの5条件を満たす施設は対象外となる。11月の中間選挙ではデータセンターに関する47件の住民投票のうち建設推進側に有利な結果は1件だけだった。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-11 07:00 JST 更新 | 全19件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

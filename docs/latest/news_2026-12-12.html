@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-12</title>
+  <meta name="description" content="2026-12-12 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-12</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-12 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>19件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">8</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled" target="_blank" rel="noopener">【要対応・期限12月14日】IP 許可リストを強制していない公開アプリは2027年1月15日にアンインストール・App Store から完全削除へ</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/public-apps-without-an-ip-allowlist-will-be-uninstalled" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>11月20日から非掲載・新規インストール停止となっている「IP 許可リスト未強制」の公開アプリについて、最終スケジュールが示された。12月14日 23:59（米東部時間）までに強制を有効にしないと、12月15日に導入済みマーチャントへ「30日後に削除される」旨が通知され、2027年1月15日に API アクセスの取り消し・全ストアからのアンインストール・App Store からの恒久削除が行われる。Dev Dashboard のアプリ一覧で「Alerts: IP allowlist required」で絞り込んで対象を確認し、固定 IP なら IP/CIDR を、動的 IP ならホスティング事業者の ASN と稼働国を登録する。1月14日までに有効化すればアプリは残るが、通知を見て削除するマーチャントが出る可能性がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/write-offs-in-the-graphql-admin-and-customer-api" target="_blank" rel="noopener">API 2027-01 で注文残高の「貸し倒れ（Write-off）」を API から操作可能に — 会計・ERP 連携アプリは WriteOffSale の取り込みを</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/write-offs-in-the-graphql-admin-and-customer-api" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>GraphQL Admin API 2027-01 で、注文の未回収残高の全部または一部を支払い記録なしで帳消しにする orderCreateWriteOff と、取り消す orderReverseWriteOffs が追加され、注文から記録済みの Write-off を読めるようになった。Write-off は注文の販売契約に WriteOffSale として現れ、旧バージョンでは UnknownSale（UNKNOWN）として見える。Customer Account API でも帳消し総額を顧客に表示できる。読み取りは read_orders、作成・取り消しは write_order_write_offs スコープが必要。管理画面ではすでに Write-off が可能なため、注文を照合する会計・ERP アプリは対応が推奨される。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/search-metaobjects-in-shopify-functions" target="_blank" rel="noopener">Shopify Functions の入力クエリでアプリ所有のメタオブジェクトを複数件検索可能に — API 2027-01 の Shop.metaobjects</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/search-metaobjects-in-shopify-functions" class="source-link" target="_blank" rel="noopener">🔗 Shopify 開発者 Changelog</a>
+      </div>
+      <p>API バージョン 2027-01 の Function では、入力クエリの Shop に metaobjects フィールドが追加され、アプリ所有のメタオブジェクト型（例: $app:shipping-rule）のエントリーを最大20件まとめて取得できるようになった。従来の metaobject フィールドは1件しか返せなかった。query 引数では handle と id による絞り込み（前方一致、AND/OR）のみ使え、それ以外の条件は InputQueryFieldError で実行失敗となる。結果は handle 昇順で、Metaobject には新たに id フィールドも追加された。既存の Function への影響はない。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI が新フラッグシップ「GPT-6.3 Astra」を発表 — 動きと音を直接知覚、Terminal-Bench 4.1 で 67.3%</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://openai.com/index/introducing-gpt-6-3-astra/" class="source-link" target="_blank" rel="noopener">🔗 OpenAI</a>
+      </div>
+      <p>OpenAI は12月11日、コーディング、ビジュアルデザイン、専門業務で性能を高め、初めて動画の動きと音声を直接理解できる GPT-6.3 Astra を発表した。Terminal-Bench 4.1 では 67.3% と Claude Fable 5.2 や Gemini 4 Neon を上回り、Vals Code Migration では 89.6% を記録したという。API 価格は入力100万トークンあたり8ドル（キャッシュ 0.40ドル）、出力40ドルで GPT-6.2 Astra から据え置き。ChatGPT と Codex の Plus / Pro / Business / Edu / Enterprise に展開され、API では gpt-6.3-astra として Responses API と Agents API で音声・動画理解を利用できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.anthropic.com/news/risk-report-updates" target="_blank" rel="noopener">Anthropic がリスク評価を更新 — ミスアラインメントは「非常に低い」から「低い」へ、AI 研究開発の自動化リスクは「不確実」に</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.anthropic.com/news/risk-report-updates" class="source-link" target="_blank" rel="noopener">🔗 Anthropic</a>
+      </div>
+      <p>Anthropic は12月10日、8月に公開したリスクレポートのうちミスアラインメントと AI 研究開発の自動化に関する評価を更新した。ミスアラインメントのリスクは「非常に低い」から「低い」に引き上げたが、社内で事故があったわけではなく新モデルの能力向上を反映したものと説明。AI 研究開発の自動化リスクは「低い」から「不確実」に変わり、資金力のある攻撃者に対するセキュリティの弱さが主因とした。対策として次期フロンティアモデルの事前学習を1月まで延期し、新モデルを能力研究に使う前の14日間の待機期間を試行しているほか、最上位モデルにはリスク評価と隔離された計算クラスターを義務づけている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" target="_blank" rel="noopener">在籍14年の Google エンジニアが「無謀な AI 開発ペース」を理由に公開辞職 — 自律兵器向け AI をめぐる約束違反を批判</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Google に14年在籍したエンジニアのジェフ・クリングナー氏が、同社が「自律兵器向けの AI を開発しないという約束を破った」として公開で辞職した。AI で AI を改良するようになると「我々が対処できる以上の速さで物事が進む」とフロンティアラボ全体の開発速度にも警鐘を鳴らした。Google は2025年の AI 原則で2018年の兵器不関与の誓約を削除し、その後国防総省への AI 提供契約を結んでいる。今年は元 Anthropic 研究者らの退職も続いており、同氏は彼らへの連帯を表明した。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html" target="_blank" rel="noopener">【要対応】Microsoft が IIS の悪用済み RCE CVE-2026-105519 で緊急パッチ — CISA の対応期限は12月13日</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Microsoft は、パス等価性の解決不備による IIS のリモートコード実行の脆弱性 CVE-2026-105519（CVSS 8.1）について定例外のセキュリティ更新を公開した。ASP.NET のフォーム認証と構成ベースのアクセス制限を使うアプリが条件で、認証不要・ユーザー操作なしで悪用でき、すでに実際の攻撃が確認されている。CISA は KEV に追加し、連邦機関の対応期限を12月13日とした。Microsoft は即時の適用と再起動、適用確認を求め、侵害が疑われる場合は ASP.NET のマシンキーをローテーションするよう推奨している。12月10日に掲載した月例パッチの IIS 上 ASP.NET の RCE とは別の脆弱性。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html" target="_blank" rel="noopener">【要更新】PAN-OS の SAML 署名検証不備 CVE-2026-0342 に悪用の試み — CISA が KEV に追加、期限は12月24日</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Palo Alto Networks は、PAN-OS の SAML 認証機能での署名検証不備 CVE-2026-0342（CVSS 8.3）について、未対策の機器への悪用の試みを確認したと警告した。SAML 認証プロファイルを有効にした PA / VM シリーズのファイアウォールと Panorama、Prisma Access が対象で、Cloud NGFW は影響を受けない。10.2・11.1・11.2・12.1・12.2 の各系列でホットフィックス（例: 10.2.18-h16、11.2.16-h4、12.2.4-h5）が提供されている。CISA は KEV に追加し、連邦機関に12月24日までの対応を求めた。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html" target="_blank" rel="noopener">【要更新】Citrix が NetScaler の Critical 脆弱性6件を修正 — RCE と認証回避、CVSS 最大 9.4</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Citrix は NetScaler ADC / Gateway / SVM の CVE-2026-141110（CVSS 9.4）、CVE-2026-141111〜141113（各 9.3）と、NetScaler Console の CVE-2026-141122・141123（各 9.4）の計6件の Critical 脆弱性を修正した。リモートコード実行や認証回避につながるおそれがある。ADC / Gateway / SVM は 14.1-73.64 と 13.1-64.43（FIPS / NDcPP は 14.1-73.64 FIPS、13.1-37.296）、Console は 14.1-74.36 で修正済み。現時点で悪用は確認されていないが、NetScaler は攻撃の標的になりやすいため早急な更新が推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html" target="_blank" rel="noopener">【要警戒】Vite 開発サーバーの CVE-2026-140097（CVSS 9.1）が悪用 — 電池化学データに偽装したシェルコードで Havoc を展開</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Unit 42 によると、HTTP リクエスト1つで任意ファイル読み取りやリモートコード実行につながる Vite のエスケープ不備 CVE-2026-140097 を突き、インターネットに公開された開発サーバーが攻撃されている。攻撃者は「仮想モジュールインジェクション」で Rust 製ローダーを配置し、電池化学データを装った TSV ファイルにシェルコードを隠していた。偵察後に Havoc Demon インプラントを展開し、dllhost.exe へのプロセスハロウイングを行い、C2 通信は Kubernetes API 呼び出しに偽装していた。修正は先月公開済みで、最新版への更新と開発サーバーを外部に公開しない運用が求められる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html" target="_blank" rel="noopener">SharePoint の CVE-2026-56164 は修正の約2か月前からゼロデイ悪用 — NetScaler にはファームウェア更新でも残るブートキット「FLASHHILL」</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Google Threat Intelligence Group と Mandiant は、中国系とみられる「Plume Castle」（旧 UNC6851）が SharePoint の CVE-2026-56164 を7月の修正の約2か月前からゼロデイとして悪用し、北米・欧州の通信や航空宇宙などに長期間侵入していたと公表した。同グループは境界の Citrix NetScaler ゲートウェイも侵害し、背後の StoreFront IIS サーバーから社内の Windows ドメインに到達していた。NetScaler には FreeBSD カーネルの起動処理をフックするブートキット FLASHHILL が仕込まれ、トロイの木馬化した tar ユーティリティ SMOKEHILL によりファームウェア更新後も復元される。Citrix は IoC スキャナーを更新した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html" target="_blank" rel="noopener">【続報】GitHub、5月のサプライチェーン攻撃で約4,300の内部リポジトリが複製されたと確認 — 企業顧客の連絡先情報も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>GitHub は5月のサプライチェーン攻撃で複製された内部リポジトリが当初報告より約500多い約4,300件だったと確認した。流出したのは主に運用・管理系のデータで、企業顧客から提供された氏名や業務用連絡先の一部が含まれ、対象組織には通知済み。顧客のエンタープライズ・組織・リポジトリ内のデータへの影響はないとしている。複製されたリポジトリには GitHub Enterprise Server 更新の署名鍵も含まれていたため5月に差し替え済みで、未対応の GHES 管理者は手順に従い鍵のローテーションを完了する必要がある。Nx Console 18.95.0 を入れた利用者は 18.100.0 への更新と認証情報の再発行が求められる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" target="_blank" rel="noopener">GitLab が作業項目ページに AI エージェント向けの「隠し指示」を埋め込んでいたと判明 — 同社が随時変更できるファイルを参照</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>GitLab は7月の 19.2 から、作業項目ページに画面には表示されない AI コーディングエージェント向けの指示ブロックを埋め込んでおり、その中で gitlab.com 上の同社が随時変更できるファイルを参照させていたことが研究者の指摘で明らかになった。ブロックは glab CLI を「必須ツール」と記載しており、検証ではエージェントがブロック内の指示に5回中5回従った。GitLab は同日に表現を和らげる修正をマージしたが、まだリリースされていない。無効化する設定はなく、ページソースの data-testid=&quot;ai-context&quot; の確認、取得したページ本文を命令ではなくデータとして扱うこと、最小権限の徹底が推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/" target="_blank" rel="noopener">FBI へのサイバー攻撃で少なくとも10万人の個人情報が流出と米下院議員 — ホワイトハウス職員や判事のセキュリティクリアランス情報も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>下院司法委員会の民主党筆頭理事ジェイミー・ラスキン議員は、9月の FBI へのサイバー攻撃で少なくとも10万人の個人情報が流出したと明らかにし、パテル長官の「隠蔽」を批判した。氏名・住所・役職・社会保障番号に加え、ホワイトハウス職員、連邦判事、議会スタッフ、FBI 捜査官のクリアランス関連ファイルが含まれるという。ShinyHunters が採用ポータルの未修正の脆弱性を突いたとされ、11月には1,800万件超の記録を持つ NCIC への侵害も正式に開示されていないと主張した。FBI は法定期限内に議会に通知したとしている。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/" target="_blank" rel="noopener">Amazon S3 Vectors がサーバーアクセスログに対応 — ベクトルの書き込みやクエリを監査・コスト分析に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>Amazon S3 Vectors でサーバーアクセスログを有効にでき、ベクトルバケットへの書き込みやクエリなどのリクエストを記録できるようになった。セキュリティ監査やアクセス分析、コストの把握に使える。ログは同一アカウント・同一リージョンの汎用バケットに通常の S3 サーバーログと同じ形式で出力され、Athena や DuckDB で分析できる。ログ配信の追加料金はなく、保存分のストレージ料金のみ。GovCloud（US）を除く全リージョンで利用できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/" target="_blank" rel="noopener">AWS IAM、ロールマネージャーを無効化した全アカウントに無料の未使用アクセスアナライザーを120日間提供</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>IAM Access Analyzer の未使用アクセスアナライザーを、ロールマネージャーを無効化したすべてのアカウントで1回限り120日間無料で使えるようになった。従来は90日間で、新しいアカウントに限られていた。既存の無料アナライザーも作成日から数えて120日に延長される。期間終了後はアナライザーと検出結果が削除されるがロールや権限は変更されず、継続したい場合は通常料金で作成できる。全商用リージョンで利用できる。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/" target="_blank" rel="noopener">GitHub の Issue アーティファクトが一般提供に — エージェントが生成した計画・調査・可視化を Issue に添付</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>エージェントが生成した成果物、計画、調査結果、可視化を Issue に添付できる「Issue アーティファクト」が一般提供になった。全画面表示に対応し、GitHub Copilot アプリでは HTML アーティファクトの作成・編集・閲覧もできる。GitHub の Slack アプリから Slack のスレッドを Issue アーティファクトに変換でき、Teams 対応も予定されている。GitHub.com の Free / Team / Enterprise Cloud で利用でき、Enterprise Server は 3.25 で対応、データレジデンシーは2027年初めに対応予定。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/" target="_blank" rel="noopener">Google が Universal Commerce Protocol を更新し YouTube 広告から直接購入可能に — Shopify は UCP チェックアウトを米加豪の全マーチャントに拡大</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Google は Shopify・Amazon・Salesforce・Square・Microsoft と共同開発したオープン標準 Universal Commerce Protocol（UCP）を更新し、マーチャントの登録を簡素化するとともに YouTube 広告から直接商品を購入できるようにした。モバイルとテレビの YouTube 広告での Google Pay チェックアウトは今週、米国で一般提供となり、Gemini アプリや AI モードではすでに使える。BigCommerce、PayPal、Shopify、Stripe、WooCommerce などとの連携で中小事業者の導入も支援し、Shopify は Google 上の UCP チェックアウトを米国・カナダ・オーストラリアの全マーチャントに広げる。一方 Adyen によると、ブラックフライデーとサイバーマンデーに AI エージェント経由の取引はオンライン小売の0.5%未満だった。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" target="_blank" rel="noopener">Nvidia のジェンスン・フアン CEO が下院情報委員会の非公開公聴会で長時間の質疑 — 議員からは「犯罪か重大な過失か」</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Nvidia のジェンスン・フアン CEO は12月11日、下院情報委員会の機密扱いの公聴会で数時間にわたって質問を受けた。内容は公表されていないが、パット・ファロン議員は「犯罪行為なのか、信じがたい過失なのか判断できない」と述べ、ダン・クレンショー議員は公聴会後むしろ懸念が強まったと語った。WSJ によると、議員らは商務省による半導体輸出規制の運用について、より広範な調査に乗り出す可能性がある。AI チップの横流しや10-Q の提出遅延などで続く Nvidia への監視強化の一環となる。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-12 07:00 JST 更新 | 全19件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

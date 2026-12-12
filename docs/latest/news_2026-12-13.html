@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-13</title>
+  <meta name="description" content="2026-12-13 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-13</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-13 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>17件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">0</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/blog/app-security-updates-patch-your-id-token-validation" target="_blank" rel="noopener">【要対応】Shopify アプリライブラリ7種で ID トークン検証の不備を修正 — 利用中の開発者は更新と再デプロイを</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/blog/app-security-updates-patch-your-id-token-validation" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>Shopify の公式アプリライブラリ7種で、ID トークンが想定したアプリのサーフェス向けに発行されたものかを完全には検証していない問題が見つかり、修正版が公開された。対象ライブラリを使っている場合や、Admin の ID トークンを自前で検証している場合は、できるだけ早く更新して再デプロイする必要がある。あわせて、公開アプリはネットワークアクセスの宣言と有効期限付きアクセストークンへの移行を2027年1月1日までに済ませないと App Store から非掲載になり、新規インストールもブロックされると改めて案内している。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/polaris-2-1-r-c-1" target="_blank" rel="noopener">Polaris 2.1 のリリース候補版がテスト可能に — 新しいピッカーやテーブル機能、CSP や対応ブラウザの変更に注意</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/polaris-2-1-r-c-1" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>Polaris 2.1 RC が CDN で公開された。polaris-2.js を読み込んでいるアプリは、安定版になると自動で 2.1 に移行する。ピッカー3種やクイック編集フィールド、テーブルのネスト行・検索バー・保存ビューなどが追加された。一方で、アイコンとフォントの配信元が shopify-assets.shopifycdn.com に変わるため、CSP の許可が必要になる。対応環境も Chrome 125+・Safari 18+・React 18+ に引き上げられた。ほかにも、マネーフィールドが既定で負の値を受け付けるようになる、javascript: の URL が無効になるなど、挙動が変わる点がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference" target="_blank" rel="noopener">API 2027-01 でメタフィールド型 blog_reference / list.blog_reference が追加 — 商品やコレクションにブログを紐づけ可能に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/new-metafield-definition-types-in-graphql-blog_reference-list-blog_reference" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>API 2027-01 から、オンラインストアのブログを参照するメタフィールド定義型が GraphQL Admin API と Storefront API で使えるようになる。単一のブログを参照する blog_reference と、複数を参照する list.blog_reference の2種類。Blog が MetafieldReference ユニオンに加わり、Liquid では blog オブジェクトとして値を取得できる。商品ページにケアガイドのブログを表示したり、コレクションに季節のルックブックを紐づけたりする用途を想定している。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/add-linkedcollections-field-to-collectionsource" target="_blank" rel="noopener">API 2027-01 の CollectionSource に linkedCollections — 共有ソースを使っているコレクションを直接取得可能に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/add-linkedcollections-field-to-collectionsource" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>GraphQL Admin API 2027-01 で、CollectionSource インターフェースにページネーション対応の linkedCollections フィールドが追加された。あるコレクションソースを使っているコレクションを、作成日時の古い順に取得できる。これまではストア内の全コレクションを走査する必要があったが、ソースを編集・削除する前に影響範囲をマーチャントへ示せるようになる。既存のクエリへの影響はない追加的な変更。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">Anthropic のプロアクティブエージェント「Claude Duet」がリサーチプレビューを終了 — Pro・Max・Ultra・Team でウェイトリストなしに</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://claude.com/changelog/claude-duet-out-of-research-preview" class="source-link" target="_blank" rel="noopener">🔗 Claude Changelog</a>
+      </div>
+      <p>Anthropic は12月10日、メールやカレンダーなど接続したツールを確認し、頼まれる前にタスクを始めるエージェント「Claude Duet」のリサーチプレビューを終了した。Pro・Max・Ultra・Team プランの利用者は、iOS・Android・Mac・Web でウェイトリストなしに使える。Team プランでは12月17日に有効になる（オーナーは前倒しも無効化も可能）。EEA・英国・スイスではまだ提供されていない。メール送信や購入など重要な操作の前には確認を求めるが、スケジュールされたタスクの実行時は確認なしで進む場合がある。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" target="_blank" rel="noopener">OpenAI の売上成長が大きく鈍化と WSJ 報道 — 11月は大半の目標に届かず、企業向けは目標比42%未達</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>WSJ によると、OpenAI は11月の売上目標の大半を達成できず、夏から秋にかけての成長が鈍った。企業向け製品の売上は目標を42%下回り、法人顧客の売上は前月比で約1%増、コンシューマー事業は6%増にとどまった。GitHub、Jane Street、OpenRouter の支出も大きく減ったという。値下げや GPT-6.2 の不評が要因とみられ、同社は新モデル GPT-6.3 Astra での巻き返しを狙っている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" target="_blank" rel="noopener">Google がデータラベリング企業 Mercor との取引を一時停止か — 中国企業による米国モデルの「蒸留」を許したとの疑惑の中で</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Forbes によると、Mercor の大口顧客である Google が同社との作業を一時停止した。関係者は、同社の中国事業とは関係ないと説明している。Mercor をめぐっては、中国の AI 企業による米国モデルの蒸留を許していたとの告発が出ていた。CEO は疑惑を否定し、中国向けの売上は1%未満だとしているが、The Economist に対して中国事業を縮小していることを明らかにした。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" target="_blank" rel="noopener">元 Anthropic・OpenAI の安全性研究者が非営利団体 Encode に参加 — AI 開発ペースを法で抑えるよう議員に働きかけ</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Anthropic の元安全性担当 Gavin Weinberg 氏と、OpenAI の元担当 Jasmine Wang 氏が、AI 政策の非営利団体 Encode に技術政策アドバイザーとして加わった。Weinberg 氏は、AI 研究所が再帰的自己改善に向かって競争していると主張し、Anthropic の研究開発に占める Claude の割合が2月から8月に約1%から約26%へ増えたと述べた。Encode は、州がフロンティア AI の計算資源を制限できるようにするカリフォルニア州の SB 27 を共同提案している。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html" target="_blank" rel="noopener">【要対応】Ledger の SDK に署名用乱数の偏り — Bitcoin アプリ 2.6.0 未満の Taproot アカウントなど8アプリで秘密鍵を導出される恐れ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Ledger の SDK で、署名に使うワンタイム値の分布に偏りがあり、十分な数の署名を集めると秘密鍵を導出される恐れがあることがわかった。対象は、Bitcoin アプリ 2.6.0 より前のバージョンで送金した Taproot アカウント（bc1p）と、Kaspa、Qtum、Acre などほか7アプリ。過去の署名は公開済みのため、アプリを更新するだけでは保護されない。更新後に新しいアカウントへ資金を移すよう求めている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html" target="_blank" rel="noopener">【続報・要確認】HashiCorp が HCP Terraform への不正アクセスで一部顧客に影響と確認 — サービスは復旧時期未定で停止中</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>HashiCorp は、ホスト型の HCP Terraform（旧 Terraform Cloud）で不正アクセスがあり、「ごく一部」の顧客に影響したと発表し、対象の顧客には個別に連絡した。HCP Terraform にはステートファイルや変数、プロバイダーの認証情報、トークンが保存されていることがあるが、それらにアクセスされたかは明らかにしていない。セルフマネージド版の Vault や Terraform などは影響を受けておらず、署名鍵が侵害された形跡もないという。先週の自動化アカウントの悪用との関係は示していない。Aikido は、保存している認証情報の棚卸しとクラウド監査ログの確認を勧めている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html" target="_blank" rel="noopener">【要更新】IIS の HTTP.sys に web.config の machineKey が漏えいする「IIS2Bleed」CVE-2026-145705 — 悪用を狙ったスキャンが始まる</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>12月の月例パッチで修正された HTTP.sys の境界外読み取り CVE-2026-145705（CVSS 7.5）を狙ったスキャンを Previdian が観測した。ハニーポットへの試行は7つの IP アドレスから61回。認証なしで web.config の machineKey を読み取られ、コード実行につながる恐れがある。悪用には、HTTP/2 か HTTP/3 が有効で、web.config に明示的な machineKey があるなど、4つの条件がすべてそろう必要がある。インターネットに公開している IIS サーバーから優先してパッチを適用すべきだ。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html" target="_blank" rel="noopener">Microsoft が Turla 系グループの新バックドア「ShadowWraith」を解説 — 送られた C# コードをメモリ上でコンパイル・実行</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Microsoft は、ロシアの Secret Blizzard（Turla）のサブクラスターとみられる Storm-2453 が使う Windows バックドア「ShadowWraith」を公開した。攻撃者が送った C# コードをメモリ上でコンパイルして実行するため、感染後に機能を自由に変えられる。主な標的はアジアと中東のネットワーク。Microsoft は Defender の検出名を公開し、もう一方のサブクラスターが使う難読化ライブラリ向けの難読化解除ツールも GitHub で公開した。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/" target="_blank" rel="noopener">OpenAI の GPT-6.3 Astra が Amazon Bedrock で一般提供に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>OpenAI の新フラッグシップモデル GPT-6.3 Astra が、発表の翌日から Amazon Bedrock で使えるようになった。長時間の推論が必要なコーディングやデザイン、専門的な業務を想定している。Bedrock 上で他社モデルと同じ API やガードレールを使って組み込める。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/" target="_blank" rel="noopener">AWS Network Load Balancer が QUIC の Connection ID 暗号化に対応 — 外部からのセッション追跡やバックエンド構成の推測を防止</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>NLB が、QUIC の Connection ID に含まれるルーティング情報を IETF の QUIC-LB 仕様に沿って暗号化できるようになった。鍵は NLB が生成して Secrets Manager に保存し、既定で7日ごとにローテーションする。ターゲット側は Secrets Manager の API や EKS の CSI ドライバーなどで鍵を取得する。ターゲットグループの作成時に有効化でき、NLB の追加料金はかからない（Secrets Manager の料金は別途）。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/" target="_blank" rel="noopener">Amazon Aurora DSQL がポイントインタイムリカバリに対応 — 最大35日の保持期間内でナノ秒単位の時点に復元</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>サーバーレスの分散 SQL データベース Aurora DSQL で、継続的なバックアップによるポイントインタイムリカバリが使えるようになった。保持期間は1〜35日で設定でき、その範囲の任意の時点を指定して新しいクラスターとして復元する。これまでの定期スナップショットでは取れなかった、スナップショット間の書き込みも復旧できる。全リージョンで提供され、ストレージと復元操作に料金がかかる。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/" target="_blank" rel="noopener">GitHub Copilot の CLI と SDK に分類・ルーティング向けの「デシジョンモデル」— 選択肢ごとの確率を1回で返す（パブリックプレビュー）</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>Copilot に、Yes/No・多肢選択・スコアリングの質問に答えて、各選択肢の確率を1回の処理で返す「デシジョンモデル」がパブリックプレビューで追加された。SDK の decisions.ask では、同じコンテキストを共有する最大32問を1リクエストで送れる。CLI では copilot -p に --decision を付け、標準入力をコンテキストにして JSONL で結果を受け取れる。gpt-6-luna-decisions などが用意され、全 Copilot プランのプログラムとヘッドレスの用途で使える。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" target="_blank" rel="noopener">GitHub Copilot で GPT-6.3 Astra が一般提供に — VS Code、JetBrains、Xcode、Copilot CLI などで選択可能</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>OpenAI の GPT-6.3 Astra が GitHub Copilot で一般提供になった（段階的に展開中）。Copilot Pro+・Max・Business・Enterprise で利用でき、VS Code、Visual Studio、JetBrains、Xcode、Eclipse、Copilot CLI、コーディングエージェント、github.com、モバイルのモデルピッカーから選べる。従量課金ではプロバイダーの定価で請求される。Business と Enterprise では、管理者が無効にしない限り新しいモデルとして自動で有効になる。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-13 07:00 JST 更新 | 全17件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

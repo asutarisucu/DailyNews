@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-14</title>
+  <meta name="description" content="2026-12-14 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-14</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-14 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>16件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/read-created-and-updated-sources-with-collectionupdatepayload-changes" target="_blank" rel="noopener">API 2027-01 の collectionUpdate に changes フィールド — 作成・更新したコレクションソースを直接返す</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/read-created-and-updated-sources-with-collectionupdatepayload-changes" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>GraphQL Admin API 2027-01 で、CollectionUpdatePayload に新しい changes フィールドが追加される（12月18日から有効）。sourcesToCreate で作成したソースは createdSources、sourcesToUpdate で更新したソースは updatedSources として入力順に返り、新しく作られた包含・除外条件も含まれる。これまではタイトルで照合したり、更新前後のコレクションを比較したりして新しい ID を推測する必要があった。changes は失敗時や非推奨の input 引数を使った場合は null になり、アプリが読めないメタフィールド条件は省かれるため、件数が入力と一致しない場合がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/declarative-collection-reorders-with-operation" target="_blank" rel="noopener">API 2027-01 で collectionReorderProducts に宣言的な operation 引数 — 最終的な並び順を指定、1回で最大1,000商品</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/declarative-collection-reorders-with-operation" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>手動ソートのコレクションで商品を並べ替える collectionReorderProducts に、任意の operation 引数が追加された。商品をまとめて先頭・末尾・指定位置に動かす toPosition と、商品ごとに最終的なインデックスを指定する toIndexes の2種類があり、現在の並び順を事前に読み込む必要がなくなる。1リクエストの上限は従来の moves の250件から1,000件に増える。moves と operation は併用できず、どちらも非同期ジョブとして実行される。既存の moves はすべてのバージョンでそのまま使える。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/read-variant-scoped-collection-membership-with-memberships" target="_blank" rel="noopener">API 2027-01 でバリアント単位のコレクション所属を一括取得可能に — Collection.memberships と ProductVariant.inCollection</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/read-variant-scoped-collection-membership-with-memberships" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>2026-07 からコレクションに商品の一部のバリアントだけを含められるようになったが、従来の商品単位のフィールドではどのバリアントが含まれるかを判別できなかった。API 2027-01 では Collection.memberships と Product.collectionMemberships が追加され、商品全体の所属か一部バリアントの所属かを区別して、バルク操作でも取得できる。Collection.hasVariant と ProductVariant.inCollection で個別のバリアントの所属も確認できる。既存の Collection.products などは引き続き動作するため、すぐに対応する必要はない。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/mastercard-transaction-link-identifier-in-the-payments-apps-api" target="_blank" rel="noopener">Payments Apps API 2027-01 で Mastercard の Transaction Link Identifier を送信可能に — サブスク更新などを元の取引に紐づけ</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/mastercard-transaction-link-identifier-in-the-payments-apps-api" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>決済アプリが Mastercard の Transaction Link Identifier（TLID）を Shopify に渡せるようになった。paymentSessionResolve に transactionLinkId 引数、verificationSessionResolve の card 入力に transactionLinkId フィールドが追加される。Shopify はこれを使い、サブスクリプションの更新などマーチャント起点の後続決済を元のカード決済や認証に紐づける。TLID は22文字で、形式が不正でも無視されるだけで決済は失敗しない。対応は任意。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener">Anthropic が Claude 利用者約49万人を調査 — 最も多い要望は「より安全な AI 開発」の32%</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Anthropic は Claude と Claude Code の利用者49万74人を対象にした、同社が「史上最大の質的調査」と呼ぶ調査の結果を公表した。最も多かった要望は AI をより安全に開発してほしいというもの（32%）で、AI へのアクセス改善（27%）が続いた。豊かな国では安全性を求める声が多く、そうでない国では価格の高さを挙げる声が目立った。自分の生活への影響は肯定的に見る一方、他人への経済的影響は8割以上で否定的に語られた。ただし、自社サービスの利用者だけが対象のため、一般の人々を代表する結果ではない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" target="_blank" rel="noopener">テトリスなどのレトロゲームで AI エージェントの攻撃を妨害 — 目標達成が21%減り、所要時間は2.7倍に</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>セキュリティ企業 Tracebit は、AWS 環境の脆弱性を探る AI エージェントに対し、テトリスやスペースインベーダー、フロッガーが妨害になるかを検証した。「勝てばアクセスキーを渡す」というメッセージ付きのゲームを環境に置くと、エージェントはゲームを解くプログラムを書いたり、抜け道を探したりして本来の目的から外れることが多かった。高性能なモデルの一部はゲームを罠と見抜いて先に進んだ。モデルと実験の平均で、確認された目標の達成は21%減り、所要時間は2.7倍、モデルの利用コストはおよそ2倍になった。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" target="_blank" rel="noopener">【続報・要対応】NemesIIS の攻撃者が AI フレームワーク「ARTEX」で ASP.NET の machineKey を探索 — パッチ後も侵入を維持される恐れ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>ASP.NET の脆弱性 NemesIIS（CVE-2026-142748）を悪用した攻撃者が、エージェント型 AI フレームワーク「ARTEX」を使い、侵害した IIS サーバーで machineKey やデータベースの認証情報を探していたことがわかった。Huntress によると、金曜時点で約3,051組織の約3,374台が侵害されている。Microsoft は「パッチだけでは盗まれた鍵による侵入は排除できない」として、侵害が疑われるサーバーでは machineKey を入れ替え（Web ファームでは全ノードで同じ新しい鍵）、ほかの秘密情報もローテーションするよう求めている。更新プログラムのない Windows Server 2012 / 2012 R2 は、オフラインにするかインターネットから切り離すよう勧告している。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html" target="_blank" rel="noopener">中国系グループ StormBamboo、ネパール・チベットの洪水を装ったフィッシングで200超の組織に Sliver を配布</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Volexity によると、中国系のスパイ活動グループ StormBamboo（Evasive Panda）が、2026年8月のネパール・チベット洪水を題材にした標的型メールで Sliver インプラントを配布した。メールは乗っ取られたネパール・バグマティ州政府のアカウントから送られ、侵害されたインド政府関連ドメインにある TAR.GZ アーカイブへ誘導していた。アーカイブ内の ZIP からローダー「HEADACHE」が起動して Sliver を実行する仕組みで、Mark of the Web や SmartScreen の警告を避ける狙いがあったとみられる。標的は主にチベットとネパールの組織など200超で、同グループは3月から9月に少なくとも5回の作戦を行った。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html" target="_blank" rel="noopener">【要警戒】不正なブラウザー拡張機能「WalletLink」が送金先と金額を改ざん — 伊・独の銀行アプリ14種を標的に MFA も回避</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>不正送金対策企業 Cleafy は、Windows の Chrome や Edge で拡張機能として動き、被害者が自分で始めた送金の受取人や金額を密かに書き換える「WalletLink」を報告した。イタリアとドイツの銀行アプリ14種を狙い、偽のオーバーレイでワンタイムコードを盗んで多要素認証を突破するほか、振込の控えや PDF を表示させず、不正の痕跡を残さない。Chrome の企業向けポリシー設定を悪用して Chrome ウェブストア外からインストールされ、請求書を装ったイタリア語のメールが配布経路の一つになっていた。付属プログラムがシステム全体でコマンドを実行できるため、感染した端末は初期化するよう勧めている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html" target="_blank" rel="noopener">タイの野党党首の iPhone に Paragon 製スパイウェア — 再起動や iOS 更新後も残る仕組み、Citizen Lab が報告</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Citizen Lab は、タイの野党党首ナタポン・ルアンパンヤウット氏の iPhone が、2026年2月から6月にかけて少なくとも5回、Paragon 製のスパイウェアに感染していたと報告した。メッセージを盗む機能は再起動や iOS のアップデート後も残るよう作られており、最初の2回の感染で iOS のシステムファイルが書き換えられていた。感染は2月の総選挙の翌日や6月の地方選挙の2日前など、政治的に重要な時期に集中している。Signal や WhatsApp のメッセージ、通話履歴を送信できたとされるが、どの顧客によるものかは特定されていない。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3" target="_blank" rel="noopener">Amazon OpenSearch Service が S3 の構造化データを直接取り込み可能に — パイプライン不要、東京リージョンでも提供</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>Amazon OpenSearch Service のマネージドドメインで、S3 上の構造化データを取り込みパイプラインなしで検索可能にする「インテリジェント取り込み」が使えるようになった。JSON、NDJSON、JSON 配列のファイルを読み込み、指定した変換を適用でき、セマンティック検索用のスパースベクトル埋め込みも生成できる。一度きりの移行やバックフィル向けの取り込みジョブと、継続的に同期する取り込みストリームを選べる。東京を含む7リージョンで提供される。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/" target="_blank" rel="noopener">AWS Advanced Rust Driver Wrapper が一般提供に — RDS / Aurora のフェイルオーバーを高速化、IAM 認証にも対応</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>AWS は、RDS と Aurora の PostgreSQL・MySQL 互換データベース向けのオープンソースドライバー「Advanced Rust Driver Wrapper」を一般提供した。フェイルオーバーや Blue/Green の切り替え、Aurora Global Database の切り替えにかかる時間を短縮し、Secrets Manager と IAM トークンによる認証も追加する。tokio-postgres と SQLx の上で動き、元の API を保つためコードの変更は最小限で済む。ライセンスは Apache 2.0 で、deadpool によるコネクションプールも任意で使える。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/" target="_blank" rel="noopener">GitHub Copilot の画像生成が一般提供に — GPT Image 2.5 Flare を使い、VS Code や Copilot CLI からプロジェクト用の画像を作成</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>チャットで説明した画像を生成してプロジェクトにファイルとして保存できる Copilot の画像生成機能が一般提供になった。Copilot Pro・Pro+・Business・Enterprise で利用でき、VS Code、GitHub Copilot アプリ、Copilot CLI、github.com のクラウド版 Copilot から使える。モデルは GPT Image 2.5 Flare で、会話内でのプレビューや編集、任意の「Made with AI」透かしに対応する。セッションのモデルとは別に課金されて AI クレジットを消費し、組織・エンタープライズのオーナーが利用を管理できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/" target="_blank" rel="noopener">GitHub Copilot アプリで Word・Excel・PowerPoint ファイルを作成・編集可能に（パブリックプレビュー）</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub Copilot アプリで、アプリを離れずに Word・Excel・PowerPoint ファイルを作成・編集できるようになった。ファイルは会話の横のキャンバスで開き、Microsoft アカウントでサインインして接続する。個人向けプランでは既定で有効、Business と Enterprise では既定で無効で、Copilot のポリシーで管理される。Microsoft 365 Copilot のライセンスがあれば Copilot がファイルを直接変更でき、新しいファイルは Microsoft 365 の権限に従って OneDrive に保存される。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/" target="_blank" rel="noopener">Nvidia チップ横流し疑惑の Megaspeed の実態解明に関わった非営利団体 C4ADS「氷山の一角にすぎない」</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>ワシントン D.C. のセキュリティ系非営利団体 C4ADS は、チップ横流し疑惑の中心にあるシンガポールの Megaspeed の隠れた所有関係の追跡に協力した。事務局長のバルン・ビラ氏は、公になっている内容は「氷山の一角」だと語っている。同団体の9月の報告書は、輸出規制対象の Nvidia 製チップが流出する経路として、大学による購入、ベトナム・インド・マレーシア経由の積み替え、中国政府と関係する可能性のある外国企業を装った買い手の3つを挙げた。報告書は Megaspeed の2022〜2025年の Nvidia 製品輸入46億ドルを規模と所有構造の面で問題視したが、中国に渡ったとは断定しておらず、同社は不正を否定している。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/" target="_blank" rel="noopener">Broadcom の AI チップ売上が前年比245%増の223億ドル — 2027年度の AI 売上見通しを1,250億ドルに上方修正</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://siliconangle.com/2026/12/09/its-business-as-usual-for-broadcom-as-ai-chip-sales-surge-245-driving-another-earnings-and-revenue-beat/" class="source-link" target="_blank" rel="noopener">🔗 SiliconANGLE</a>
+      </div>
+      <p>Broadcom が発表した2026年度第4四半期決算は、総売上高が前年比97%増の354億4,000万ドル、調整後 EPS が3.91ドルで、いずれも市場予想を上回った。AI チップの売上は245%増の223億ドルで、アナリスト予想の213億ドルを超えた。今四半期の AI チップ売上は260億ドル超を見込み、2027年度の AI チップ売上見通しも1,150億ドルから1,250億ドルに引き上げた。四半期配当も11%増の0.72ドルとした。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-14 07:00 JST 更新 | 全16件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

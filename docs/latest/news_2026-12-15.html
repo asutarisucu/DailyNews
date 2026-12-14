@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-15</title>
+  <meta name="description" content="2026-12-15 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-15</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-15 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>19件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/resolved-market-metafields-on-localization-in-api-version-2027-01" target="_blank" rel="noopener">API 2027-01 で Localization からマーケットのメタフィールドを解決済みの値で取得可能に — Storefront API・Functions・チェックアウト UI 拡張に対応</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/resolved-market-metafields-on-localization-in-api-version-2027-01" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>Localization オブジェクトが、購入者が該当するすべてのマーケットを考慮して解決したメタフィールドの値を返すようになった（12月14日から有効）。Storefront API には marketsMetafield / marketsMetafields（最大250件）、Function API には marketsMetafield、チェックアウト・注文状況の UI 拡張には shopify.localization.marketsMetafields が追加される。値は最も条件が細かいマーケットのものが使われ、同じ細かさなら handle がアルファベット順で先のマーケットが優先される。すぐの対応は不要だが、非推奨の Localization.market を使っているアプリは移行を計画するよう求められている。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook" target="_blank" rel="noopener">GraphQL Admin API 2027-01 に Tax Registration API と tax_registrations/update Webhook — 税務プラットフォームのパートナーが加盟店の税登録を同期</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/manage-merchant-tax-registrations-with-the-tax-registration-api-and-webhook" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>承認済みの Shopify Tax Platform パートナーアプリが、加盟店の税登録を taxRegistrations クエリで読み取り、taxRegistrationUpsert / taxRegistrationDelete で作成・置き換え・削除できるようになった。登録は地域コード・税務当局コード・登録種別の組み合わせで識別し、変更は TAX_REGISTRATIONS_UPDATE Webhook で通知される。対応地域は米国、カナダ、EU、英国、オーストラリア、ニュージーランド、ノルウェー、スイス、シンガポール。削除と再作成を短時間に行うと Webhook の順序が前後することがあるため、updated_at で比較し定期的に照合するよう案内されている。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" target="_blank" rel="noopener">OpenAI がデスクトップ版 ChatGPT に「Skydive」— 音声でパソコンを高速操作、最速で毎分300クリック</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>OpenAI は12月14日、話しかけるだけでパソコンを操作できる機能「Skydive」をデスクトップ版 ChatGPT に追加した。既存の音声機能より17倍速いとし、最速モードでは毎分300回クリックでき、同社の Terra モデルの約26倍の速さだという。Pro ユーザー向けで、計算資源を多く使うため、月額100ドルのプランでは週約5時間、月額500ドルのプランでは週約25時間まで使える。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" target="_blank" rel="noopener">Google が一般向け AI エージェント「Gemini agent」を公開 — Gmail・カレンダーと連携し、商品の注文や店舗への電話も代行</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Google は Gemini アプリの新しい「Agent」タブで、文脈を1つの会話にまとめて引き継ぐ一般向けエージェント「Gemini agent」の提供を始めた。カレンダー、Gmail、ドライブと連携し、商品の調査や監視、Universal Commerce Protocol（UCP）での注文、店舗への電話による在庫確認や予約までこなす。米国・カナダ・オーストラリア・韓国で Android、iOS、Web、macOS、Windows 向けに展開し、来年ほかの国にも広げる。一方で、同社にはエンタープライズ向けの Gemini agent や Minis、Tasks など似たエージェントが並び、役割の違いがわかりにくいとの指摘もある。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" target="_blank" rel="noopener">Perplexity が評価額350億ドルで資金調達、Nvidia も参加 — 売上の48%が企業向けに</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>AI 検索の Perplexity が、Nvidia の出資を含む資金調達を評価額350億ドルで完了した。調達額は明らかにしていない。2025年9月の評価額200億ドルから大きく上がった。企業向け事業が売上の48%を占め、Fortune 100 のうち52社が利用している。今年処理したトークンは1,000兆を超え、その74%がエージェントのタスクだという。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html" target="_blank" rel="noopener">Microsoft 365 の不備を突く「SoftSeal」攻撃 — 100超のブランドを装い、SPF・DMARC・ARC をすり抜けるなりすましメール</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Guardio の研究者が、無料の Microsoft 365 テナントにオンプレミス向けの受信コネクタを設定し、なりすましメールを送る攻撃キャンペーン「SoftSeal」を報告した。ブランドの SPF に登録された IP を偽のヘッダーに入れると Exchange がメールを「HybridOnPrem」扱いにし、偽装したドメインのまま Microsoft 経由で中継されるため、SPF・DMARC・ARC の検証を通過していた。Microsoft は12月6日に Defender for Office 365 の緊急修正を出し、全世界に封じ込めルールを適用、悪用されたテナントにも対処した。CVE は割り当てられておらず、勧告 ADV260002 で管理されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" target="_blank" rel="noopener">【続報・要対応】Vite の脆弱性 CVE-2026-140097 を悪用し、Claude Code や Codex の認証情報を盗むバックドアを設置</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>ネットワークに公開された Vite の開発サーバー（--host や server.host を指定）を狙う CVE-2026-140097（CVSS 9.1）の攻撃で、新たなインプラントが確認された。開発サーバーに隠しエンドポイント /_sw_rpc を仕込み、Node の http/https の処理を書き換えて任意の JavaScript を実行し、Claude Code、Codex、Antigravity、Gemini CLI やクラウドの認証情報を盗む。パスワードなしの sudo や Docker ソケットで root を奪い、SSH 鍵も追加する。Lupovis によると12月12日の7時間で3種類のインプラントが使われた。公開している開発サーバーを止め、SSH 鍵の削除、AI ツールのセッション取り消し、すべての秘密情報のローテーションを行うよう呼びかけられている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html" target="_blank" rel="noopener">ランサムウェア Akira の基盤を国際捜査で摘発 — 300超のサーバーとドメイン、約300万ユーロを押収</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>12か国の捜査機関が参加した「Dystopia」作戦で、12月9日にランサムウェア Akira のインフラが摘発され、300を超えるサーバーとドメイン、暗号資産と現金で約300万ユーロが押収された。ギャングに防弾ホスティングを提供したとされる25歳のウクライナ人がルーマニアで逮捕された。Bitdefender、Intel 471、Group-IB、Qintel も協力した。Europol と Eurojust によると、Akira は2023年3月以降に約1万2,000の被害者を出し、推定3億5,500万ユーロを脅し取ったとされる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html" target="_blank" rel="noopener">【要対応】メールクライアント Mailbird の公式インストーラーと自動更新にマルウェア — 4.39.1 以降への更新を</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Windows 向けメールクライアント Mailbird Next 4.38.2 の一部の公式64ビット版インストーラーと、アプリ内アップデートが改ざんされ、攻撃者がパソコンにアクセスできるマルウェアが含まれていた。4.39.1 以降に更新すると、このマルウェアを検出・削除し、セキュリティ警告を表示する（警告が出なければ感染していない）。同社は配布ファイルを取り下げ、侵害の痕跡（IoC）を公開したが、改ざんの経緯や時期はまだ明らかにしていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/" target="_blank" rel="noopener">【続報】NemesIIS を突く AI 主導の攻撃が米政府サイトに拡大 — 少なくとも80システムで確認、NASA なども被害</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>ASP.NET の脆弱性 NemesIIS（CVE-2026-142748）を狙い、AI を使った攻撃ツール「Artex」による攻撃が少なくとも80の政府システムで確認された。攻撃者のメモは中国語で書かれていた。研究者の調査では、.gov ドメインにパッチ未適用のサーバーが少なくとも1,800台残っている。Reuters によると NASA、国立公園局、エネルギー省のドメインも侵害され、社会保障局は一部の州とのシステム接続を切断した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html" target="_blank" rel="noopener">スパイウェア Predator のゼロデイ供給元は米 Kryptos Logic か — Amnesty などが調査結果を公表</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Amnesty International の Security Lab と Lighthouse Reports は、Intellexa のスパイウェア Predator が2021〜2024年にスマートフォンへの侵入に使ったゼロデイエクスプロイトを、米国のセキュリティ企業 Kryptos Logic が供給していたと指摘した。同社は Intellexa との過去の取引を認め、米財務省による制裁指定を知って関係を断ったと説明している。調査は2020年の訴訟資料やコード内の命名の特徴などを根拠にしており、名前の挙がった脆弱性はいずれも修正済み。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/" target="_blank" rel="noopener">Microsoft 365 で新たな障害 — 西ヨーロッパの Azure Front Door のルーティング層が原因、Teams や SharePoint に影響</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>12月14日、Azure の障害が解消された直後に、Microsoft 365 で新たな障害が発生した。Teams、SharePoint Online、OneDrive for Business、Office for the web、管理センター、Defender for Office 365、Microsoft Graph が影響を受け、報告はヨーロッパに集中した。Microsoft は西ヨーロッパの Azure Front Door のルーティング層の問題を認め、別のインフラへの迂回で一部が回復したが、根本原因と先の Azure 障害との関係は調査中としている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/" target="_blank" rel="noopener">AWS CodeBuild が Lambda MicroVM での実行に対応 — ビルドごとに隔離、Docker も利用可能</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/codebuild-lambda-microvm-support/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>AWS CodeBuild で、ビルドを Lambda MicroVM 上で実行できるようになった。ビルドごとに専用の MicroVM で隔離され、起動が速く、Docker も使える。最大8時間のタイムアウト、メモリ32GB・16 vCPU・ディスク128GB までの構成を秒単位の課金で利用でき、既存の buildspec はそのまま使える。東京リージョンを含む多くのリージョンで利用可能。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/" target="_blank" rel="noopener">DynamoDB の既存テーブルを、マルチリージョン強整合性（MRSC）のグローバルテーブルにデータごと変換可能に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-mrsc-convert-tables-data/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>Amazon DynamoDB で、データが入った単一リージョンのテーブルを、マルチリージョン強整合性（MRSC）のグローバルテーブルに変換できるようになった。元のテーブルでトラフィックを処理したまま、データを新しいレプリカにコピーする。変換後はリージョンをまたいだ強整合性の読み取りと、確認済みの書き込みのデータ損失ゼロ（RPO ゼロ）が得られる。ただし変換開始の時点から書き込みと強整合性の読み取りのレイテンシーは高くなる。MRSC に対応する15の商用リージョンで利用できる。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" target="_blank" rel="noopener">【要対応】npm が 2FA を回避するトークンでの直接公開を2027年2月28日に終了 — 該当トークンは自動で失効</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>npm は、2要素認証（2FA）を回避する granular access token（GAT）を使った直接公開を、2027年2月28日をめどに終了する。その時点で、直接公開の権限を持つ該当トークンはすべて自動的に失効する。CI からの公開を続けるには trusted publishing に移るか、メンテナーがリリースごとに 2FA で承認する staged publishing と新しいトークンを組み合わせる必要がある。2FA を使った直接公開は引き続き利用できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/" target="_blank" rel="noopener">GitHub のパッケージファイアウォールが PyPI に対応（パブリックプレビュー）— マルウェアや脆弱性のあるパッケージを自動ブロック</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>これまで npm のみ対象だった GitHub Enterprise Cloud のパッケージファイアウォールが、Python（PyPI）のパッケージにも対応した。Python のパッケージマネージャーをエンタープライズのファイアウォールのエンドポイントに向けると、インストール前に各パッケージがポリシーと照合される。既知のマルウェア、指定した深刻度以上の脆弱性、公開から日の浅いパッケージ、attestation のダウングレードをブロックできる。プレビュー期間中は無料。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/" target="_blank" rel="noopener">ClickHouse が評価額250億ドルで5億ドルを調達 — 1月の150億ドルから大幅上昇</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>分析データベースの ClickHouse が、Goldman Sachs Alternatives のグロース投資部門が主導するシリーズ E で5億ドルを調達した。評価額は250億ドルで、1月のシリーズ D（4億ドル、評価額150億ドル）から大きく上がった。5月時点で年間経常収益は2億5,000万ドル、顧客は4,000社だったが、現在は5,000社を超えるという。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/" target="_blank" rel="noopener">Apple、27.3 アップデートで Siri の Recap と Live Rewind の一般公開を延期</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Apple は12月14日に配信を始めたソフトウェアアップデート 27.3 で、Siri の新機能「Recap」と音声の「Live Rewind」の一般公開を見送った。改良を続けるためとしており、開発者向けと一般向けのベータ版では引き続き使える。27.3 では Siri の AI が対応するアプリが増え、4言語が追加され、iPad のカメラアプリや HomePod mini 2 でも Siri が使えるようになった。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html" target="_blank" rel="noopener">インド政府、WhatsApp・Telegram・Signal にアカウントと SIM の紐付けを義務化 — 2027年1月1日から</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>インド通信省は12月14日、WhatsApp、Telegram、Signal に対し、2027年1月1日から新規アカウントを SIM と紐付けるよう命じた。既存アカウントにも2026年12月31日時点で同じ確認を求める。盗んだ SIM を使ったフィッシングや詐欺への対策で、2025年11月に提案されていた。事業者は段階的な制限を経てから非対応アカウントをログアウトさせる方式を取れ、PC の Web 版は SIM のある端末と連携すれば引き続き使える。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-15 07:00 JST 更新 | 全19件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

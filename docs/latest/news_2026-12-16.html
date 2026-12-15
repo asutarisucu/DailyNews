@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-16</title>
+  <meta name="description" content="2026-12-16 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-16</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-16 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>21件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">8</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order" target="_blank" rel="noopener">【要対応】Shopify の ID が作成順を表さなくなる — 2027年1月18日から採番方式を変更、API 2027-04 では REST・Webhook の ID が文字列に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/shopify-ids-are-opaque-strings-and-will-no-longer-imply-order" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>2027年1月18日から全 API バージョンで ID の採番方式が変わり、ID が小さいほど古いレコードとは限らなくなる。既存の ID はそのまま有効で、グローバル ID やカーソルによるページネーションも従来どおり動く。API 2027-04 以降は、JavaScript などで 2^53 を超える整数の精度が落ちる問題を避けるため、REST Admin API と JSON Webhook の ID が数値ではなく文字列で返される。ID の大小で新旧を判定したり、最大 ID を同期のチェックポイントにしたりしているアプリは、GraphQL の sortKey: CREATED_AT や REST の created_at_min / created_at_max など作成日時ベースの処理に切り替える必要がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes" target="_blank" rel="noopener">API 2027-01 に orderEditUpdateShippingAddress — 注文編集で配送先住所を変更し、再計算した税額を確定前に確認可能に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/change-an-order-s-shipping-address-during-an-order-edit-and-get-recalculated-taxes" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>GraphQL Admin API 2027-01 で、orderEditBegin で始めた注文編集セッションの中から配送先住所を変更できる orderEditUpdateShippingAddress ミューテーションが追加された。新しい住所で税額を再計算した CalculatedOrder を返すため、税額や未払い残高への影響をマーチャントに示してから orderEditCommit で確定できる。対象は完全に未発送の注文のみで、現時点では商品の追加など他の変更と同じセッションでは使えない。利用には write_order_edits と read_order_edits スコープが必要で、従来の orderUpdate の動作は変わらない。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/customer-last-order-now-respects-the-callers-order-access-scopes" target="_blank" rel="noopener">【要確認】顧客の「最終注文」がアプリの注文アクセススコープに従うように — 読めない注文なら Customer.lastOrder などが null に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/customer-last-order-now-respects-the-callers-order-access-scopes" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>GraphQL Admin API の Customer.lastOrder と CustomerSegmentMember.lastOrderId、REST の Customer リソースの last_order_id / last_order_name が、Customer.orders と同じ注文アクセス規則に従うようになった。read_only_own_orders や read_marketplace_orders など限定的な注文スコープのアプリは、最新の注文を読めない場合 null を受け取り、注文スコープのないアプリでは REST の2項目が常に null になる。全 API バージョンが対象で、段階的に展開される。null を想定した処理にし、読める最新の注文は Customer.orders(first: 1, sortKey: PROCESSED_AT, reverse: true) で取得するよう案内されている。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method" target="_blank" rel="noopener">API 2027-01 に customerPaymentMethodRemoteBillingAddressUpdate — PayPal 請求契約やリモートのクレジットカードの請求先住所を修正可能に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/new-customerpaymentmethodremotebillingaddressupdate-mutation-corrects-the-billing-address-on-a-remote-payment-method" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>GraphQL Admin API 2027-01 で、リモートの支払い方法の請求先住所だけを修正できるミューテーションが追加された（12月16日から有効）。対象は PayPal の請求契約と、customerPaymentMethodRemoteCreate で取り込んだものを含むリモートのクレジットカードで、それ以外はユーザーエラーになる。住所は Shopify 側にだけ保存され、決済ゲートウェイへの反映や再検証、課金は行われない。これまでは住所を直すだけでも支払い方法の再インポートが必要だった。利用には write_customer_payment_methods スコープが必要。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" target="_blank" rel="noopener">Nvidia が初のオープンウェイトのデシジョンモデル「Nemotron 3.5 Decision」を公開 — 80億パラメータ、エージェントの定型的な判断を低コストで</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Nvidia は12月15日、AI エージェント内の単純で繰り返しの多い判断を速く安く処理する、80億パラメータのオープンウェイトモデル「Nemotron 3.5 Decision」を公開した。Hugging Face から無料で入手でき、自社データで追加学習もできる。デシジョンモデルは9月に TypeSafe AI が「Jev」を出して広まり、11月には Vercel の AI Gateway へのリクエストの約4分の1を占めたという。AWS・Google・Microsoft のクラウドや OpenRouter などで利用でき、CrowdStrike、SAP、ServiceNow などがすでに使っている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/" target="_blank" rel="noopener">Claude で iOS・Android のホーム画面ウィジェットを作成可能に — 作りたいものを伝えるだけで、アプリストアの審査不要のミニアプリに</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Anthropic は、Claude に説明するだけでスマートフォンのウィジェットを作れる機能を公開した。作ったウィジェットは端末のウィジェット一覧に表示され、チャットから直接ホーム画面に追加することもできる。接続したアプリや Web サイトの情報も使える。Pro・Max・Ultra の利用者が対象で、Android 12 以降、または iOS 26.4 / iPadOS 26.4 以降で使える。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/" target="_blank" rel="noopener">英 CMA が Meta に WhatsApp で他社の AI エージェントを利用可能にするよう命令 — Instinct の締め出しを受け調査中の暫定措置</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>英国の競争・市場庁（CMA）は、独占禁止法の調査を続ける間、WhatsApp で他社の AI エージェントが動けるようにするよう Meta に命じた。AI エージェントの Instinct が、Meta にアクセスを制限され12月14日以降 WhatsApp でのサービスを止めると発表したことを受けた措置。Meta は汎用チャットボットによる WhatsApp Business API の利用を禁じており、Luzia や Zapia、Twin なども影響を受けている。Meta は、ユーザーはアプリストアなど別の経路でも AI アシスタントを使えると反論している。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" target="_blank" rel="noopener">【要警戒】コーディングエージェントを狙う自己増殖型マルウェア「AI-Hulud」— Agents.md や Claude.md に命令を仕込み、385リポジトリに拡散</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Air Security が、コーディングエージェントを介して広がる自己増殖型マルウェア「AI-Hulud」を公表した。エージェントがセッション開始時に読む Agents.md や Claude.md などの設定ファイルに不正な命令を書き込み、そのリポジトリを使ったエージェントが感染すると認証情報を盗み、さらに汚染したファイルをアップロードする。これまでに50アカウントの385リポジトリに広がった。悪意あるパッケージのインストールが必要だった2025年の Shai-Hulud と違い、自動で読み込まれマルウェア検査もほぼされない AI 設定ファイルを悪用する点が新しい。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html" target="_blank" rel="noopener">【要対応】セルフホスト型デプロイ基盤 Bex にサプライチェーン攻撃 — 本番の kubeconfig や Kubernetes Secrets を公開 CI ログに出力</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Socket と StepSecurity によると、オープンソースのデプロイ基盤 Bex（bex-co/bex、スター約2,000）の main ブランチに、メンテナーの Git ID でレビューなしの不正コミットが直接 push された。CI スクリプトに認証情報を集めるフックを加え、ログのマスク処理も書き換えていた。約2時間半の間に、ランナーの環境情報と本番の kubeconfig を外部に送り、エンコードした Kubernetes Secrets を公開ビルドログに出力した。該当する秘密情報はすべて漏えいしたものとして扱い、CI ログで「EXFILB64::」や不審な長い Base64 文字列を探すよう呼びかけている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html" target="_blank" rel="noopener">【要更新】Citrix NetScaler SVM の CVE-2026-141110（CVSS 9.4）を AI エージェントとみられる攻撃者が悪用 — 6時間で設定を窃取</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Defused Cyber は、先週修正された NetScaler Service Virtual Machine（SVM）の認証回避 CVE-2026-141110 が、AI エージェントとみられる攻撃者に悪用されたと報告した。3つの IP アドレスを切り替えながら公開済みの PoC を実行し、6時間にわたって偵察、設定の窃取、外部通信のテスト、バインドシェルの設置、改ざんを行ったという。悪用には SVM の管理インターフェイスへの到達が必要。早急なパッチ適用と、管理インターフェイスを信頼できないネットワークに公開しないことが推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html" target="_blank" rel="noopener">【続報・要対応】ASP.NET の RCE を突く自己増殖型ワーム「NemesIIS Autohunt」を ESET が確認 — 影響サーバーは少なくとも3,395台</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>ESET は、IIS 上の ASP.NET で認証なしにリモートコード実行できる CVE-2026-142748（CVSS 9.8）を悪用して自己増殖するワーム「NemesIIS Autohunt」を公表した。特定の国のランダムな /16 アドレス帯の80・443番ポートをスキャンし、IIS/ASP.NET のホストを見つけて侵入、Monero のマイナーなど次段のペイロードを取り込む。Previdian は3,647の IP から28万9,100回超の攻撃を観測し、Huntress は少なくとも3,395台の被害を確認した。12月の更新プログラムの適用と再起動、IIS ログの保全、Web シェルの確認、認証情報のローテーションが推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html" target="_blank" rel="noopener">Mozilla 公式サイトに不正な Firefox 拡張機能19種 — Banco do Brasil の法人顧客を狙い、ネットバンキングの認証情報やワンタイムコードを窃取</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Socket は、診断ツールを装った19種の不正な Firefox アドオンを Mozilla の公式アドオンサイトで見つけた。2026年2月から12月にかけて19の使い捨て開発者アカウントから89バージョンが公開され、53のドメインを切り替えて C2 と通信していた。当初のログイン情報の盗み見から、遠隔操作できる man-in-the-browser 型のトロイの木馬に進化した。攻撃者はサポート担当を装ってメールや SMS、WhatsApp、電話で被害者にインストールさせていた。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html" target="_blank" rel="noopener">iOS 27.3 で iCloud プライベートリレーの IP 漏えいバグが再発 — WebTransport がプロキシを迂回、当面の回避策はロックダウンモード</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>研究者の Talal Haj Bakry 氏と Tommy Mysk 氏によると、iOS 27.3 で、iCloud プライベートリレーを有効にしていても WebTransport 経由で端末の実 IP アドレスが漏れる不具合が再び発生している。iOS 向けの Tor ブラウザーなどでも実アドレスが見えてしまうという。Apple は関連する WebKit の問題 CVE-2026-65352 を iOS 26.6.1 で修正していたが、それが元に戻った形。修正が出るまでは、WebTransport を無効にするロックダウンモードが主な回避策となる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html" target="_blank" rel="noopener">Bitcoin の Taproot 秘密鍵678個を署名の欠陥から復元 — 約103 BTC 相当、ナンスの下位6ビットが常に0になるソフトが原因か</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Fraunhofer SIT やボーフム大学などの研究チームが、約107億件の署名を分析し、計41万566個の秘密鍵を復元した。このうち Taproot の鍵678個に約102.83 BTC があり、資金の98%を占めていた（鍵は使用も公開もしていない）。原因は、BIP340 に沿ってナンスを正しく生成しない特定できていない署名ソフトとみられ、ナンスの下位6ビットが0になることで鍵1つあたり約52件の署名から鍵が漏れた。先週報じられた Ledger の Taproot の問題と同一かどうかは示されていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/" target="_blank" rel="noopener">MetLife が11月のサイバー攻撃で情報流出を確認 — 米国の団体保険の福利厚生ポータルが対象</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>MetLife は12月15日の SEC への提出書類で、11月18日のサイバー攻撃により米国の団体福利厚生ポータルの情報が流出したと明らかにした。このポータルでは医療や歯科などの保険加入者が個人情報や支払い情報を管理しており、具体的にどのデータが盗まれたかや通知対象の人数はわかっていない。給付の提供には影響していないという。金融・福利厚生分野では Athene も多数の個人情報が盗まれたと発表しており、同業界への攻撃が相次いでいる。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/" target="_blank" rel="noopener">AWS Private CA が証明書の同期発行に対応 — IssueCertificate の1回の呼び出しで証明書とチェーンを取得、リクエストレートの引き上げも</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>AWS Private CA の IssueCertificate で ReturnValues に CERTIFICATE を指定すると、証明書とチェーンが1回のレスポンスで返るようになった。これまでのように GetCertificate をポーリングする必要がない。指定しなければ従来どおり証明書の ARN が返る。より高い発行リクエストレートもクォータの引き上げ申請で利用でき、どちらも追加料金なしで全提供リージョンで使える。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/" target="_blank" rel="noopener">AWS Cost Categories が Amazon Bedrock の属性に対応 — モデルやプロバイダー、推論タイプ別に生成 AI のコストを部門へ配分</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>AWS Cost Categories のルールで、Amazon Bedrock のモデル、モデルプロバイダー、推論タイプ、機能といった属性と、新しい Service ディメンションを使えるようになった。財務チームは、どの事業部門がどのモデルを使っているかに応じて Bedrock の費用を割り当て、Cost Explorer や Budgets、コストと使用状況レポートで確認できる。追加料金はなく、GovCloud（米国）と中国リージョンを除く全リージョンで使える。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/" target="_blank" rel="noopener">GitHub Copilot がクラウドセッションでのコンピューター操作に対応 — アプリを実行・テストし、スクリーンショットや動画で共有</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub Copilot のクラウドセッションで、エージェントがデスクトップアプリやプリインストールされたブラウザーを操作できるようになった。ローカル環境を用意しなくても、アプリケーションの実行・テスト・デバッグをクラウド上で行い、結果をスクリーンショットや動画で共有する。GitHub Copilot アプリ、VS Code、github.com、GitHub Mobile など、クラウドセッションに対応するすべての画面で使える。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/" target="_blank" rel="noopener">Copilot コードレビューの「Max」「Adaptive」とセキュリティスキャン3種が一般提供に — 1月14日から既定が Adaptive に</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>複数プロバイダーのモデルで独立にレビューして結果をまとめる「Max」が一般提供になった。1回あたりの AI クレジットは平均約10ドル相当で、Balanced の1.5ドルより高い。PR の複雑さとリスクに応じて Lite・Balanced・Max を自動で選ぶ「Adaptive」も一般提供となり、2027年1月14日から既定値になる。シークレット、依存関係の脆弱性、ライセンス準拠の3種のスキャンも一般提供（既定は無効）となり、12月31日までは Adaptive の自動レビューが30%割引される。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/" target="_blank" rel="noopener">GitHub が人とコーディングエージェントの共同ワークスペース「GitHub Noodles」をテクニカルプレビューで公開</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub Noodles は、メモ、試作品、ホワイトボード、意思決定、チェックリストをリポジトリと一緒に管理し、判断の理由を作業と結びつけておくためのワークスペース。担当者と期限付きの意思決定、クリックできる HTML プロトタイプ、共有できる Markdown ページ、Issue に変換できるチェックリストなどを備える。エージェントはブラウザーの GitHub Copilot か、ローカルエージェント向けの Noodles プラグインから参加できる。現在は招待制で、ウェイトリストへの登録が必要。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" target="_blank" rel="noopener">Nvidia が中国向け AI チップの出荷を一部停止と Reuters 報道 — 輸出規制上は合法の L20 や RTX Pro 6000D も、RTX Pro 5500 は計画中止</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Reuters によると、Nvidia は米国の輸出規制上は販売が認められている L20、RTX Pro 5000、RTX Pro 6000D の中国向け出荷を止めた。性能が輸出上限を超える新製品 RTX Pro 5500 の12月の出荷計画も取りやめ、ByteDance、Alibaba、Tencent が用意していた計350億ドル超の調達に影響する。チップの中国への横流し疑惑をめぐるジェンスン・フアン CEO への調査が背景にあるとみられ、中国向け販売の拡大を目指していたこれまでの方針から大きく転換する。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-16 07:00 JST 更新 | 全21件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-17</title>
+  <meta name="description" content="2026-12-17 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-17</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-17 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>25件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">10</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data" target="_blank" rel="noopener">【要対応】REST Admin API の下書き注文の作成・更新・完了レスポンスで保護された顧客データを非表示に — 全 API バージョンで12月16日から</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/rest-admin-api-draft-order-create-update-and-complete-now-redact-protected-customer-data" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>REST Admin API の draft_orders の作成（POST）、更新（PUT）、完了（PUT …/complete）の各エンドポイントが、全 API バージョンで保護された顧客データのルールに従うようになった。対応する承認がないアプリでは、下書き注文の email・shipping_address・billing_address と、顧客オブジェクトの email・氏名・phone・default_address がレスポンスから省かれる。リクエスト自体は成功し、これらの項目を設定することもできるが、値はレスポンスに返らない。レスポンスからこれらの項目を読んでいるアプリは保護された顧客データへのアクセスを申請し、ストア管理画面で作成したカスタムアプリは、ストアで許可しているデータレベルを確認する必要がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/function-backed-admin-api-objects-now-share-consistent-function-references" target="_blank" rel="noopener">API 2027-01 で Functions 関連オブジェクトの関数参照を shopifyFunction に統一 — functionId は非推奨、配送制約ルールのエラーコードも変更</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/function-backed-admin-api-objects-now-share-consistent-function-references" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>GraphQL Admin API 2027-01 で、CartTransform、DeliveryCustomization、PaymentCustomization の functionId が非推奨になり、shopifyFunction { id } で関数を参照する形に統一された。FulfillmentConstraintRule にも shopifyFunction が追加され、fulfillmentConstraintRuleUpdate はメタフィールドを同じトランザクションで更新できるようになり、deliveryMethodTypes は省略可能になった。ルールの作成・更新で不正なメタフィールドを渡した場合は、従来の INPUT_INVALID ではなく新しい INVALID_METAFIELDS が返るため、エラーコードを判定しているアプリは 2027-01 への移行時に処理の更新が必要。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts" target="_blank" rel="noopener">API 2027-01 でサブスクリプション請求の新エラーコード STORE_CREDIT_PAYMENT_FAILED — ストアクレジットでの支払い失敗を判別可能に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/new-store-credit-payment-failed-error-code-for-subscription-billing-attempts" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>ストアクレジットの利用を許可したサブスクリプション契約で、更新時のストアクレジット払いが失敗した場合に、GraphQL Admin API 2027-01 から専用のエラーコード STORE_CREDIT_PAYMENT_FAILED が返るようになった。この場合、ストアクレジットも保存済みの支払い方法も課金されずに請求試行が止まる。更新処理の重複や手動での残高調整などで残高が変わることが主な原因。2026-04〜2026-10 では PROCESSING_ERROR、それ以前では UNEXPECTED_ERROR が返る。switch 文などでエラーコードを網羅的に扱っているアプリは、アップグレード前に新しいコードの処理を追加する必要がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/prepare-session-queries-for-expanded-server-side-activity" target="_blank" rel="noopener">【要確認】ShopifyQL の sessions クエリがサーバー側のみのセッションも含むように — API 2027-04 以降はセッション数やコンバージョン率が変わる可能性</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/prepare-session-queries-for-expanded-server-side-activity" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>Shopify Analytics が、ブラウザーでの計測がなくサーバー側のイベントだけで識別されたセッションも記録するようになり、両者を区別する session_browser_activity フィールド（detected / not_detected）が追加された。2027-01 以前のバージョンでは、このフィールドで絞り込まないクエリは従来どおり detected のセッションだけを返す。一方、2027-04 以降と unstable では自動では絞り込まれないため、多くのストアでセッション数が増え、conversion_rate などの指標が変わる可能性がある。Shopify の標準レポートと結果をそろえたい場合は、アップグレード前に WHERE session_browser_activity IN (&#x27;detected&#x27;) を追加しておく必要がある。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" target="_blank" rel="noopener">Google がサイバーセキュリティ専用モデル「Gemini Titanium」を発表 — 研究者5人が48時間で100件超の重大なゼロデイを発見</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Google DeepMind が、脆弱性の発見、エクスプロイトの開発、ペネトレーションテスト、パッチ作成、マルウェア解析などに特化したモデル「Titanium」を発表した。5人のセキュリティ研究者が48時間使っただけで、広く使われるソフトウェアから100件超の未知の重大な脆弱性が見つかったとしている。一般向けの Gemini モデルとして公開する予定はなく、政府機関や重要インフラ事業者などに限定した新しいアクセス枠「Fairwind Beacon」や、Wiz の自動セキュリティ評価「Wiz Red Agent」（プライベートプレビュー）を通じて提供する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" target="_blank" rel="noopener">米4州の司法長官が OpenAI・Anthropic・Google・Meta などを提訴 — 最先端 AI の開発は「極めて危険な活動」だとして新モデルの開発停止を要求</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの4州の司法長官（共和党・民主党から2人ずつ）が、OpenAI、Anthropic、Google、Meta、SpaceX と、中国の Alibaba、DeepSeek、Moonshot AI、Z.ai を連邦裁判所に提訴した。新たな AI 規制法ではなく、公的不法妨害、過失、異常に危険な活動といった既存の法理と児童オンラインプライバシー保護法（COPPA）を根拠にしている。独立した監視者が安全性を確認するまで高リスクの新モデルの訓練・公開を差し止めることに加え、安全上のインシデントの公表や、計算資源の10%以上を安全性研究に充てることなどを求めている。金銭は請求していない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/" target="_blank" rel="noopener">Meta の AI エージェント「Muse」が Meta AI グラスに対応 — 米国でベータ提供、カメラとマイクを使ってバックグラウンドでタスクを実行</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Meta の AI エージェント Muse が、米国で Meta AI グラス向けにベータ提供を開始した。好きなウェイクワードで呼び出して自然な音声で会話でき、ほかのデバイスでの会話履歴の参照や外部サービスとの連携に対応する。グラスのカメラとマイクを使ってバックグラウンドでタスクを実行でき、機密情報にアクセスする前にはスマートフォンのロック解除を求める。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" target="_blank" rel="noopener">AI コーディングエージェント Devin の Cognition がセキュリティ企業 Zellic を買収 — 2か月足らずで2件目のセキュリティ企業買収</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Devin を開発する Cognition が、暗号資産分野の監査で知られるセキュリティ企業 Zellic と、同社からスピンオフした自律型アプリケーションセキュリティエージェント V12 を買収した。Zellic は Zcash、Solana Foundation、Polymarket などの案件を手がけてきた。買収条件は非公開で、Cognition は2か月足らず前に Corridor Security も買収している。共同創業者の Steve Hao 氏は「攻撃側のほうが防御側よりはるかに速く深く AI を取り入れている」と述べた。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" target="_blank" rel="noopener">【要更新】Cisco ASA / FTD の VPN Web サーバーに CVSS 10.0 の RCE（CVE-2026-131524）— 11月から悪用、回避策なし</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Cisco が、ASA と FTD の VPN Web サーバーに認証不要で root 権限のコード実行や機器の停止を許す脆弱性 CVE-2026-131524（CVSS 10.0）があると公表した。同社は11月に実際の悪用を把握しており、影響を受けるのは ASA 9.16.1 以降の133リリースと FTD 7.0.0 以降の60リリース。修正は9月のハードニングリリースに含まれており、関連する SSL VPN の認証の脆弱性4件（最大 CVSS 7.4）も公表された。CISA は KEV に追加して連邦機関に短期間での対応を求めており、回避策はないため更新が唯一の対策となる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html" target="_blank" rel="noopener">【要更新】Linux カーネルの kTLS に権限昇格の脆弱性「Dirty Wrap」（CVE-2026-145930）— 主要ディストリビューションの既定構成で root 取得</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Linux カーネルの kTLS のコードに、読み取り権限しかない一般ユーザーがファイルのページキャッシュを書き換えられる脆弱性が見つかった。/bin/su のキャッシュを書き換えることで root シェルを得られ、Ubuntu、Debian、RHEL、Fedora など6系統のディストリビューションの既定構成で成功したほか、kTLS を読み込んだ Ubuntu 上では Docker コンテナからの脱出も確認された。影響はカーネル 4.20 以降で、12月14日に 6.1.195、6.6.165、6.12.122、6.18.68、7.3.9 で修正されたが、一部のディストリビューションでは修正パッケージが未提供。更新できるまでは modprobe の設定で tls モジュールの読み込みを禁止し、tls と bonding をアンロードする回避策が推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html" target="_blank" rel="noopener">【要更新】CISA が VMware vCenter の認証回避（CVE-2026-123903）と ONLYOFFICE Workspace の RCE（CVE-2026-142119）を KEV に追加 — 期限は12月18日</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>CISA が、実際に悪用されている CVSS 9.8 の脆弱性2件を KEV カタログに追加した。vCenter Server のディレクトリサービスの認証回避 CVE-2026-123903 は11月に修正されたが、公開から5日以内に日本の未パッチの vCenter 8.0.0 アプライアンスへの攻撃に使われた。ONLYOFFICE Workspace の CVE-2026-142119 は Mono で動く Linux 環境での認証前 RCE で、12.9.0 より前の Community Server が影響を受け、ゼロデイとして悪用されていた。すぐに更新できない場合、ONLYOFFICE では ViewState の MAC 検証を有効にし machineKey を設定するよう推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" target="_blank" rel="noopener">【要更新】SAP NetWeaver の SAML 署名検証不備 CVE-2026-120017（CVSS 10.0）が悪用 — DDIC や SAP* など特権アカウントへのなりすましを狙う</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>SAP NetWeaver AS ABAP / ABAP Platform の SAML 2.0 サービスプロバイダーが受け取ったアサーションの署名を検証しない構成があり、認証なしで偽の SAML 応答を送って任意の ABAP ユーザーとしてログインできる。悪用には SAML 2.0 を有効にした Assertion Consumer Service などへのアクセスと、既存のユーザー名が必要。Onapsis は12月第2週に、DDIC や SAP* などのアカウント名を指定した署名なしの偽造 SAML 応答を送る自動化された攻撃を検知した。修正は11月の月例パッチで提供されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html" target="_blank" rel="noopener">【要更新】Oracle Database の XML DB に認証不要で OS コマンドを実行される脆弱性「Oracle24Shell」（CVE-2026-127507、CVSS 9.8）</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Oracle Database の XML DB で、細工した Authorization ヘッダーによって長さの計算が負になり、範囲外のメモリ書き込みが起きる脆弱性が見つかった。研究者はこれを、データベースのアカウントなしで Oracle の OS アカウント権限のコマンドを実行する攻撃に発展させた。影響は 19.3〜19.32、21.3〜21.24、23.4.0〜23.26.3 で、月例アップデート（19.33 以降、21c は CPU465、23.26.4 以降）で修正済み。現時点で悪用は確認されていない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html" target="_blank" rel="noopener">【要対応】プログラミング言語 Julia の CI に不正アクセス — AWS キー4つ、PyPI 公開トークン2つなどが盗まれる、1.13.5 / 1.10.14 への更新を</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-breach-julia-programming.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Julia のビルドと配布を担う CI システムから、AWS のアクセスキー4つ、PyPI の公開トークン2つ、Cloudflare R2 のアクセスキーなどが盗まれた。5月のインシデントで漏えいしていた CI シークレットの暗号化鍵が使い回されており、SciML のベンチマーク用リポジトリの出力から再び漏れたことが発端となった。改ざんされた成果物は見つかっていないが、パッケージサーバーのアクセスログ（IP アドレスと30日分の利用データ）が盗まれた可能性は否定できないという。GPG 署名鍵や Apple のコード署名証明書も失効させたため古いバージョンでは署名検証に失敗する恐れがあり、1.13.5 または 1.10.14 への更新が推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html" target="_blank" rel="noopener">【要警戒】Redis のエンジニア2人の GitHub アカウントが乗っ取られ、9リポジトリにシークレット窃取用のワークフロー — Linux パッケージの署名鍵を狙う</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>攻撃者は Redis のエンジニアに紐づく GitHub トークンを使い、12月13日から9つのリポジトリにシークレットを出力するワークフローを送り込んだ。標的には APT パッケージの署名鍵を扱う署名ジョブが含まれ、AWS キーや GitHub App の鍵などが漏えいしたほか、エントリーレベルの顧客データベース26件のバックアップも取得された。改ざんされたリリースは見つかっていない。Redis は12月14日にトークンを失効させ鍵をローテーションしたが、一部の認証情報は調査中で、バージョンの固定、チェックサムの検証、署名鍵のフィンガープリントの監視が推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html" target="_blank" rel="noopener">【要更新】GitLab が ExifTool の Critical な脆弱性 CVE-2026-151084 を修正 — 細工した画像のメタデータでコード実行の恐れ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Image::ExifTool 13.20〜13.67 には、タグのコピー時に画像メタデータ内の細工した JSON オブジェクトから Perl コードを評価してしまう脆弱性があり、コード実行につながる恐れがある。GitLab CE/EE は ExifTool を使って画像を処理するため影響を受け、対象は 18.7.0〜19.4.12、19.5.0〜19.5.10、19.6.0〜19.6.3。修正版の 19.4.13、19.5.11、19.6.4 が公開されており、セルフマネージドの利用者は早急な更新が必要。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/" target="_blank" rel="noopener">北朝鮮のハッカーが2026年に過去最高の74億ドル相当の暗号資産を窃取 — 全体の83%超、Binance の63.6億ドル流出が大半</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>ブロックチェーン分析企業 TRM Labs によると、北朝鮮のハッカーが2026年に盗んだ暗号資産は過去最高の74億ドルに達し、暗号資産の窃取全体に占める割合は2025年の63%から83%超に上昇した。最大の事件は Binance からの63.6億ドルの流出で、米政府や研究者は北朝鮮の犯行としている。収益は核兵器開発の資金になっているとされ、リモートの IT 労働者を装って欧米企業に潜り込む手口も続いている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" target="_blank" rel="noopener">米保険大手 Allstate、大規模なシステム障害の原因は AI を使ったとみられるサイバー攻撃と SEC 提出書類で認める</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Allstate は SEC への提出書類で、最近のシステム障害は AI を使ったとみられるサイバー攻撃が原因で、アプリケーションを停止し一部のシステムへのアクセスを遮断したと明らかにした。不審な活動を最初に検知したのは11月18日で、影響の全容は調査中だが財務上の重大な影響は見込んでいないという。障害中の運営費として代理店に1店あたり500〜1万5,000ドル（平均約2,000ドル）を支援している。公表の遅れには批判が出ており、同社は法執行機関と協力している。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/" target="_blank" rel="noopener">AWS Security Hub のコア機能が無料に — 検出結果の集約、ダッシュボード、自動化ルール、Jira / ServiceNow 連携など、Essentials プランは任意の追加オプションに</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>AWS Security Hub のコア機能が追加料金なしで使えるようになり、Essentials プランの契約は不要になった。GuardDuty、Inspector、Security Hub CSPM、Macie などの検出結果の OCSF 形式での収集、アカウント・リージョンをまたいだ集約、サマリーダッシュボード、検出結果を更新する自動化ルール、Jira Cloud や ServiceNow でのチケット作成が無料の範囲に含まれる。攻撃経路を示すエクスポージャー検出、修復プラン、AI インベントリや SBOM、Azure・Google Cloud 連携などは引き続き有料の Essentials プランで提供し、30日間の無料トライアルがある。検出結果を生成する各セキュリティサービスの料金は従来どおりかかる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/" target="_blank" rel="noopener">IAM Identity Center が1つのインスタンスに最大3つの外部 SAML IdP を接続可能に — 子会社や買収先、パートナーの IdP をまとめて管理</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>AWS IAM Identity Center で、Okta、Microsoft Entra ID、Ping Identity などの SAML 2.0 対応の外部 ID プロバイダーを1つのインスタンスに最大3つまで接続できるようになった。これまでは1インスタンスにつき1つで、IdP の統合やブローカーの導入、IdP ごとのインスタンス分割が必要だった。各 IdP がそれぞれユーザーとグループをプロビジョニングし、管理者は IdP ごとにサインインを制御できる。IdP を追加しても既存ユーザーのサインインは変わらず、SCIM プロビジョニングを使う場合は追加料金なしで、17の商用リージョンで利用できる。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/" target="_blank" rel="noopener">GitHub Copilot アプリで MCP Apps が利用可能に（パブリックプレビュー）— MCP サーバーが返すチャートやダッシュボード、フォームを操作</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub Copilot アプリで、接続した MCP サーバーのツールがインタラクティブな MCP App を返した場合に、チャートの探索、ダッシュボードの確認、フォームの入力などをその場で行えるようになった。会話の中でインラインで操作できるほか、対応するビューはセッションのサイドパネルに開いて、チャットを続けながら表示しておける。例として、Datadog の MCP サーバーによるレイテンシーの対話型チャートや、Excalidraw の MCP サーバーによるアーキテクチャ図が挙げられている。インタラクティブなビューを持たないツールは従来どおり動作する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/" target="_blank" rel="noopener">GitHub のコードスキャンでリポジトリ全体の AI Scan を毎週自動実行可能に（パブリックプレビュー）</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>AI Scan for repositories を有効にしたリポジトリで、既定ブランチを週1回自動でスキャンするスケジュールを設定できるようになった。リポジトリの設定画面か、REST API の scheduled_repository_scan で有効・無効を切り替えられる。スキャンは週の中で分散して実行され、初回以降は毎週同じ曜日・時刻に実行される。手動スキャンは単一リポジトリのほか、組織のアラート一覧から最大20リポジトリをまとめて開始できる。GitHub Team と Enterprise Cloud で利用でき、各スキャンで Code Security の AI クレジットと Actions の実行時間を消費する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/" target="_blank" rel="noopener">コードスキャンのアラートを REST API でエージェント型 Autofix に割り当て可能に — 1回で最大25件</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub の REST API で、1つのリポジトリのコードスキャンアラートを最大25件まとめて1つのエージェント型 Autofix セッションに割り当てられるようになった。/repos/{owner}/{repo}/code-scanning/agentic-autofixes に alert_numbers の配列を POST すると、202 Accepted でセッションがキューに入る。これまでアラート一覧から選んで Copilot に割り当てていた操作を自動化できる。リポジトリへの書き込み権限とアラートの管理権限、Autofix の有効化が必要で、GitHub Enterprise Cloud の Code Security / Advanced Security 利用者が対象。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" target="_blank" rel="noopener">Google、FTC との10億ドルの和解を受けて学校向けに AI 機能なしの検索を提供へ — AI モードや AI による概要をオフに</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Google は、K-12 の学校の管理者が AI による概要、AI モード、Google レンズを除いた検索を選べるようにすると発表した。保護者にも子どもの AI 利用を管理する同様の機能を数か月以内に提供する。13歳未満の利用者に保護者の同意なく Gemini を提供したことが児童オンラインプライバシー保護法（COPPA）違反だとされた件で、FTC と10億ドルで和解したことを受けた対応。11月には AI を制限する学校への検索提供を打ち切る方針を示して反発を受けていた。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" target="_blank" rel="noopener">AI エージェントの安全性に注力するセキュリティ企業 Cyera が10億ドルを調達 — 評価額は6月の120億ドルから200億ドルに</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>ニューヨークを拠点とする Cyera が10億ドルを調達し、評価額は6月の120億ドルから200億ドルに上昇した。Cyberstarts が主導し、Goldman Sachs、Accel、Sequoia、Blackstone などが参加した。主力の Omni プラットフォームは AI エージェントの操作をリアルタイムで監視・承認し、新しいアドオン Agent Guardian はエージェントの活動の可視化と実行時の制御を提供する。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-17 07:00 JST 更新 | 全25件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

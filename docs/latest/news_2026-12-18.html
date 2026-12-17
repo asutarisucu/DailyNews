@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-18</title>
+  <meta name="description" content="2026-12-18 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-18</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-18 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>26件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">5</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">7</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert" target="_blank" rel="noopener">【要対応・期限1月14日】orderCreate と REST の POST /orders で既存顧客を更新するには write_customers が必要に — 全 API バージョンが対象</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/ordercreate-requires-write_customers-to-update-an-existing-customer-with-customer-toupsert" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>2027年1月14日から、write_customers スコープのないアプリが注文作成時に既存顧客を更新しようとすると、GraphQL の customer.toUpsert は ACCESS_DENIED、REST は 403 Forbidden になり、注文も作成されない。注文の住所で既存顧客の既定住所が上書きされることもなくなる（エラーにはならないため気付きにくい）。セキュリティ修正のため全 API バージョンに適用され、12月2日からはすべてのアプリで注文経由のメールアドレスや Multipass 識別子の変更が止まっている。既存顧客は toAssociate で紐づけるか、write_customers を追加して対応を。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/functions-cart-input-corrected-discounts-2027-04" target="_blank" rel="noopener">【要確認】API 2027-04 で Shopify Functions のカート入力の割引配分と定額割引の値を修正 — 既存の回避コードは誤った結果に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/functions-cart-input-corrected-discounts-2027-04" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>API 2027-04（と unstable）以降、CartLine.discountAllocations がバンドルの構成品に配分された割引を返すようになり、分割された行では各行自身の配分だけを返す。DiscountApplication.value の定額割引は通貨単位になり、10.00 USD は従来の 0.1 ではなく 10.0 を返す。100倍する処理や重複除去などの回避策は 2027-04 では誤りになるため、shopify.extension.toml の api_version を上げる際に削除とテストが必要。Cart Transform と Fulfillment Constraints の関数は影響を受けない。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/introducing-partner-health-in-the-dev-dashboard" target="_blank" rel="noopener">【要確認】Dev Dashboard に「Partner Health」— 2027年1月上旬から「Good」状態でないとアプリ配布やコラボレーターアクセス申請が不可に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/introducing-partner-health-in-the-dev-dashboard" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>パートナー組織の状態を「Establishing」か「Good」で示し、事業者情報の登録と組織レベルの本人確認のチェックリスト、Hyperwallet からの支払い情報の確認依頼をまとめて表示する。現在は表示のみだが、2027年1月上旬からは「Good」でない組織でマーチャントストアへのコラボレーターアクセス申請、アプリの配布、Catalog API キーの管理、ストアの移管などができなくなる。オーナーと管理者は早めにチェックリストの完了を。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items" target="_blank" rel="noopener">下書き注文の明細を個別に追加・更新・削除する draftOrderLineItemsAdd / Update / Remove が unstable に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/new-graphql-admin-api-mutations-to-edit-individual-draft-order-line-items" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>GraphQL Admin API の unstable で、明細全体を送り直さずに下書き注文の明細を1行単位で操作できる3つのミューテーションが追加された。更新・削除は DraftOrderLineItem.uuid で行を指定し、追加時に独自の uuid を渡せば再試行しても UUID_ALREADY_EXISTS で二重追加を防げる。必要なスコープは draftOrderUpdate と同じ write_draft_orders で、明細は1〜499行の範囲を保つ必要がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/read-and-set-channel-mapping-rules-with-the-graphql-admin-api" target="_blank" rel="noopener">API 2027-01 でチャネルのマッピングルールを読み書き可能に — Channel.listingSchema と channelMappingRulesUpdate</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/read-and-set-channel-mapping-rules-with-the-graphql-admin-api" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>Channel.listingSchema で販売チャネルの商品・バリアント属性ごとに、保存済みのルール、既定のソース、実際に使われるソースを取得できる。channelMappingRulesUpdate では1回で最大100件のルールを設定・削除でき、全件成功か全件失敗のどちらかになる。compareDigest でマーチャントの変更の上書きを防ぎ、API で設定したルールは管理画面の「チャネルマッピング」と同じで、次回の同期で商品フィードに反映される。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" target="_blank" rel="noopener">Mistral がオープンウェイトの新モデル「Mistral Nano」と「Mistral Flash 5」を公開 — 中国勢が優勢なオープンモデル市場に対抗</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Flash 5 は4,220億パラメータで、DeepSeek V4.1 Flash と同等、Artificial Analysis の指標では Amazon の Ergo を上回るとしている。Nano は H100 1枚で動作し、Claude Haiku 5.5 と同等の性能をうたう。Flash 5 は H100 8枚または B200 2枚で動作し、金融やエージェント型のエンジニアリング、サイバー防御向け。Nvidia と共同でゼロから事前学習した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" target="_blank" rel="noopener">Claude が音声でのタスク実行とメール作成に対応 — 音声モードで資料作成を指示、2人の会話を通訳する Live Translate もベータに</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Pro・Max・Ultra・Team プランでは、音声モードでプレゼン資料や文書の作成、スプレッドシートの更新を頼み、作業中も会話を続けられる。音声で返信などの下書きを作る「Quick Write」や、Free プランでも使えるディクテーション（60言語）も追加された。iOS・Android 向けの Live Translate はベータ提供。Anthropic は音声を保存せず、学習にも使わないとしている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google がデシジョンモデル「Gemini Decision 2」を公開 — 入力100万トークンあたり0.10ドル、出力は無料で応答は120〜170ミリ秒</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" class="source-link" target="_blank" rel="noopener">🔗 Google Blog</a>
+      </div>
+      <p>文章を生成せず、はい/いいえ、多肢選択、ルーブリック評価の質問に対して選択肢ごとの確率を返すモデル。テキスト、画像、音声、動画、PDF を最大256Kトークンまで入力できる。Google AI Studio の Gemini Decisions API で利用でき、Google Cloud の企業向け Gemini ではパブリックプレビュー。OpenRouter、LangChain、Vercel、LiteLLM なども対応する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" target="_blank" rel="noopener">【続報】元 OpenAI・Anthropic の研究者が宣誓供述 — 競争圧力で安全基準を緩めたと主張、4州の開発停止訴訟で提出</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>4州の司法長官による最先端 AI の開発停止を求める訴訟で、元研究者の宣誓供述書が提出された。元 Anthropic の研究者は Claude Opus 4 の公開約1週間前にセキュリティポリシーが改訂され、高度な内部脅威が想定から外されたと主張した。元 OpenAI の研究者は、公開チームが自ら安全性評価を承認していた、外部評価の期間短縮の圧力があったと述べている。いずれも主張段階で、Anthropic は以前の声明を示すにとどめた。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/" target="_blank" rel="noopener">【続報】Mercor がセキュリティインシデントで一部顧客がプロジェクトを一時停止したと認める — 年内に中国向け販売を終了</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>AI 向けデータラベリングの Mercor は、インフラの「限られた部分」に影響したインシデントを24時間以内に封じ込めたと説明した。Forbes は Google と Anthropic が作業を止めたと報じたが、Anthropic はモデルや顧客データが侵害された証拠はないとしている。流出したデータの有無は明らかにしていない。中国のラボの「蒸留」を手助けしたとの匿名アカウントの主張は撤回されたが、同社は中国向け販売（売上の1%未満）を今月終了する。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html" target="_blank" rel="noopener">【要更新】Node.js 26 の JSON.parse に CVSS 9.8 の脆弱性 CVE-2026-143945 — 細工した JSON で認証なしにコード実行の恐れ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>深くネストした不正な JSON を JSON.parse() に渡すと V8 で use-after-free が起き、少なくともプロセスがクラッシュする。非公開のエクスプロイトでは特定条件でコード実行に成功した。影響は 26.15.1 より前の Node.js 26 と 27 のアルファ版で、22 と 24 は影響を受けない。回避策はなく、26.15.1 以降への更新と再起動が唯一の対策。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html" target="_blank" rel="noopener">【要更新】PHP が Critical 5件を含む15件の脆弱性を修正 — Apache モジュールには2003年・2005年から残るコード実行の不具合</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>PHP 8.2.37、8.3.38、8.4.29、8.5.14、8.6.1 で修正された。gb18030 文字セット利用時に mysqli_real_escape_string() などのエスケープを回避できる SQL インジェクション（CVE-2026-151070）、mod_php の use-after-free 2件、レガシーなマルチバイトロケールでの escapeshellcmd() のコマンドインジェクションなどが含まれる。サポート終了版には修正が提供されない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" target="_blank" rel="noopener">【要更新】Drupal コアの JSON:API モジュールに悪用済みの脆弱性 CVE-2026-154269 — 認証なしで制限されたデータを取得される</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Drupal のセキュリティチームは「実際に悪用されている」と警告した。アクセスチェックの不備による情報漏えいで、ログインなしで悪用できる。修正版は 12.0.1、11.5.1、11.4.15 で、サポート終了済みの Drupal 10 にも臨時パッチ 10.6.24 が出た。すぐに更新できない場合は依存関係を確認した上で JSON:API モジュールのアンインストールを。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html" target="_blank" rel="noopener">【要対応】Barracuda Email Security Gateway のコマンドインジェクション CVE-2026-151754 が悪用 — 認証不要、ログの削除も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>メールログを処理する Web コンポーネントがログインを確認しない不備で、ログに細工した文字列を仕込むと処理時に実行される。Mandiant が発見し、root への昇格の恐れがある。攻撃者は永続化用のファイルを設置し、ログを削除していた。9.4〜9.2 系はパッチ BNSF-40690、9.1 以前は 9.4.0.033 への更新が必要で、パッチ適用だけでは設置済みのファイルは消えない。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html" target="_blank" rel="noopener">【続報・要対応】FortiWeb の CVE-2026-142383（CVSS 9.8）が悪用 — パッチ後も残る管理者アカウントを作成、CISA の期限は12月19日</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>FortiWeb の GUI のパストラバーサルで、認証なしに管理者として操作できる。12月15日からハニーポットで攻撃が確認され、侵入者は翌日にログインして設定を盗み、保存されたパスワードを復元して WAF の背後の内部アプリにも約2時間で侵入した。8.0.6、7.6.10、7.4.14、7.2.13 以降への更新に加え、test_admin などの不審なアカウントの確認と管理画面のインターネットからの切り離しを。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html" target="_blank" rel="noopener">【続報】米司法省の緊急通報システムに侵入 — AI 攻撃ツール「ARTEX」のログから判明、職員の電話番号やメッセージが流出の恐れ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>廃止予定だった司法省の緊急通報システムから12月10日にファイルがコピーされ、システムは停止された。ARTEX を動かすサーバーに攻撃者が残したログを Gambit Security が見つけた。侵入経路は特定されていないが、NemesIIS（CVE-2026-142748）を突く攻撃の波の中で起きたもので、Infrawatch は米政府の81台のサーバーで Web シェルを確認している。Microsoft は更新後の再起動と machineKey の交換を推奨。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html" target="_blank" rel="noopener">未承認の友達申請だけで Android 版 WeChat でコード実行 — Citizen Lab がスパイウェア企業 Candiru に関連するエクスプロイトを報告</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>細工したアバター URL を設定したアカウントから友達申請を送るだけで、受信者が何もしなくても SQL インジェクションやパストラバーサルを連鎖させ、WeChat 内蔵の Web コンポーネントを改ざんできた。同梱の SQLCipher の脆弱性 CVE-2026-51936 も使われた。標的はイスラエル、フィンランド、中国、イエメンの電話番号。Tencent は10月に修正済みで、8.0.80 以降への更新が推奨される。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/" target="_blank" rel="noopener">AWS WAF の IP 評価リストが HexStrike や PentAGI などの「エージェント型攻撃フレームワーク」の基盤を検出</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>AWSManagedIPReputationList マネージドルールグループが、偵察や脆弱性探索を自動化する AI エージェント型攻撃フレームワーク（HexStrike、PentAGI、Strix など）に関連する IP を検出するようになった。MadPot などの脅威インテリジェンスに基づき、追加料金や設定変更は不要。ブロックされると送信元を切り替えるため、匿名 IP リストやレートベースルール、Bot Control との併用が推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/" target="_blank" rel="noopener">AWS IAM に組織をまたいだ委任アクセス「CODA」— MSP やパートナーが顧客の承認した範囲と期間だけ一時認証情報でアクセス</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>これまで顧客アカウントごとに手作業で IAM ロールを作っていたものを、プロバイダーが1度申請し、顧客が共有する権限と期限を1画面で承認すると CODA がロールを展開する。アカウント、OU、組織全体を対象にでき、エンジニアやエージェントごとに短期の認証情報が発行される。顧客の CloudTrail には担当者まで記録され、いつでもアクセスを取り消せる。Business Support+ などで追加料金なし。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview" target="_blank" rel="noopener">Amazon Aurora PostgreSQL に「データベースクラスターグループ」がプレビュー — 複数クラスターを単一のルーティングエンドポイントでまとめて運用</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>独立した複数の Aurora クラスターをグループとして扱い、マイナーバージョンのローリング更新やメンテナンス、整合性のとれた時点への復元をまとめて実行できる。サーバーレスのルーティング層がスキーマやハッシュなどでクエリを振り分け、稼働中のままテーブルやデータベースをクラスター間で移動できる。プレビューは米国東部（オハイオ）の RDS プレビュー環境で PostgreSQL 19.0 が対象。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/" target="_blank" rel="noopener">【要確認】GitHub CLI 2.108 から新規ログインで有効期限付きトークンが既定に — トークンをキャッシュするスクリプトは要見直し</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>gh auth login の OAuth デバイスフローで新しくログインすると、短期間で失効するアクセストークンが発行され、CLI が自動で更新する。既存の認証情報は変わらず、切り替えるにはログアウトして再ログインする。スクリプトではトークンを保存せず、必要時に gh auth token で取得することが推奨される。従来どおりにするには --no-expiring を指定する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/" target="_blank" rel="noopener">GitHub Copilot が Xcode 27.3 の内蔵コーディングアシスタントで一般提供に — ベータ版不要、全プランで利用可能</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>Xcode 27.3 の設定（Intelligence）から Copilot を選ぶと、コード作成やコードベースの探索、複数ファイルにまたがる変更などのエージェント型コーディングを Xcode 内で使える。Copilot のすべてのプランが対象で、従来の「GitHub Copilot for Xcode」拡張機能も引き続き利用できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/" target="_blank" rel="noopener">GitHub Copilot のクラウドセッションで dotfiles の個人用スキル・カスタムエージェント・指示を利用可能に</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>dotfiles リポジトリの .copilot ディレクトリに置いた個人用のスキルやカスタムエージェント、カスタム指示が、github.com や GitHub Mobile から始めたクラウドセッションでも使われるようになった。これまでローカルの ~/.copilot はローカルでしか使えなかった。Copilot のクラウド設定でリポジトリを選び、同期を有効にする。GitHub Enterprise Server は 3.25 で対応予定。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" target="_blank" rel="noopener">Lovable がネイティブの iOS・Android アプリ開発に対応 — 証明書や審査用アカウントの準備、ストア申請まで支援</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>AI アプリビルダーの Lovable は、Web アプリと同じプロンプト中心の操作で Expo と React Native を使ったネイティブアプリを作れるようになった。バックエンドの作成、テスト、App Store と Google Play への申請まで扱い、署名証明書やプライバシー情報、審査担当者用のテストアカウントの準備も支援する。全プランで利用でき、年末までは最初のモバイルアプリの追加が無料（最大20クレジット）。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" target="_blank" rel="noopener">米商務長官、中国に密輸されたチップを無効化する機能の義務化を表明 — 位置を追跡するソフトウェアのルールを「1か月以内」に</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>ラトニック商務長官は上院銀行委員会で、チップの物理的な位置を追跡し、中国に入ったチップを無効化するソフトウェアの搭載を求めるルールを準備中だと証言した。Nvidia などに輸出制限をソフトウェアで担わせるべきだとも述べた。誤検知のコストや、海外顧客が米政府にチップを停止されるリスクを嫌うことから、チップメーカーの反発が予想される。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/" target="_blank" rel="noopener">米上院銀行委員会が Nvidia の取締役会に1月の公開証言を要請 — チップ密輸問題で、応じなければ召喚状</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>委員長のスコット議員と筆頭理事のウォーレン議員が、ハーヴィー・ジョーンズ会長と取締役会の国家安全保障委員会のメンバー3人に公開での証言を求めた。ほかの取締役6人には聴取を、下院での説明がフアン CEO の公の説明と食い違ったとされる法務責任者にも証言を求めている。超党派の関心の高さがうかがえる。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-18 07:00 JST 更新 | 全26件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

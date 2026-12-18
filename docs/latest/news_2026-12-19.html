@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-19</title>
+  <meta name="description" content="2026-12-19 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-19</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-19 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>25件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">9</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">0</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/important-security-updates-released-for-shopify-s-official-app-packages" target="_blank" rel="noopener">【要更新】Shopify 公式アプリパッケージにセキュリティ更新 — Ruby の shopify_api に Critical 3件、JavaScript・PHP・Python も対象</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/important-security-updates-released-for-shopify-s-official-app-packages" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>@shopify/shopify-api 15.1.5、shopify-app-remix 6.0.9、shopify-app-react-router 4.0.7、shopify-app-express 8.0.9、Ruby の shopify_api 16.4.2・shopify_app 23.0.6、PHP・Python の各 1.2.0 などで修正された。Ruby の shopify_api ではセッショントークンと Webhook 署名の検証不備、OAuth のセッション Cookie 検証不備、セッションの分離不備が Critical。そのほか App Proxy の署名検証や CORS プリフライト処理の不備（Medium）も含まれ、早急な更新が求められている。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/write_market_metafields-scope-restricted-to-app-owned-market-metafields" target="_blank" rel="noopener">【要対応】write_market_metafields スコープがアプリ所有のマーケットメタフィールドのみに — マーチャント所有の名前空間には write_markets が必要</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/write_market_metafields-scope-restricted-to-app-owned-market-metafields" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>write_market_metafields で書き込めるのは $app / $app:&lt;name&gt; 名前空間のメタフィールドだけになり、Market リソースのカスタム名前空間への書き込みには write_markets が必要になる。metafieldsSet・metafieldsDelete・metafieldDefinition 系のミューテーションが対象で、metafieldsSet は1件でも拒否されると全体が ACCESS_DENIED で失敗する。該当アプリにはメールで通知され、施行まで少なくとも30日の移行期間がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields" target="_blank" rel="noopener">【要対応・期限1月19日】REST Admin API のフルフィルメント系レスポンスで顧客の氏名・メール・電話・住所に保護された顧客データへのアクセス承認が必要に</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/rest-admin-api-fulfillment-responses-will-require-protected-customer-data-access-for-customer-fields" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>2027年1月19日から全 API バージョンで段階的に適用され、承認のないアプリではフルフィルメントオーダーやフルフィルメントリクエストの配送先の氏名・メール・電話・住所、フルフィルメントイベントの住所や緯度経度が非表示になる。GraphQL Admin API はすでに同じ扱いのため、移行しても回避できない。配送処理などでこれらの項目を使うアプリは期限までに該当するアクセスを申請する必要がある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity" target="_blank" rel="noopener">マーチャント組織のカスタムアプリが180日間利用されないと API アクセスを一時停止 — 12月18日から</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/merchant-organization-custom-apps-are-now-paused-after-180-days-of-no-activity" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>Dev Dashboard にあるマーチャント組織所有のカスタムアプリ（管理画面で作成し移行したものを含む）が対象で、停止中はアクセストークンでのリクエストが403になる。アプリはインストールされたままで、トークンやスコープ、Webhook の購読も保持される。Dev Dashboard のバナーから「Reactivate API access」で再開でき、再インストールやコード変更は不要。公開アプリとパートナー所有のカスタムアプリは対象外。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/record-inventory-counts-and-track-stock-by-bin" target="_blank" rel="noopener">API 2027-01 でビン（棚番）単位の在庫管理 API — inventoryCountCreate で実地棚卸、inventoryBinMoveCreate でビン間移動</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/record-inventory-counts-and-track-stock-by-bin" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>ロケーション内のビンごとに在庫を管理でき、inventoryBinsEdit でビンを作成、fulfillmentLineItemBinsSet で注文のピッキング元ビンを記録できる。InventoryLocationItem で available・incoming・committed・onHand を直接取得でき、Location.inventoryLocationItems が inventoryLevels を置き換える。inventoryMoveQuantities や on_hand の直接設定などは非推奨となり、ビンを使う店舗で従来の数量更新を続けると既定ビンが負数になる恐れがある。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations" target="_blank" rel="noopener">API 2027-01 で returnCreate・returnProcess・returnRequest が @idempotent ディレクティブに対応 — 将来は必須化の予定</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/adding-idempotency-for-returns-mutations" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>UUID などの一意なキーを付けて送ると、タイムアウト後の再試行でも返品の二重作成や二重返金を防げる。同じキーの処理中は IDEMPOTENCY_CONCURRENT_REQUEST、同じキーで異なる入力を送ると INVALID が返る。現時点では任意だが、Shopify は必須化を予定しており、再試行ロジックを含む呼び出し箇所への導入を推奨している。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" target="_blank" rel="noopener">OpenAI が ChatGPT にライブ映像での会話機能 — 新モデル「GPT-Live-1.2」でカメラ映像や画面共有を理解</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>スマートフォンのカメラを向けてメニューの翻訳や部品の特定、家具の組み立て手順などを尋ねられ、画面共有にも対応する。Plus・Pro・Business・Enterprise では GPT-Live-1.2、Free・Go では軽量版の GPT-Live-1.2-Quip が既定の音声モードになる。15種類の新しい音声が追加され、開発者向けにも API で提供される。Google の Gemini Live と競合する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" target="_blank" rel="noopener">Thinking Machines がリアルタイム AI モデル「Inkling Interaction」を限定プレビュー — 聞きながら話し、難しい作業はバックグラウンドのエージェントへ</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>音声・映像・画面共有を常時処理し、文脈から発言するか黙るかを判断する。パラメータ数は5月の2,760億から約4,100億に増え、音声対話の指標では Gemini 4 Live をわずかに上回るが、話し始めるまでの時間はやや長い。米国では無料のウェブデモ（1回6分、1日15回まで）が使え、開発者向けは順番待ちリスト。数か月以内に一般公開する予定。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/" target="_blank" rel="noopener">Meta が音声モデル「Muse Realtime Voice」を API で提供 — 自社アプリに音声エージェントを組み込み可能に</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>Meta の AI エージェント Muse を支えてきた音声対音声モデルで、高速な応答を重視している。200種類以上のプリセット音声があり、性格や話し方を調整できる。Meta は低コストとベンチマークの高さを強みに、Google の Gemini 4 Live や OpenAI の GPT-Live-1 に対抗する。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html" target="_blank" rel="noopener">【続報】1Password の侵害は偽の採用面接のコーディング課題から — 盗んだ開発者トークンで未レビューのコードを本番に配備し顧客情報を取得</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>11月14日、LinkedIn の偽リクルーターが送った課題を開発者が実行し、SSH 経由で社用 Linux 端末から GitHub トークンが盗まれた。攻撃者は未レビューのコミットをリリースとしてタグ付けし、24分間本番に悪性版が稼働、米国環境の users と file_references テーブルが流出した。暗号化された保管庫と鍵は無事としているが、招待・回復メールを装ったフィッシングに注意が必要。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html" target="_blank" rel="noopener">【要更新】ServiceNow AI Platform に認証不要でコード実行できるサンドボックス回避 CVE-2026-138442（CVSS 9.3）— 修正前に限定的な悪用</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>スクリプトのサンドボックス制限を回避し、認証なしで任意のコードを実行できる。ServiceNow はホスト型インスタンスを更新済みで、影響を受けた顧客には個別に通知した。Zurich・Australia・Brazil の各パッチで修正され、同時にアクセス制御の不備 CVE-2026-133518 と XSS の CVE-2026-129922 も直された。セルフホストの利用者は早急な適用が必要。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html" target="_blank" rel="noopener">【要更新】VMware ESX・Workstation・Fusion などに13件の脆弱性 — VM からホストでコードを実行される CVSS 9.3 の欠陥3件</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>3D アクセラレーション有効時の SVGA の境界外アクセス（CVE-2026-149556）、9PFS 共有フォルダのヒープオーバーフロー（CVE-2026-149557）、VMXNET3 の境界外書き込み（CVE-2026-149558）で、ゲスト OS の管理者権限があればホストでコードを実行できる。vCenter のバックアップ処理のコマンドインジェクション（CVE-2026-149565）も修正された。悪用は報告されていないが、VCF/VVF 9.0 の vCenter 修正は未提供。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html" target="_blank" rel="noopener">【要更新】CISA が21件を KEV に追加 — PingAM の CVE-2026-133146（CVSS 9.5）や AI を使った攻撃に関わる Zyxel・Grafana・Vercel・Veeam など</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Ping Identity PingAM では予約済みユーザー名を登録して一時的に権限を得られる。前日までに報じた Barracuda ESG と Drupal JSON:API も追加され、ほかの15件は AI を使った攻撃キャンペーンに関連する Apache・Liferay・F5 などの製品。米連邦機関の対応期限は12月20日。PingIDM の2件は悪用の証拠が不十分として削除された。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html" target="_blank" rel="noopener">【要更新】Mitel MiCollab と MiVoice Business SVI の脆弱性8件が悪用 — 会議機能 AWV のコマンドインジェクションで Web シェルを設置</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>認証不要のコマンドインジェクション CVE-2026-146888（CVSS 9.0）やファイルアップロードの CVE-2026-146868（CVSS 9.9）などが悪用され、ドメインの認証情報が盗まれている。MiCollab 10.3 HF1（10.3.0.105）以降、MiVB SVI R2.1.0.9-6 以降で修正された。悪用は確認されていないが、NuPoint の CVSS 10.0 の脆弱性2件も修正対象。/home/e-smith/awc/slides/ に不審なファイルがないか確認を。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html" target="_blank" rel="noopener">【要更新】SonicWall SMA 1000 の管理 REST API に認証回避 CVE-2026-152654（CVSS 9.8）— 悪用を狙ったとみられる試行を確認</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>管理画面に到達できれば認証なしで設定の読み取りや変更ができ、SSH が開いていれば OS を乗っ取られる恐れがある。6210・7210・8200v のファームウェア 12.4.3-03670 以前が対象で、12.4.3-04052 以降で修正された。すぐに更新できない場合は管理アクセスと SSH を信頼できるネットワークに限定し、設定のエクスポートや authorized_keys の変更などの痕跡を確認するよう求めている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html" target="_blank" rel="noopener">【要更新】Apache Traffic Server が39件の脆弱性を修正 — リクエストスマグリングや ACL 回避で CVSS 3.1 が10.0の欠陥2件</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>重複した chunked の Transfer-Encoding によるスマグリング（CVE-2026-150577）、IP ベースの remap ACL が無視される問題（CVE-2026-150543）、ヘッダー名のハッシュ衝突によるスマグリング（CVE-2026-150536、9.0.0〜10.2.1）などを 9.2.17 と 10.2.2 で修正した。悪用は報告されていない。すぐに更新できない場合は前段のプロキシで複数の Transfer-Encoding を拒否するなどの緩和策がある。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html" target="_blank" rel="noopener">AI エージェントの「スキル」が参照する持ち主のないパッケージ名を乗っ取る「Skill rotsquatting」— 研究者の無害なパッケージが48時間で20万回超ダウンロード</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Bloom Security が5つの公開マーケットプレイスのスキルを調べ、登録可能な2,692の名前を5,183のスキルが参照していることを確認した。研究者が登録したパッケージは Fortune 500 企業を含むエージェントに取得された。スキルはエージェントの権限で実行されるため、バージョンやコミットの固定、レジストリの明示、リポジトリ移動後の参照の確認などが推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/" target="_blank" rel="noopener">医療向けクラウドソフト AdvancedMD が「セキュリティ上の懸念」で全システムを停止 — 約6.5万人の医療従事者、1.4万超の診療所に影響</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>電子カルテのほか電子処方、遠隔診療、患者ポータル、予約、請求が2日にわたって使えなくなっている。同社は外部のセキュリティ専門家と調査中で、復旧時期は明確にしていない。連携基盤の Redox も予防的に接続を停止しており、復旧後もしばらく使えない連携が残る可能性がある。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/" target="_blank" rel="noopener">AWS CloudFormation に「スタックエイリアス」— スタックを作り直さずに名前を変更可能に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>既存のスタックに新しい名前を付け、作成以外のすべての操作でスタック名の代わりに使える。これまでは名前を変えるにはスタックの再作成が必要で、データベースなどのリソースが置き換わる恐れがあった。旧名と新名の両方が使えるため、スクリプトやパイプラインを段階的に移行できる。追加料金なしで全リージョンで利用可能。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/" target="_blank" rel="noopener">Apache Iceberg のマテリアライズドビューでデータレイクのパイプラインを SQL だけで構築 — クエリは最大9倍高速に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>クエリ結果を Glue Data Catalog の Iceberg テーブルとして保持し、射影・フィルター・内部結合も差分更新に対応したため、変更行だけをマージできる。raw・cleaned・served の各段階をビューとして定義でき、依存関係や更新は自動で管理される。Lake Formation の権限が反映され、CREATE OR REPLACE で無停止で定義を変えられる。AWS Glue 6.1 と Amazon EMR 8.2 で利用可能。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/" target="_blank" rel="noopener">AWS Lambda の durable functions で実行の一括停止が可能に — ドライランでの事前確認とジョブの追跡に対応</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>新しい API で多数の durable 実行を1回のリクエストで停止できる。対象をドライランで事前に確認でき、停止ジョブの進行状況も追跡できる。不具合のあるデプロイの後始末などに使え、追加料金はかからない。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/" target="_blank" rel="noopener">GitHub Apps が Actions ワークフローの OIDC トークンでの認証に対応（パブリックプレビュー）— 秘密鍵を Secrets に置かずにアプリのトークンを取得</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>アプリにリポジトリ・ワークフローファイル・ブランチ・トリガーを指定したワークロードフェデレーションのポリシーを作ると、条件に一致した実行が短期のインストールアクセストークンを得られる。actions/create-github-app-token v3.5.0 以降で private-key を省略し id-token: write を付与して使う。現時点では所有組織にのみインストールできるプライベートアプリが対象で、1アプリあたり最大10ポリシー。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/" target="_blank" rel="noopener">Google の「Gemini Helium」が GitHub Copilot で一般提供に — エージェント型のコーディングや複数手順のツール利用向け</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>Copilot Pro・Pro+・Max・Business・Enterprise で使えるが、利用量ベースの課金のみが対象で、プレミアムリクエスト制の年間契約では使えない。VS Code、Visual Studio、Copilot CLI、クラウドエージェント、JetBrains、Xcode などのモデルピッカーから選べ、順次展開される。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/" target="_blank" rel="noopener">GitHub のコードスキャン AI Scan が弱い暗号と古典暗号の利用を警告（パブリックプレビュー）— 耐量子暗号への移行準備に</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>置き換えや設定の見直しが必要な弱い暗号と、現時点では安全でも耐量子暗号（PQC）への移行計画で見直すべき古典暗号の利用箇所をアラートとして示し、理由と次の対応を説明する。AI Scan を使うリポジトリでは既定で有効。完全な暗号資産の棚卸しやコンプライアンス評価ではないとしている。Code Security の AI クレジットと Actions の実行時間を消費する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/" target="_blank" rel="noopener">【要確認】GitHub Copilot で Kimi K3 と MAI-Code-1.1-Flash を廃止 — 後継は Kimi K3.1 Pro と MAI Code 2 Flash</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>12月18日付で2モデルが廃止された。Business・Enterprise の管理者は、Copilot のモデルポリシーで後継モデルを有効にする必要がある場合がある。廃止モデルを指定しているワークフローや設定は見直しが必要。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-19 07:00 JST 更新 | 全25件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

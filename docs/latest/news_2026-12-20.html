@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2026-12-20</title>
+  <meta name="description" content="2026-12-20 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2026-12-20</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2026-12-20 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>24件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">5</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/polaris-2-1-release-candidate-update" target="_blank" rel="noopener">【要確認】Polaris 2.1 リリース候補版を更新 — 日付ピッカーのコードからの値変更が保存バーに反映されない挙動に、テーブルに金額・数値フィルター</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/polaris-2-1-release-candidate-update" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>polaris-2.1-rc.js を使うアプリには再読み込みで自動適用される。日付ピッカーの value をコードから設定した際の input・change イベントがバブリングしなくなり、App Bridge の保存バーが加盟店の編集と誤認しなくなった（React では onInput が走らず onChange は従来どおり）。React 18 で小文字の onclick なども動くようになったため、重複ハンドラーの回避策は削除が必要。テーブルの金額・数値フィルターや allowSelectedOnly が追加され、cdn.shopify.com から読み込む場合は shopify-assets.shopifycdn.com を CSP で許可する必要がなくなった。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/manage-events-subscriptions-for-individual-shops" target="_blank" rel="noopener">API 2027-01 で Events のサブスクリプションをショップ単位で管理可能に — アプリの新バージョンをデプロイせずに配信を切り替え</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/manage-events-subscriptions-for-individual-shops" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>2つの方式が用意された。shopify.app.toml の共通サブスクリプションを $app 名前空間の真偽値メタフィールドでショップごとにオン・オフする方式と、eventSubscriptionsSet ミューテーションでショップごとに個別の設定を作る方式。前者は一括管理しやすく、後者はユーザーが独自のトリガーや配信先を定義するルールエンジン型のアプリに向くが、クエリ変更や API バージョン更新時は各ショップ分の再送信が必要になる。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/translations-can-record-their-source" target="_blank" rel="noopener">API 2027-01 で翻訳に作成元（AI・HUMAN・UNKNOWN）を記録可能に — TranslationInput に source フィールド</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/translations-can-record-their-source" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>translationsRegister で source を指定すると、AI エージェントや機械翻訳によるものか、人が作成・確認したものかを Translation オブジェクトから読み戻せる。省略時は UNKNOWN で、書き込みのたびに上書きされる。旧バージョンからの書き込みは HUMAN として保存される。翻訳アプリはレビュー済みかどうかの監査などに使えるため、2027-01 への移行時の対応を検討したい。</p>
+    </div>
+
+    <div class="card shopify-card">
+      <div class="card-header">
+        <h2><a href="https://shopify.dev/changelog/posts/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount" target="_blank" rel="noopener">API 2027-01 で InventoryTransfer・InventoryShipment・InventoryCount に updatedAt フィールドを追加</a></h2>
+        <span class="badge badge-shopify">shopify</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://shopify.dev/changelog/posts/added-updatedat-field-to-inventorytransfer-inventoryshipment-and-inventorycount" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+      </div>
+      <p>最終更新日時を ISO-8601（UTC）で返す非 null フィールドで、既存の読み取りスコープだけで取得できる。追加のみの変更で対応は不要。ERP や倉庫管理システムと連携するアプリは、前回同期以降に変わった移動・出荷・棚卸だけを差分で取り込めるようになる。</p>
+    </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" target="_blank" rel="noopener">Anthropic が次期 Opus で LLM の事前学習に関する研究への利用をブロックへ — 「安全のため」か「競合つぶし」かで議論</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>共同創業者の Sam McCandlish 氏によると、ブロックされた場合はユーザーに通知され、旧モデルに切り替えられる。少ないチップで同じ性能を得る「計算効率の改善手法」が外部で見つかり、AI 研究が急加速するのを防ぐ狙いという。Epic Games の Tim Sweeney 氏らは反競争的だと批判し、社内利用には同じ制限がかからない点も問題視されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" target="_blank" rel="noopener">AI 開発の減速を訴える Anthropic、ウォール街は加速に賭ける — JPMorgan などは2031年に年間売上1兆ドル超と予測</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>JPMorgan と Wells Fargo のアナリストは、巨額の計算資源投資と AI による後継モデル開発を前提に急成長を見込む。一方で Anthropic 自身は規制による減速を求め、次期フロンティアモデルの事前学習を少なくとも6週間延期している。カリフォルニア州の SB 27 や州司法長官による提訴など、成長予測が織り込んでいない規制リスクを指摘する記事。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" target="_blank" rel="noopener">米 FAA の管制官が内部告発 — AI ツール「SMART」の拙速な導入で現場が「混乱し、不満を抱えている」</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>議会への告発によると、この秋、SMART の推奨と現場の管制官の判断が食い違う事例が複数あった。告発者はツール自体の有用性は認めつつ、導入を急いだことで業務負荷と安全上のリスクが増したと主張している。FAA 長官は一部の管制業務を AI に担わせる意向と報じられている。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" target="_blank" rel="noopener">【要更新】AI ゲートウェイ LiteLLM Proxy に Critical な脆弱性 — 任意の仮想キーで管理者権限を奪取し、AI プロバイダーの API キーやマスターキーを窃取</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>5件のアドバイザリが公開され、CVSS 9.9 の認証情報露出と 9.8 の認証なしルートが特に深刻。修正版は 1.108.33、1.112.9、1.113.7、1.114.1 で、1.108.21・1.111.1 は一部のみの修正。概念実証も公開されているため、更新に加え、ログの確認とマスターキー・プロバイダーキーのローテーション、不審な proxy_admin アカウントの有無の確認が推奨される。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" target="_blank" rel="noopener">【要更新】Acronis Backup の cPanel・WHM プラグインの権限昇格 CVE-2026-152070・CVE-2026-152079 が悪用 — CISA が KEV に追加</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>いずれも CVSS 8.8 で、Linux のホスティングサーバーでローカルの権限昇格に悪用される。ビルド 1.9.3.1039 より前が影響を受け、1.9.3 HF5 で修正済み。Acronis は限定的な標的型攻撃を確認しており、共有ホスティング事業者は早急な更新が必要。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" target="_blank" rel="noopener">Linux カーネルの TCP 接続処理の use-after-free CVE-2026-98432 — Google の Jann Horn 氏が Multipath TCP なしでも発生させる手法を実証</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>IPv4 の TCP 接続確立時の競合状態に起因し、カーネル 4.4 から存在していた。通常の TCP 接続1本で発生させられることを示したが、検証はタイミングの幅を広げた改変カーネルで行われており、実攻撃での実用性は主張していない。修正は10月から提供されているため、未適用の環境はカーネル更新を確認したい。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" target="_blank" rel="noopener">【注意】App Store に Meta の AI エージェント「Muse」を装う偽アプリ5本 — 2段階認証後のセッションを奪い Facebook アカウントを乗っ取り</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>審査通過後にサーバー側の切り替えで偽のログイン画面となり、アプリ内ブラウザで本物の Facebook にログインさせてセッションを横取りする。ページや広告アカウント、連携する Instagram・WhatsApp も被害の対象になる。5本はすでに削除済みだが、インストールした場合は削除のうえ、信頼できる端末から他のセッションをすべてログアウトさせる必要がある。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html" target="_blank" rel="noopener">Rust 製の新バックドア「SUOMIRAT」— 改ざんされた WordPress サイトの ClickFix 攻撃で配布、ワーム機能も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Elastic Security Labs によると、トラフィック配信システム KongTuke を経由して偽の確認画面に誘導し、コマンドを実行させて感染させる。ローダー DLL が埋め込まれた Rust 製エージェントを手動でメモリに展開し、正規の署名付き Embarcadero のバイナリ上で動作する。8月に Unit 42 が報告した DLL の発展型とみられる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html" target="_blank" rel="noopener">イランの関与が疑われるスパイ活動 — Atlantic Council や CBS News の偽サイトで macOS・Windows 向けバックドアを配布</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>偽の Cloudflare 確認画面で Mac ユーザーにターミナルへコマンドを貼り付けさせ、DotNetAgent バックドアを導入させる。Windows 版は COM ハイジャックとスケジュールタスクで常駐する C++ 製の別のバックドアを使う。シンクタンクの研究員や元政府高官などが標的で、7月から活動が確認されている。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/" target="_blank" rel="noopener">Amazon Aurora DSQL のマルチリージョンクラスターが3リージョンのアクティブ構成に対応</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>3つのリージョンをピアリングし、それぞれが専用エンドポイントと完全なデータのコピーを持って読み書きを処理できる。リージョン障害時の可用性をさらに高めたい、グローバルに分散したアプリケーションに向く。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/" target="_blank" rel="noopener">Amazon Aurora DSQL が PostgreSQL のトリガーに対応 — 追加料金なし</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-triggers/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>INSERT・UPDATE・DELETE 時に PL/pgSQL 関数を実行でき、行レベル・文レベル・INSTEAD OF トリガーなどを利用できる。監査ログの記録や派生データの更新などを、アプリケーション側ではなくデータベース側で処理できるようになる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/" target="_blank" rel="noopener">Amazon SES が Domain Connect による自動ドメイン検証に対応 — DKIM・DMARC などの DNS レコードを自動で追加</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>利用者の承認後、対応する DNS プロバイダーに必要なレコードを SES が直接追加する。DNS を手作業で設定する手間や設定ミスを減らし、メール送信の準備を早く終えられる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/" target="_blank" rel="noopener">AWS WAF が匿名化元の IP を細かく分類するラベルを無料で付与 — 住宅用プロキシ・VPN・Tor などを識別</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>リクエストに送信元の種別ラベルが自動で付き、プロバイダー名まで識別できる場合もある。Anonymous IP マネージドルールグループを使わずに利用でき、ルールで種別ごとにブロックやレート制限を細かく設定できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/" target="_blank" rel="noopener">Amazon Bedrock でソウルリージョンでの Claude Opus 5.5 のリージョン内推論が可能に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-opus-5-5-seoul/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>推論処理を韓国国内で完結できるため、データの所在地に関する要件がある規制業種でも利用しやすくなる。アジア太平洋でのリージョン内提供の拡大の一環。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/" target="_blank" rel="noopener">GitHub の新しいプルリクエスト Overview ページで、失敗したチェックの再実行とレビューの取り消しが可能に（パブリックプレビュー）</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>Free・Team・Enterprise で利用でき、ページを離れずに GitHub Actions の失敗したチェックを再実行できる。最終編集時刻の修正、説明文の過去バージョンの表示、Activity からの削除済みブランチの復元、レビュアー一覧の安定化なども行われた。ヘッダーのボタンからオプトインできる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/" target="_blank" rel="noopener">GitHub MCP サーバーに list_code_quality_findings ツール — AI エージェントが Code Quality の指摘を一覧して修正に着手</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>未対応・却下済みの指摘を新しい順・古い順で並べ替え、ページ送りしながら取得できる。既存の get_code_quality_finding と組み合わせて詳細を確認し修正できる。code_quality ツールセットの有効化が必要で、Team と Enterprise Cloud で利用できる（Enterprise Server は対象外）。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/" target="_blank" rel="noopener">GitHub のシークレットリスク評価が、公開の場で漏えいした Enterprise 関連のシークレット数を表示</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/" class="source-link" target="_blank" rel="noopener">🔗 GitHub Changelog</a>
+      </div>
+      <p>GitHub の公開監視が Enterprise に関連付けたシークレットの件数を、Secret Protection を契約していなくても確認できる。Enterprise Cloud で一般提供され、この公開監視データを閲覧できるのは Enterprise レベルの管理者のみ。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://vercel.com/changelog/run-android-in-vercel-sandbox" target="_blank" rel="noopener">Vercel Sandbox で Android 16 を実行可能に — ブラウザで画面を操作し、AI エージェントは adb で端末を制御</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://vercel.com/changelog/run-android-in-vercel-sandbox" class="source-link" target="_blank" rel="noopener">🔗 Vercel Changelog</a>
+      </div>
+      <p>Vercel Labs の公開イメージとして提供され、iad1 リージョンの arm64 サンドボックスでエミュレーターなしで動く。JavaScript・Python の SDK や CLI から android-up で起動し、画面をブラウザにストリーミングする。adb でアプリのインストールやタッチ操作、スクリーンショットの取得ができ、エージェントによるモバイルアプリのテストに使える。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" target="_blank" rel="noopener">EFF が Google に全ユーザーが検索の AI 機能をオフにできるよう要求 — AI 概要を消すブラウザ拡張「Just the Links」を公開</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>FTC との10億ドルの和解で学校向けに AI なしの検索が認められたことを受け、「AI と検索は切り離せない」とする Google の主張は崩れたと指摘している。拡張機能は Google と Bing の AI 概要を非表示にし、主要デスクトップブラウザとモバイル版の Firefox・Safari に対応。ユーザーデータは収集しないとしている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/" target="_blank" rel="noopener">NY 州知事が個人データで価格を変える「監視価格」禁止法案に拒否権 — ニューヨーク市の禁止条例はそのまま前進へ</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/" class="source-link" target="_blank" rel="noopener">🔗 TechCrunch</a>
+      </div>
+      <p>州法が成立すれば市の条例より優先される可能性があったが、拒否権により12月12日に可決された市の禁止条例（2027年12月施行予定）が影響を受けずに残る。知事が求めた対象を商品に限り割引には利用を認める修正の交渉は決裂したとみられる。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2026-12-20 07:00 JST 更新 | 全24件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

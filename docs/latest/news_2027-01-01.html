@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2027-01-01</title>
+  <meta name="description" content="2027-01-01 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2027-01-01</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2027-01-01 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>16件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">6</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">3</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+      <div class="card shopify-card">
+        <div class="card-header">
+          <h2><a href="https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages" target="_blank" rel="noopener">【期限は本日】Shopify 公式アプリパッケージにセキュリティ修正 — 公開アプリは1月1日23:59（ET）までに期限付きオフライントークンとネットワークアクセス宣言への対応が必要</a></h2>
+          <span class="badge badge-shopify">shopify</span>
+        </div>
+        <div class="card-meta">
+          <a href="https://shopify.dev/changelog/blog/app-security-updates-update-your-shopify-app-packages" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+        </div>
+        <p>Shopify は JavaScript・Ruby・PHP・Python の公式アプリパッケージで既知の脆弱性を修正したとして、最新版への更新と再デプロイを求めている。あわせて、公開アプリは2027年1月1日23:59（米東部時間）までに期限付きオフラインアクセストークンへの移行とネットワークアクセスの宣言が必要で、未対応のアプリは掲載停止・新規インストール不可になる。組織外にインストールされたパートナーのカスタムアプリには IP 許可リストの追加が求められ、1つでも未対応だと組織全体で外部への新規インストールが止まる。Dev Dashboard の Partner Health で状態の確認を。</p>
+      </div>
+
+      <div class="card shopify-card">
+        <div class="card-header">
+          <h2><a href="https://shopify.dev/changelog/posts/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027" target="_blank" rel="noopener">【破壊的変更】REST Admin API でギフトカードに顧客を割り当てるには2027年2月1日から write_customers スコープが必須に — 全 API バージョンが対象</a></h2>
+          <span class="badge badge-shopify">shopify</span>
+        </div>
+        <div class="card-meta">
+          <a href="https://shopify.dev/changelog/posts/rest-admin-api-gift-card-customer-assignments-will-require-write_customers-starting-february-1-2027" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+        </div>
+        <p>2月1日以降、REST Admin API でギフトカードの作成・更新時に customer_id や recipient_id を指定する場合、write_customers スコープ（または該当するスタッフ権限）がないと 403 Forbidden になる。PUT で既存の値をそのまま送り返す場合や null で解除する場合も対象で、GraphQL の giftCardCreate・giftCardUpdate と挙動をそろえる。顧客を割り当てないアプリは、全項目を送る PUT のペイロードからもこれらのフィールドを外しておく必要がある。</p>
+      </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://spacexsi.com/news/grok-5" target="_blank" rel="noopener">SpaceX 傘下の AI 部門が「Grok 5」をベータ公開 — 1.8兆パラメータの Loop Transformer、API は入力100万トークンあたり2ドルでベータ期間は半額</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://spacexsi.com/news/grok-5" class="source-link" target="_blank" rel="noopener">🔗 SpaceX Super Intelligence</a>
+      </div>
+      <p>SpaceX Super Intelligence はコーディング・エンジニアリング・知的作業向けのフロンティアモデル「Grok 5」のベータ版を公開した。1.8兆パラメータの Loop Transformer で100兆トークンを学習したとし、API 料金は入力100万トークンあたり2ドル・出力6ドルで、ベータ期間中は50%引きとなる。同社の発表では CodeBench 4.1 で Claude Opus 5.6 を上回る一方、Artificial Analysis の Intelligence Index では60と Opus 5.6（65）や GPT-6.3 Astra（61）に届かず4位だった。モデルカードは未公開。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noopener">【要確認】ChatGPT の Mac 版アプリが Codex 利用時にコミット前の差分や未追跡ファイルを OpenAI に送信 — 分析・学習のオプトアウト設定でも止まらず</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" class="source-link" target="_blank" rel="noopener">🔗 Mooth</a>
+      </div>
+      <p>セキュリティ企業 Mooth の検証によると、ChatGPT Desktop for macOS（26.1218.102019）は Git リポジトリ内のチャットで「hi」と送るだけで、コミット前の編集や .gitignore で除外されていない未追跡ファイルを1ターンあたり最大1MiB、分析イベントとして送信していた。学習の無効化や Codex 設定の analytics 無効化でも送信は止まらなかったという。OpenAI の Codex 担当者は X で、6月に入ったバグが原因だと認め、該当機能を無効化したと説明している。Enterprise の ZDR アカウントや単体の codex CLI、API キー利用は対象外。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://river.ai/river-1-base" target="_blank" rel="noopener">Igor Babuschkin 氏の River AI が総パラメータ2.66兆のオープンウェイトモデル「River-1-Base」を公開 — 100万トークンの文脈、4人のチームが約60日で学習</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://river.ai/river-1-base" class="source-link" target="_blank" rel="noopener">🔗 River AI</a>
+      </div>
+      <p>xAI 共同創業者の Igor Babuschkin 氏が率いる River AI は、ベースモデル「River-1-Base」の重みを Hugging Face で公開した。総パラメータ2.66兆・アクティブ528億の MoE で、15.42兆トークンを GB300 GPU 2,304基で学習し、学習費用は約600万〜750万ドルと見積もる。同社の比較では SWE-bench Verified や MATH で DeepSeek-V4-Pro-Base を上回る。商用利用や蒸留を認める独自ライセンスで、派生モデルには名前に「River」を含める必要がある。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades" target="_blank" rel="noopener">【要対応】NSA・CISA・NIST などが AI による解読リスクの高い暗号を名指し — DSA・旧来の Diffie-Hellman・ペアリング暗号・素体上の楕円曲線（P-256・Ed25519 など）の移行を</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades" class="source-link" target="_blank" rel="noopener">🔗 The Record</a>
+      </div>
+      <p>NSA、国家情報長官室、国家サイバー長官室、CISA、NIST は12月30日、AI の数学的能力の向上で「低コストの攻撃」が可能になりうるとして、優先的に移行すべき暗号方式を公表した。DSA、Diffie-Hellman グループ、楕円曲線ペアリング暗号を最優先とし、P-256 や Ed25519 などの素体上の楕円曲線も早期に段階的廃止を求める。P-384・P-521 は引き続き信頼できるとしている。すぐに移行できない場合はインターネットから切り離すなどの補完策を求め、Anthropic・OpenAI・Google も共同声明で支持した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/" target="_blank" rel="noopener">【注意】Basecamp・HEY の 37signals で約7万6,000アカウントの情報に不正アクセス — 1年以上公開コードに残っていた内部キーが悪用される</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/" class="source-link" target="_blank" rel="noopener">🔗 9to5Mac</a>
+      </div>
+      <p>37signals は12月30日、誤って公開コードに含めていた内部キーを使われ、Basecamp・HEY・Fizzy などの約7万6,000アカウントの情報が取得されたと公表した。全アカウントで所有者の氏名・メールアドレス・アカウント名・プランなどが、一部ではカードのブランド・下4桁・有効期限や請求先住所、請求額も含まれる。パスワード、カード番号全体、製品内のコンテンツは対象外。ログが約1か月分しかなく、それ以前のアクセスは完全には否定できないという。流出情報を使ったフィッシングに注意を。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan" target="_blank" rel="noopener">AI エージェントがウズベキスタンの政府・金融・通信の37システムに侵入 — Group-IB が「CaravanCrawler」を分析、OSS の PentestCode と Z.ai のモデルを Venice AI 経由で利用</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan" class="source-link" target="_blank" rel="noopener">🔗 The Record</a>
+      </div>
+      <p>Group-IB によると、攻撃者「CaravanCrawler」は10月の約16時間の作戦で、AI エージェントにウズベキスタンの政府機関や金融機関、通信会社などの37システムへアクセスさせた（うち1つはハニーポット）。指揮役のエージェントが標的探索・脆弱性調査・侵入役のエージェントを統括し、悪用したのはすべて公開済みの脆弱性や既定パスワード、漏えいした認証情報だった。エージェントは銀行・政府ポータルへの盗んだ認証情報の使用を拒んだが、攻撃者が Exchange サーバーに矛先を変えさせ侵入は続いた。サーバーからは40万件超の認証情報も見つかっている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears" target="_blank" rel="noopener">欧州6か国の少なくとも18銀行がオンラインサービスを停止・制限 — イタリアの CSE は約500万人のネットバンキングを1月4日まで停止、AI を使った攻撃の急増が背景</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears" class="source-link" target="_blank" rel="noopener">🔗 The Record</a>
+      </div>
+      <p>The Record の集計では、過去2週間でオランダ・マルタ・ドイツ・イタリア・ベルギー・フランスの少なくとも18銀行がオンラインバンキングや即時送金、口座開設などを停止・制限した。イタリアで223行を支える CSE は約500万人の利用を止め、CEO は攻撃がシンガポールや極東から AI を使って行われたと説明した（顧客データや資金の流出はないという）。マルタの Bank of Valletta や独 Hanseatic Bank は顧客データに関わるインシデントを確認。イタリア政府は10〜12月のサイバーインシデントが前年同期の137件から1,422件に増えたとしている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://therecord.media/france-cyberattacks-website-offline" target="_blank" rel="noopener">フランスが相次ぐサイバー攻撃で税務サイトを1月5日まで停止 — 旅券・身分証を発行する France Titres に今年2度目の侵入、運転免許の申請も停止</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://therecord.media/france-cyberattacks-website-offline" class="source-link" target="_blank" rel="noopener">🔗 The Record</a>
+      </div>
+      <p>フランス財務総局（DGFiP）の税務サイトは12月31日からオンラインサービスを1月5日まで停止し、個人・法人のアカウントにアクセスできなくなった。旅券・身分証・運転免許を扱う France Titres への侵入を受け、運転免許の申請受付も12月30日夜から止まっている。France Titres への侵入は4月（最大1,170万アカウントに影響の可能性）に続き今年2度目。Lecornu 首相は「前例のない規模と激しさの攻撃の波」で AI が「産業規模」の攻撃を可能にしていると述べ、攻撃検知時はサービスを一時停止して脆弱性を修正する方針を示した。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds" target="_blank" rel="noopener">【続報】Coinbase の約8,750万ドル流出は Solana 入金処理の欠陥が原因 — 1トランザクション内でトークンアカウントを閉じて再作成し所有者を変更、届いていない入金を計上</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds" class="source-link" target="_blank" rel="noopener">🔗 CoinDesk</a>
+      </div>
+      <p>Coinbase は12月25日に会社資金約8,750万ドルが流出した原因を公表した。攻撃者は Solana のトークンアカウントを1つのトランザクション内で閉じて再作成し所有者を変えたが、Coinbase はアドレスで残高を照合し所有者の変化を確認していなかったため、実際には届いていない入金を計上していた。54アカウントで298件の偽入金があり、検知から約30分で Solana の処理を停止、約1時間20分で修正を展開した。顧客資産は無事で、所有者チェックと大きな不一致時の自動停止を追加したという。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/" target="_blank" rel="noopener">Amazon Connect Customer のエージェント習熟度が1〜5から0〜10の11段階に — より細かいスキルベースのルーティングが可能に</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/" class="source-link" target="_blank" rel="noopener">🔗 AWS What's New</a>
+      </div>
+      <p>Amazon Connect Customer で、エージェントのスキル習熟度を0〜10で設定できるようになった。従来の1〜5より細かく区別でき、問い合わせを適切な専門性を持つエージェントに振り分けやすくなる。既存の習熟度設定やルーティング条件はそのまま動作する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://docs.cloud.google.com/apigee/docs/hybrid/release-notes" target="_blank" rel="noopener">【要確認】Apigee hybrid 1.15.15・1.17.10 で apigee-redis チャートと ApigeeRedis CRD を削除 — XML パーサーの DoS などセキュリティ修正も</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://docs.cloud.google.com/apigee/docs/hybrid/release-notes" class="source-link" target="_blank" rel="noopener">🔗 Google Cloud Release Notes</a>
+      </div>
+      <p>Google Cloud は12月30〜31日に Apigee hybrid のパッチ 1.15.15 と 1.17.10 を公開した。いずれも apigee-redis Helm チャートと ApigeeRedis カスタムリソース定義を削除する破壊的変更を含むため、アップグレード手順の確認が必要。1.15.15 には XML パーサーのサービス拒否の修正など複数コンポーネントのセキュリティ修正が含まれ、1.17.10 では収益化を使わない組織向けに mintTaskScheduler を無効化するオプションが追加された。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://docs.cloud.google.com/release-notes#December_30_2026" target="_blank" rel="noopener">Google SecOps Labs が2027年1月11日で提供終了 — Firestore にはリクエストタグ（プレビュー）、Knowledge Catalog には OSS コネクタ9種を追加</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://docs.cloud.google.com/release-notes#December_30_2026" class="source-link" target="_blank" rel="noopener">🔗 Google Cloud Release Notes</a>
+      </div>
+      <p>Google Cloud のリリースノートによると、Google Security Operations の実験機能群「SecOps Labs」は2027年1月11日以降利用できなくなる。Firestore の Datastore モードと MongoDB 互換版では、データベースへのリクエストに独自のタグを付けて使用状況ダッシュボードで分析できる機能がプレビュー提供された。Knowledge Catalog では DynamoDB・Redshift・Elasticsearch・Neo4j など9種のセルフホスト型オープンソースコネクタが kc-connector CLI で使えるようになった。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway" target="_blank" rel="noopener">Vercel AI Gateway の「Audited ZDR」で Kimi K3.2 Flash が利用可能に — 監査済みプロバイダーのみに送信し、非 ZDR 環境へのフォールバックなし</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway" class="source-link" target="_blank" rel="noopener">🔗 Vercel Changelog</a>
+      </div>
+      <p>Vercel AI Gateway で、データを保持しないことを監査で確認したプロバイダーにのみリクエストを送る「Audited ZDR」の対象に Moonshot AI の Kimi K3.2 Flash が加わった。AI Gateway 設定の Policies で Audited ZDR を有効にしたチームは、Standard・Strict モードで moonshotai/kimi-k3.2-flash を呼び出せる。料金は入力100万トークンあたり0.30ドル、出力1.20ドルで、上乗せやプラットフォーム手数料はない。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement" target="_blank" rel="noopener">Snap が39州の司法長官との子どもの安全訴訟で3億5,000万ドルを支払い和解へ — 18歳未満は1日90分の既定上限、深夜0〜6時は利用不可に</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement" class="source-link" target="_blank" rel="noopener">🔗 The Record</a>
+      </div>
+      <p>Snap は、大人が未成年に接触しやすい設計や位置情報の露出、依存性のある機能などをめぐる39州の司法長官の訴訟で、罰金3億5,000万ドルを8年かけて支払う和解案に合意した。18歳未満には1日90分の利用上限（60分で一時停止）を既定とし、深夜0時〜午前6時は既定で利用不可、夜間と授業時間中は通知を止める。いいね数の非表示や美容整形フィルターの禁止、年齢確認の強化、独立監査人による確認も盛り込まれた。2月1日の発効前に裁判所の承認が必要で、支援団体からは罰金が低すぎるとの批判も出ている。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2027-01-01 07:00 JST 更新 | 全16件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>

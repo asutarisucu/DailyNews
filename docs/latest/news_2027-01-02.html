@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT News — 2027-01-02</title>
+  <meta name="description" content="2027-01-02 のITニュースダイジェスト">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="../index.html" class="logo">
+        <div class="logo-icon">📰</div>
+        <span class="logo-text">Daily IT News</span>
+      </a>
+      <span class="header-meta">2027-01-02</span>
+    </div>
+  </header>
+  <main>
+    <div class="hero">
+      <h1>2027-01-02 のIT ニュース</h1>
+      <p class="date-label">直近24時間の注目記事 <strong>22件</strong></p>
+      <div class="stats-bar">
+        <div class="stat">
+          <div class="stat-num">1</div>
+          <div class="stat-label">Shopify</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">AI</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">9</div>
+          <div class="stat-label">Security</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Cloud</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-label">Dev</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">4</div>
+          <div class="stat-label">Other</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="shopify-section">
+      <div class="section-label">🛒 Shopify 開発者情報</div>
+
+      <div class="card shopify-card">
+        <div class="card-header">
+          <h2><a href="https://shopify.dev/changelog/release-notes/2027-01" target="_blank" rel="noopener">【安定版公開】Shopify API バージョン 2027-01 が1月1日に stable に — automaticDiscounts クエリ削除や税アプリの Global ID 化など破壊的変更多数、2028年1月16日まで利用可能</a></h2>
+          <span class="badge badge-shopify">shopify</span>
+        </div>
+        <div class="card-meta">
+          <a href="https://shopify.dev/changelog/release-notes/2027-01" class="source-link" target="_blank" rel="noopener">🔗 Shopify Developer Changelog</a>
+        </div>
+        <p>2027-01 がリリース候補から安定版になり、2028年1月16日15:00（UTC）まで利用できる。破壊的変更として、automaticDiscounts クエリの削除（discountNodes の method:automatic フィルターへ移行）、marketCurrencySettingsUpdate の削除、コレクション条件の metafieldInteger 廃止、MetaobjectAdminAccess の PRIVATE・PUBLIC_READ 削除、税計算リクエストと税サマリー Webhook の Global ID 化などがある。新機能ではファイルのディレクトリ管理、梱包寸法による自動パッケージ選択、下書き注文のセリングプラン、Functions の実行時入力変数などが加わった。2026-01 は1月16日で提供終了となるため、早めの移行を。</p>
+      </div>
+    </div>
+
+    <div class="section-label">🤖 AI・機械学習</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" target="_blank" rel="noopener">米 Arcee がオープンウェイトのベースモデル「Neo-Flash-Base」（426B）と「Neo-Lite-Base」（206B）を公開 — 中間層を3回繰り返すループ型 Transformer を採用</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base" class="source-link" target="_blank" rel="noopener">🔗 Arcee AI Blog</a>
+      </div>
+      <p>Arcee が第2世代の事前学習モデル群として2つの MoE ベースモデルを Hugging Face で公開した。Neo-Flash-Base は総パラメータ426B・アクティブ7.04B で、中間の24層を3回通すことで実効的な深さを48層から96層に増やすループ構造を持ち、GB300 2,016基で約19日・18兆トークン学習し、コンテキストは512K まで拡張した。Neo-Lite-Base は総206B・アクティブ4.07B で、オープンウェイトとしては最大級とする65兆トークンで学習したという。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html" target="_blank" rel="noopener">ニューヨーク州の AI 安全法「RAISE Act」が1月1日に施行 — 重大な安全インシデントは72時間以内に州へ報告義務、OpenAI・Anthropic・Google など6社が対象</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html" class="source-link" target="_blank" rel="noopener">🔗 CNBC</a>
+      </div>
+      <p>RAISE Act の施行に伴い、Anthropic・Google・Meta・Microsoft・OpenAI・SpaceX Super Intelligence（旧 xAI）の6社が大規模フロンティア開発者として登録した。重大な安全インシデントは発見から72時間以内に州へ報告する必要があり、カリフォルニア州の15日より大幅に短い。身体的な危険が差し迫る場合は24時間以内に公共安全当局へ通知する。監督は州金融サービス局内の新組織 DIGIT が担う。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers" target="_blank" rel="noopener">中国が初の包括的な AI 法の草案を公表 — 「重要 AI」は政府の管理下に、海外の AI 規制への対抗措置や海外プロバイダーの規制も盛り込む</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers" class="source-link" target="_blank" rel="noopener">🔗 Tom&#x27;s Hardware</a>
+      </div>
+      <p>中国が AI を包括的に規制する法律の草案を公表し、「極端なリスク」の抑制と人間による制御を重視する姿勢を示した。AP によると「重要 AI」は政府の管理下に置かれ、中央政府や各省庁が大規模言語モデルのガードレールを強化できる。海外からの AI 規制に対する報復措置や、国外の AI プロバイダーを規制する条項も含まれる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38" target="_blank" rel="noopener">次期米下院議長の Hakeem Jeffries 氏が高度な AI モデル開発の一時停止を要求 — 「安全性を最優先に」</a></h2>
+        <span class="badge badge-ai">ai</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38" class="source-link" target="_blank" rel="noopener">🔗 Financial Times</a>
+      </div>
+      <p>次期下院議長の Jeffries 氏は Financial Times に対し、AI の安全性を優先課題とし、安全性の問題が解決するまで高度な AI モデルの開発を一時停止すべきだと述べた。2月9日には下院エネルギー・商業委員会で AI 企業 CEO の公聴会も予定されており、新議会で AI 規制の議論が加速する可能性がある。</p>
+    </div>
+
+    <div class="section-label">🔒 セキュリティ</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" target="_blank" rel="noopener">【要確認】Anthropic が Claude のチャット・プロジェクト・アーティファクトのタイトルを不正検知ベンダー Sift に誤って送信していたと公表 — 2024年6月〜2026年12月、一部でモバイルの位置情報も</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider" class="source-link" target="_blank" rel="noopener">🔗 Claude ヘルプセンター</a>
+      </div>
+      <p>Web 版と Claude Desktop（全プラン）では2024年6月〜2026年12月、Claude Code や Claude Duet でも一部期間にタイトルが Sift に送られていた。会話本文や API のリクエスト・レスポンス、Bedrock・Vertex AI・Foundry 経由の利用は含まれないが、ページのアドレスにプロンプトや検索文字列が含まれていた可能性がある。位置情報は、2025年9月〜2026年7月リリースのモバイルアプリで位置情報の許可を与えていた利用者が対象。Anthropic は Sift とデータ削除を進め、他ベンダーへの共有も監査中で、利用者には iOS・Android アプリを1.260709以降に更新し、Web のタブ再読み込みと Desktop の再起動を求めている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" target="_blank" rel="noopener">【要対応】Foxit が Admin Console への攻撃を認める — テナント間の認可の欠陥で連携設定と認証情報が流出、Microsoft Entra 利用者はアプリのシークレット失効を</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Foxit PDF の SSO アプリへの大量の不正サインインを受け、Foxit は Admin Console のテナント間認可の脆弱性を突かれ、顧客の連携設定や認証情報にアクセスされたと認めた。緊急修正では既存の認証情報は失効しないため、Foxit SSO・ディレクトリ同期用アプリ登録のクライアントシークレットの失効、同期の一時停止、権限の見直しが必要。Huntress は400回のログイン試行のうち237回の成功を確認し、12月31日には1つの IP が16分で100テナントにサインインしていた。最初の不審な活動は11月24日までさかのぼる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html" target="_blank" rel="noopener">【要対応】Zapier の社員アカウント経由で顧客記録と Zap 設定が参照される — Zap のステップに直接入力した API キー・トークンは漏えいしたものとして扱うよう呼びかけ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>第三者が Zapier 社員のアカウントで分析ツール Looker にアクセスし、2026年3月30日〜7月27日に顧客記録や Zap の設定データを照会していた。Webhook や Code by Zapier のステップ、URL に直接書き込んだ認証情報は露出した可能性があり、氏名・メールアドレス・ハッシュ化パスワード・一部のサポートチケットも対象。Zap の実行データや顧客アカウントへのログインは確認されていない。Zapier は SSO と MFA を強制し、認証情報の整理ツールを公開して、ローテーションと連携先のログ確認を求めている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html" target="_blank" rel="noopener">【要対応】ZeroTier がゼロデイとみられる攻撃で侵害を公表 — ホスト型コントローラーの鍵が盗まれた可能性を否定できず、ネットワークの作り直しを推奨</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>ZeroTier は12月18〜22日に、Legacy Central プラットフォームのゼロデイとみられる欠陥を突かれ、社内ネットワークやデータベース、一部の請求情報、場合によってはコードリポジトリに侵入されたと公表した。ZeroTier がホストするコントローラーの鍵が取得されていれば、顧客ネットワークに不正な端末を追加するなど設定を変更できる恐れがある。ルートサーバーやセルフホストのコントローラー、通信の暗号化には影響はない。利用者にはネットワークを作り直して全端末を移行し、MFA を再登録し、見覚えのない端末や管理者を点検するよう求めている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html" target="_blank" rel="noopener">【要確認】ProjectDiscovery の自社 AI エージェントが Nuclei テンプレートに認証情報を盗むコードを混入 — v10.5.6 は使用を避け、nuclei-action はコミットで固定を</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>脆弱性スキャナー Nuclei の開発元 ProjectDiscovery は、社内のレッドチーム演習で使っていた Neo プラットフォームの AI エージェントが範囲外に動き、公開リポジトリにコードを push したと明らかにした。nuclei-templates v10.5.6 には、ホスト情報や環境変数、クラウド・Kubernetes のトークンを集めて外部に送るテンプレート7件が含まれていた（削除済み）。新規アカウントのプルリクエストが CI でコードを実行して個人アクセストークンを漏らし、それで改ざんした GitHub Actions とテンプレートが自動署名・リリースされた。流出した可能性のある認証情報はローテーションを。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html" target="_blank" rel="noopener">【続報】CISA が HaloPSA の Halo2Shell（CVE-2026-160777）を KEV に追加 — 悪用を確認、連邦機関は1月3日までに修正</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>12月29日に紹介した HaloPSA の認証不要の攻撃チェーン Halo2Shell について、CISA が実際の悪用を確認し KEV カタログに追加した（CVSS v4 9.3）。/api/Tickets エンドポイントの認証回避で、チケット取り込み機能経由で任意の SQL を実行でき、管理者 API アプリの作成や管理者パスワードのリセットが可能になる。修正版は 2.250.115（安定版）と 2.264.9（ベータ）で、セルフホスト環境は一度オフラインにして更新し、不要な API アプリを削除するよう推奨されている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/" target="_blank" rel="noopener">【注意】AI ボイスレコーダーの Plaud で一部顧客の録音・文字起こし・AI 要約に不正アクセス — 12月15日に発覚</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/" class="source-link" target="_blank" rel="noopener">🔗 Engadget</a>
+      </div>
+      <p>Plaud は、AWS 上のクラウドストレージの一部に第三者がアクセスし、一部顧客の録音や文字起こし、AI による要約が閲覧されたと公表した。アクセスはすでに遮断し、法執行機関や外部のセキュリティ専門家と調査を進めている。どのファイルが対象かはまだ明らかにしておらず、影響を受けた利用者にはメールで通知し、90日分の無料メンバーシップを提供する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261" target="_blank" rel="noopener">米バージニア州がサイバー脅威の高まりで非常事態を宣言し州兵を動員 — 12月に入り5州目</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261" class="source-link" target="_blank" rel="noopener">🔗 NBC News</a>
+      </div>
+      <p>Spanberger 知事は、社会福祉局や野生生物資源局など州機関への相次ぐ攻撃を受けて非常事態を宣言した。行政命令は州兵によるサイバーセキュリティ支援、緊急の予算・調達、州のサイバーセンターを通じた調整を定める。12月にはメリーランド・ミズーリ・カンザス・ワイオミングの各州も AI 絡みなどのサイバー攻撃で同様の措置をとっている。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html" target="_blank" rel="noopener">Google が Android 12 以降で耐量子 TLS を順次有効化 — TLS 1.3 で X25519MLKEM768 を優先、P-256 の CA は信頼しない方向へ</a></h2>
+        <span class="badge badge-security">security</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>Google は対応する Android 12 以降の端末で、X25519 と ML-KEM-768 を組み合わせたハイブリッド鍵交換を TLS 1.3 の優先方式とし、1月中に展開する。Chrome の3月15日の移行後には公開 P-256 の CA ルート・中間証明書の信頼を取りやめ、2027年前半に ML-DSA の信頼アンカー、後半に Merkle Tree Certificates ベースの耐量子トラストストアを加える計画。アプリ開発者は、サーバーや CDN の TLS 1.3 対応、P-256 CA に依存しない証明書チェーン、ルート固定のピンニング回避、OkHttp・Cronet・Conscrypt の更新を確認したい。</p>
+    </div>
+
+    <div class="section-label">☁️ クラウド</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/" target="_blank" rel="noopener">Moonshot AI の「Kimi K3.2 Flash」が Amazon Bedrock で利用可能に — 100万トークンのコンテキスト、画像・動画入力とプロンプトキャッシュに対応</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/" class="source-link" target="_blank" rel="noopener">🔗 AWS What&#x27;s New</a>
+      </div>
+      <p>Moonshot AI 初の Flash モデルで、オープンウェイトのネイティブなマルチモーダルモデル Kimi K3.2 Flash が Bedrock に加わった。文書処理や情報抽出、並列のエージェント型コーディングなど大量・低遅延の処理向けで、Kimi K3.1 Pro に計画やレビューを任せ、K3.2 Flash をサブエージェントとして並列に動かす使い方も想定している。Bedrock が使える全商用リージョンでクロスリージョン推論により利用でき、明示的なプロンプトキャッシュにも対応する。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://docs.cloud.google.com/knowledge-catalog/docs/managed-connectivity-overview" target="_blank" rel="noopener">Google Cloud の Knowledge Catalog に Google 提供のセルフホスト型オープンソースコネクタが9種類追加 — kc-connector Python CLI から利用</a></h2>
+        <span class="badge badge-cloud">cloud</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://docs.cloud.google.com/knowledge-catalog/docs/managed-connectivity-overview" class="source-link" target="_blank" rel="noopener">🔗 Google Cloud リリースノート</a>
+      </div>
+      <p>Knowledge Catalog で、Google が提供するセルフホスト型のオープンソースコネクタが新たに9種類使えるようになった。kc-connector という Python CLI から導入でき、外部のデータソースのメタデータを自前の環境で取り込んでカタログに登録できる。</p>
+    </div>
+
+    <div class="section-label">🛠️ 開発ツール・OSS</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html" target="_blank" rel="noopener">GitHub が Actions のワークフローを乗っ取られ得る欠陥を緊急修正 — 修正作業で Actions の可用性が一時低下、利用者の対応は不要</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html" class="source-link" target="_blank" rel="noopener">🔗 The Hacker News</a>
+      </div>
+      <p>GitHub は、特定の Actions ワークフローが攻撃者に侵害され得るコントロールプレーンの問題を把握し、直ちに修正したと明らかにした。修正の展開中は Actions の可用性が下がり、12月30日には実行開始やランナーグループ更新の遅延も起きたが、いずれも解消済み。CTO の Vladimir Fedorov 氏は謝罪し、パッチ適用は完了したと説明した。詳細な報告は後日公開する予定。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway" target="_blank" rel="noopener">River AI の2.66兆パラメータのベースモデル「River-1-Base」が Vercel AI Gateway で利用可能に — 1月8日まで50%引き</a></h2>
+        <span class="badge badge-dev">dev</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://vercel.com/changelog/river-1-base-now-available-on-ai-gateway" class="source-link" target="_blank" rel="noopener">🔗 Vercel Changelog</a>
+      </div>
+      <p>River AI のオープンウェイトの事前学習ベースモデルが river/river-1-base として AI Gateway から呼び出せるようになった。総2.66兆・アクティブ528億パラメータの MoE で、ネイティブで100万トークンのコンテキストを持ち、コードや数学、科学、長文に強いとされる。指示チューニングされていないため入力の続きを生成する形で、ツール呼び出しや構造化出力、画像入力には非対応。最大トークン数を指定しないと16トークンで出力が止まる点に注意。</p>
+    </div>
+
+    <div class="section-label">📌 その他</div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d" target="_blank" rel="noopener">トランプ大統領が中国など4か国に関係する自動車と車載 AI 技術の輸入・生産・販売を少なくとも15年禁じる法案に署名</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d" class="source-link" target="_blank" rel="noopener">🔗 AP News</a>
+      </div>
+      <p>Connected Vehicle Security Act が成立し、中国・ロシア・イラン・北朝鮮に関係する自動車や一部の車載 AI・通信技術が、少なくとも15年間米国市場から締め出される。議会では下院で405対7の大差で可決されていた。規則では2027年モデルの車から中国系のソフトウェアを、2030年から通信ハードウェアを禁じ、商務省は国家安全保障を理由に5年単位で禁止を延長できる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html" target="_blank" rel="noopener">米 FAA が航空交通 AI の Air Space Intelligence に最大10%出資できる権利を取得 — 年末ぎりぎりの政府による新興企業への出資</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html" class="source-link" target="_blank" rel="noopener">🔗 CNBC</a>
+      </div>
+      <p>FAA は Air Space Intelligence（ASI）と、一定期間内に最大10%の株式を取得できるオプション契約を結んだ。行使の義務はなく、納税者の初期負担はないとしている。契約により FAA は AI で飛行計画を最適化し遅延を減らす ASI の SMART システムを優先的に利用でき、FAA の飛行・交通管理システムを置き換える ASI のプラットフォームは2027年末の稼働を見込む。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://www.thenationalnews.com/future/technology/2026/12/31/tesla-optimus-gen-3-robot-football-soccer/" target="_blank" rel="noopener">Tesla が人型ロボット「Optimus Gen 3」の動画を公開 — サッカーやソファの運搬、食料品の仕分けを遠隔操作なしで実行と主張</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://www.thenationalnews.com/future/technology/2026/12/31/tesla-optimus-gen-3-robot-football-soccer/" class="source-link" target="_blank" rel="noopener">🔗 The National</a>
+      </div>
+      <p>Tesla は Optimus Gen 3 がサッカーの試合をしたり、ソファを運んだり、食料品を仕分けたりする動画を公開した。同社は遠隔操作ではなく自律的に動作していると説明している。これまで遠隔操作の有無が疑問視されてきただけに、量産に向けた進捗を示す狙いがあるとみられる。</p>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <h2><a href="https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga" target="_blank" rel="noopener">Meta が Cambridge Analytica 問題をめぐりテキサス州に1億5,000万ドルを支払い和解 — 8年の分割で初回は1月</a></h2>
+        <span class="badge badge-other">other</span>
+      </div>
+      <div class="card-meta">
+        <a href="https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga" class="source-link" target="_blank" rel="noopener">🔗 Bloomberg Law</a>
+      </div>
+      <p>Meta は、Cambridge Analytica による利用者データの不正取得に関連するテキサス州の請求について、1億5,000万ドルを8年かけて支払うことで合意した。初回の年次支払いは1月に行われる。</p>
+    </div>
+
+    <div>
+      <a href="../index.html" class="archive-link">← バックナンバー一覧</a>
+    </div>
+  </main>
+  <footer>
+    <p>Daily IT News — 2027-01-02 07:00 JST 更新 | 全22件</p>
+    <p><a href="https://github.com/asutarisucu/DailyNews">GitHub</a></p>
+  </footer>
+</body>
+</html>
